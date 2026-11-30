@@ -111,7 +111,7 @@
     ],
     "PreToolUse": [
       {
-        "matcher": "mcp__[Ff]irecrawl__.*",
+        "matcher": "mcp__(claude_ai_)?[Ff]irecrawl__.*",
         "hooks": [
           {
             "type": "command",

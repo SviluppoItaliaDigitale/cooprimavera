@@ -2,7 +2,7 @@
 # freno-firecrawl.sh — ferma ogni uso di Firecrawl finché non si sono provate le strade gratuite.
 # Regola di Alessandro (21/10/2026 e 21/11/2026): prima ricerca e lettura web, poi il lettore locale «leggi-web»,
 # Firecrawl solo per le pagine che gli altri non leggono (CLAUDE.md, § «Navigazione web»).
-# Hook PreToolUse sugli strumenti mcp__Firecrawl__* e mcp__firecrawl__*. Lascia passare solo se nei 20 minuti prima è
+# Hook PreToolUse sugli strumenti mcp__firecrawl__* (PC) e mcp__claude_ai_Firecrawl__* (connettore dell'app, dal 30/11/2026). Lascia passare solo se nei 20 minuti prima è
 # stato scritto il motivo: echo "URL: perché WebFetch e leggi-web non l'hanno letta" > "${TMPDIR:-/tmp}/firecrawl-motivo.txt"
 F="${TMPDIR:-/tmp}/firecrawl-motivo.txt"
 if [ -s "$F" ] && [ -n "$(find "$F" -mmin -20 2>/dev/null)" ]; then exit 0; fi
