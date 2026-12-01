@@ -1,7 +1,11 @@
 {{ define "main" }}
-<div class="contenitore pagina">
+{{- $testata := partial "testata-attiva.html" . }}
+{{ if $testata }}{{ partial "testata.html" . }}{{ end }}
+<div class="contenitore pagina{{ if $testata }} dopo-testata{{ end }}">
+  {{- if not $testata }}
   {{ partial "briciole.html" . }}
   <h1 class="entra entra-su">{{ .Title }}</h1>
+  {{- end }}
   <div class="prosa intro entra entra-su entra-r1">{{ .Content }}</div>
   {{- $anni := slice }}{{ range .Pages.GroupByDate "2006" }}{{ $anni = $anni | append .Key }}{{ end }}
   {{- if gt (len $anni) 1 }}

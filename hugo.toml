@@ -29,8 +29,9 @@ resampleFilter = "Lanczos"
 unsafe = true
 
 [params]
-# Effetti «premium» accesi in tutte le pagine (docs/effetti.md); la home li accende tutti dal suo front matter
-effetti_sito = ["transizioni", "suoni", "scia"]
+# Effetti «premium» accesi in tutte le pagine (docs/effetti.md): tutti, per un sito omogeneo
+# (le pagine interne hanno la testata verde con particelle, luce e logo 3D, come la home)
+effetti_sito = ["tutti"]
 # Codici di verifica di Google Search Console e Bing Webmaster Tools (metodo «tag HTML»): vuoti finché non arrivano
 verifica_google = ""
 verifica_bing = ""

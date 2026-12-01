@@ -1,11 +1,15 @@
 {{ define "main" }}
 {{- $servizi := where (site.GetPage "/servizi").Pages.ByWeight "Params.secondaria" "!=" true }}
 {{- $altre := where (site.GetPage "/zone").Pages.ByWeight "RelPermalink" "!=" .RelPermalink }}
-<div class="contenitore pagina">
+{{- $testata := partial "testata-attiva.html" . }}
+{{ if $testata }}{{ partial "testata.html" . }}{{ end }}
+<div class="contenitore pagina{{ if $testata }} dopo-testata{{ end }}">
+  {{- if not $testata }}
   {{ partial "briciole.html" . }}
   <p class="occhiello entra entra-giu">Dove operiamo · {{ .Params.provincia | default "Provincia di Roma" }}</p>
   <h1 class="entra entra-su">{{ .Params.titolo_h1 | default (printf "Impresa di pulizie e multiservizi a %s" .Title) }}</h1>
   {{ with .Params.sottotitolo }}<p class="sottotitolo entra entra-su entra-r1">{{ . }}</p>{{ end }}
+  {{- end }}
   <div class="prosa entra entra-su entra-r2">{{ .Content }}</div>
 
   <section class="zona-servizi" data-anim="fade-up">

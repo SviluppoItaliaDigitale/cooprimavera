@@ -1,11 +1,15 @@
 {{ define "main" }}
-<div class="contenitore pagina lavoro">
+{{- $testata := partial "testata-attiva.html" . }}
+{{ if $testata }}{{ partial "testata.html" . }}{{ end }}
+<div class="contenitore pagina lavoro{{ if $testata }} dopo-testata{{ end }}">
+  {{- if not $testata }}
   {{ partial "briciole.html" . }}
   <p class="lavoro-cartellino entra entra-giu">
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "data-it.html" (dict "data" .Date "giorno" true) }}</time>
     {{- with .Params.tema }}<span>{{ . }}</span>{{ end }}
   </p>
   <h1 class="entra entra-su">{{ .Title }}</h1>
+  {{- end }}
   <div class="notizia">
     {{- with .Params.video }}
     <video class="notizia-grafica" src="{{ . | relURL }}" poster="{{ replace . ".mp4" ".jpg" | relURL }}" width="1080" height="1920" controls playsinline preload="none" aria-label="Video della notizia «{{ $.Title }}»"></video>

@@ -1,0 +1,3 @@
+{{- /* Vero se la pagina usa la testata verde (testata.html): basta uno fra 3d, particelle e mouse */ -}}
+{{- $ef := partial "effetti.html" . }}
+{{- return (or (in $ef "3d") (in $ef "particelle") (in $ef "mouse")) }}
