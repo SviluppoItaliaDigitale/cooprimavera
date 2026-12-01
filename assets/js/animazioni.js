@@ -141,12 +141,14 @@
     /* ---- 7. Tilt 3D leggero (solo con mouse) ---- */
     if (hover) {
       document.querySelectorAll("[data-tilt]").forEach(function (c) {
-        var max = 7;
+        /* con l'effetto «schede» (docs/effetti.md) l'inclinazione è più marcata e la scheda si solleva */
+        var forte = (document.documentElement.getAttribute("data-effetti") || "").split(" ").indexOf("schede") !== -1;
+        var max = forte ? 11 : 7;
         c.addEventListener("pointermove", function (e) {
           var r = c.getBoundingClientRect();
           var px = (e.clientX - r.left) / r.width - .5;
           var py = (e.clientY - r.top) / r.height - .5;
-          c.style.transform = "perspective(720px) rotateY(" + (px * max) + "deg) rotateX(" + (-py * max) + "deg)";
+          c.style.transform = "perspective(720px) rotateY(" + (px * max) + "deg) rotateX(" + (-py * max) + "deg)" + (forte ? " translateY(-4px)" : "");
         });
         c.addEventListener("pointerleave", function () { c.style.transform = ""; });
       });
@@ -175,11 +177,14 @@
 
   /* ---- 9. Particelle nell'hero (solo su schermi grandi con mouse:
      su telefono costano CPU e batteria senza aggiungere nulla) ---- */
-  avviaParticelle(!(hover && window.matchMedia("(min-width: 900px)").matches));
+  /* con l'effetto «particelle» (docs/effetti.md) restano accese anche su telefono e tablet */
+  var particelleRichieste = (document.documentElement.getAttribute("data-effetti") || "").split(" ").indexOf("particelle") !== -1;
+  avviaParticelle(!particelleRichieste && !(hover && window.matchMedia("(min-width: 900px)").matches));
 
   function avviaParticelle(spente) {
     var nodo = document.getElementById("hero-particelle");
     if (!nodo || spente || !window.particlesJS) return;
+    var interattive = (document.documentElement.getAttribute("data-effetti") || "").split(" ").indexOf("particelle") !== -1;
     particlesJS("hero-particelle", {
       particles: {
         number: { value: 46, density: { enable: true, value_area: 900 } },
@@ -190,7 +195,13 @@
         line_linked: { enable: true, distance: 140, color: "#9fc63d", opacity: .22, width: 1 },
         move: { enable: true, speed: 1.1, direction: "none", random: true, out_mode: "out" }
       },
-      interactivity: {
+      /* Con l'effetto «particelle» (docs/effetti.md) reagiscono in tutto l'eroe,
+         anche sotto i testi: si scostano dal mouse e il clic ne aggiunge altre */
+      interactivity: interattive ? {
+        detect_on: "window",
+        events: { onhover: { enable: true, mode: ["grab", "repulse"] }, onclick: { enable: true, mode: "push" }, resize: true },
+        modes: { grab: { distance: 170, line_linked: { opacity: .45 } }, repulse: { distance: 110, duration: .4 }, push: { particles_nb: 4 } }
+      } : {
         detect_on: "canvas",
         events: { onhover: { enable: true, mode: "grab" }, onclick: { enable: false }, resize: true },
         modes: { grab: { distance: 160, line_linked: { opacity: .4 } } }

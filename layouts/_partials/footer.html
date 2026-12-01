@@ -72,6 +72,10 @@
 {{ if .IsHome }}<script src="{{ "vendor/particles/particles.min.js" | relURL }}" defer></script>{{ end }}
 {{ $js := resources.Get "js/animazioni.js" | minify | fingerprint }}
 <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{- with partial "effetti.html" . }}
+{{ $jsef := resources.Get "js/effetti.js" | minify | fingerprint }}
+<script src="{{ $jsef.RelPermalink }}" integrity="{{ $jsef.Data.Integrity }}" defer></script>
+{{- end }}
 <script>
   (function () {
     var b = document.querySelector('.menu-bottone');

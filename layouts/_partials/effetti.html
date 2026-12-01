@@ -1,0 +1,13 @@
+{{- /* Elenco degli effetti accesi in questa pagina (docs/effetti.md).
+     Unione di params.effetti_sito (hugo.toml) ed effetti del front matter;
+     "tutti" li accende tutti, "nessuno" nel front matter spegne anche quelli del sito. */ -}}
+{{- $tutti := slice "3d" "loader" "parallasse" "suoni" "transizioni" "particelle" "mouse" "scia" "schede" }}
+{{- $pagina := .Params.effetti | default slice }}
+{{- $lista := slice }}
+{{- if not (in $pagina "nessuno") }}
+  {{- $lista = union (site.Params.effetti_sito | default slice) $pagina }}
+{{- end }}
+{{- if in $lista "tutti" }}{{ $lista = $tutti }}{{ end }}
+{{- $ok := slice }}
+{{- range $tutti }}{{ if in $lista . }}{{ $ok = $ok | append . }}{{ end }}{{ end }}
+{{- return $ok }}

@@ -1,10 +1,21 @@
+{{- $ef := partial "effetti.html" . -}}
 <!DOCTYPE html>
-<html lang="it">
+<html lang="it"{{ with $ef }} data-effetti="{{ delimit . " " }}"{{ end }}>
 <head>
   {{ partial "head.html" . }}
 </head>
 <body>
   <a class="salta" href="#contenuto">Salta al contenuto</a>
+  {{- if in $ef "loader" }}
+  <div id="ef-loader" aria-hidden="true">
+    <div class="ef-loader-cuore">
+      {{ with resources.Get "img/fiore.png" }}{{ with .Resize "208x webp q85" }}<img src="{{ .RelPermalink }}" width="104" height="104" alt="">{{ end }}{{ end }}
+      <p class="ef-loader-perc"><span>0</span><small>%</small></p>
+      <p class="ef-loader-frase">Stiamo arieggiando le stanze…</p>
+      <p class="ef-loader-salta">Tocca per entrare</p>
+    </div>
+  </div>
+  {{- end }}
   {{ partial "header.html" . }}
   <main id="contenuto">
     {{ block "main" . }}{{ end }}

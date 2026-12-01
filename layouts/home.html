@@ -1,8 +1,14 @@
 {{ define "main" }}
 {{- $servizi := where (site.GetPage "/servizi").Pages.ByWeight "Params.secondaria" "!=" true }}
 {{- $zone := (site.GetPage "/zone").Pages.ByWeight }}
-<section class="eroe gradiente-vivo">
+{{- $ef := partial "effetti.html" . }}
+<section class="eroe gradiente-vivo"{{ if in $ef "mouse" }} data-ef-luce{{ end }}>
   <div id="hero-particelle" aria-hidden="true"></div>
+  {{- if in $ef "3d" }}
+  {{- $l3f := (resources.Get "img/logo3d-fiore.png").Resize "560x webp q90" }}
+  {{- $l3a := (resources.Get "img/logo3d-ape.png").Resize "560x webp q90" }}
+  <div class="ef-fiore" data-ef-3d data-fiore="{{ $l3f.RelPermalink }}" data-ape="{{ $l3a.RelPermalink }}" aria-hidden="true"{{ if in $ef "parallasse" }} data-ef-parallasse="-0.18"{{ end }}></div>
+  {{- end }}
   <div class="emblema-logo" aria-hidden="true">
     {{ with resources.Get "img/fiore.png" }}{{ with .Resize "400x webp q85" }}
     <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="" loading="lazy" decoding="async">
@@ -174,7 +180,7 @@
       <p><a class="bottone bottone-chiaro" href="{{ "lavora-con-noi/" | relURL }}">Posizioni aperte</a></p>
     </div>
     <div class="banda-immagine foto-zoom" data-anim="fade-left">
-      {{ partial "immagine.html" (dict "percorso" "img/lavora-con-noi.jpg" "alt" "Operatori Cooprimavera al lavoro: cerchiamo addetti alle pulizie e giardinieri" "larghezza" 720 "sizes" "(min-width: 760px) 430px, 88vw" "skeleton" true) }}
+      <div{{ if in $ef "parallasse" }} data-ef-parallasse="0.08"{{ end }}>{{ partial "immagine.html" (dict "percorso" "img/lavora-con-noi.jpg" "alt" "Operatori Cooprimavera al lavoro: cerchiamo addetti alle pulizie e giardinieri" "larghezza" 720 "sizes" "(min-width: 760px) 430px, 88vw" "skeleton" true) }}</div>
     </div>
   </div>
 </section>

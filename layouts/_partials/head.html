@@ -40,6 +40,23 @@
      (l'ordine conta: main.css sovrascrive il kit dove serve) */}}
 {{ $css := slice (resources.Get "css/animazioni.css") (resources.Get "css/main.css") | resources.Concat "css/stile.css" | minify | fingerprint }}
 <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{- /* Effetti «premium» attivabili: foglio di stile solo dove servono (docs/effetti.md) */ -}}
+{{- $ef := partial "effetti.html" . }}
+{{- with $ef }}
+{{ $cssef := resources.Get "css/effetti.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $cssef.RelPermalink }}" integrity="{{ $cssef.Data.Integrity }}">
+{{- end }}
+{{- if in $ef "loader" }}
+<script>
+  /* Loader solo alla prima pagina della visita e mai con «riduci movimento» */
+  (function () {
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    try { if (sessionStorage.getItem("ef-visto")) return; sessionStorage.setItem("ef-visto", "1"); } catch (e) { return; }
+    document.documentElement.classList.add("ef-loader-on");
+    setTimeout(function () { document.documentElement.classList.remove("ef-loader-on"); }, 3000); /* rete di sicurezza */
+  })();
+</script>
+{{- end }}
 
 <script>
   (function () {
