@@ -26,7 +26,7 @@ JavaScript puro, nessuna libreria nuova; CSS e JS si caricano solo nelle pagine 
 | `particelle` | Le particelle dell'eroe si scostano dal mouse anche sotto i testi e il clic (o il tocco) ne aggiunge altre; i punti del fiore 3D scansano il cursore o il dito. Accese anche su telefono e tablet | eroe della home |
 | `mouse` | Il fiore 3D si orienta verso il mouse e una luce morbida segue il cursore nell'eroe | eroe della home |
 | `scia` | Scia di vapore dietro il cursore o il dito (lo «smoke trail» del video, reso come il vapore delle sanificazioni) | tutto il sito |
-| `schede` | Schede dei servizi, valori, notizie e foto più vive: lampo di luce quando entrano nello schermo, leggera rotazione e foto che scorrono con lo scroll, riflesso che segue il mouse con inclinazione più marcata; pulsanti e voci degli elenchi attirati dal mouse | tutta la pagina che lo accende |
+| `schede` | Schede dei servizi, valori, notizie e foto più vive: lampo di luce quando entrano nello schermo, foto che scorrono con lo scroll dentro la cornice, riflesso che segue il mouse con inclinazione più marcata; pulsanti e voci degli elenchi attirati dal mouse | tutta la pagina che lo accende |
 
 L'ottavo punto del video, «la creatività», è il modo in cui gli effetti sono adattati a Cooprimavera:
 il logo in 3D con l'ape che vola, il vapore, il «pop» delle bolle di sapone, la frase del loader.

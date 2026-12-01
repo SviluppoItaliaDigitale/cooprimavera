@@ -143,12 +143,12 @@
       document.querySelectorAll("[data-tilt]").forEach(function (c) {
         /* con l'effetto «schede» (docs/effetti.md) l'inclinazione è più marcata e la scheda si solleva */
         var forte = (document.documentElement.getAttribute("data-effetti") || "").split(" ").indexOf("schede") !== -1;
-        var max = forte ? 13 : 7;
+        var max = forte ? 11 : 7;
         c.addEventListener("pointermove", function (e) {
           var r = c.getBoundingClientRect();
           var px = (e.clientX - r.left) / r.width - .5;
           var py = (e.clientY - r.top) / r.height - .5;
-          c.style.transform = "perspective(720px) rotateY(" + (px * max) + "deg) rotateX(" + (-py * max) + "deg)" + (forte ? " translateY(-6px) scale(1.02)" : "");
+          c.style.transform = "perspective(720px) rotateY(" + (px * max) + "deg) rotateX(" + (-py * max) + "deg)" + (forte ? " translateY(-4px)" : "");
         });
         c.addEventListener("pointerleave", function () { c.style.transform = ""; });
       });

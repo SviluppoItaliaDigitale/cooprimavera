@@ -283,9 +283,9 @@
 
   /* ================= 9. SCHEDE ANIMATE =================
      Schede dei servizi, valori, notizie e foto: lampo di luce quando entrano nello schermo,
-     riflesso che segue il mouse, leggera rotazione e foto che scorrono con lo scroll;
-     pulsanti e voci degli elenchi attirati dal mouse. Usa le proprietà CSS «rotate» e
-     «translate», che si sommano alle animazioni già presenti senza toglierle. */
+     riflesso che segue il mouse e foto che scorrono con lo scroll dentro la cornice;
+     pulsanti e voci degli elenchi attirati dal mouse. Usa la proprietà CSS «translate»,
+     che si somma alle animazioni già presenti senza toglierle. */
   function avviaSchede() {
     var schede = Array.prototype.slice.call(document.querySelectorAll("main [data-tilt], main .notizia-riga a, main .banda-immagine"));
     if (!schede.length) return;
@@ -310,7 +310,7 @@
       }, { threshold: 0.45 });
       schede.forEach(function (c) { io.observe(c); });
     }
-    /* rotazione e foto che scorrono, legate alla posizione nello schermo */
+    /* foto che scorrono, legate alla posizione nello schermo */
     var foto = schede.map(function (c) { return c.querySelector("img"); });
     var attesa = false;
     function aggiorna() {
@@ -320,7 +320,8 @@
         var c = schede[i], b = c.getBoundingClientRect();
         if (b.bottom < -50 || b.top > h + 50) continue;
         var p = Math.max(-1, Math.min(1, (b.top + b.height / 2 - h / 2) / (h / 2)));
-        if (!c.classList.contains("banda-immagine")) c.style.rotate = "x " + (p * 9).toFixed(2) + "deg";
+        /* niente rotazione delle schede con lo scroll: la prospettiva della griglia le deformava
+           e sul telefono una scheda arrivava a toccare l'altra; si muove solo la foto, dentro la cornice */
         if (foto[i]) foto[i].style.translate = "0 " + (p * -14).toFixed(1) + "px";
       }
     }
@@ -332,7 +333,8 @@
       el.addEventListener("pointermove", function (e) {
         var b = el.getBoundingClientRect();
         var dx = (e.clientX - b.left - b.width / 2) / b.width, dy = (e.clientY - b.top - b.height / 2) / b.height;
-        el.style.translate = (dx * 10).toFixed(1) + "px " + (dy * 8).toFixed(1) + "px";
+        var forza = el.tagName === "LI" ? 4 : 8; /* le voci degli elenchi sono vicine: si muovono meno */
+        el.style.translate = (dx * forza).toFixed(1) + "px " + (dy * forza * 0.7).toFixed(1) + "px";
       }, { passive: true });
       el.addEventListener("pointerleave", function () { el.style.translate = ""; });
     });

@@ -72,7 +72,9 @@
 
 /* ---- 9. Schede animate ---- */
 .ef-schede-on main [data-tilt], .ef-schede-on main .notizia-riga a, .ef-schede-on main .banda-immagine { position: relative; overflow: hidden; }
-.ef-schede-on main .griglia { perspective: 1100px; }
+/* le schede delle griglie entrano solo in dissolvenza, senza salire: una scheda che sale toccava
+   quella della riga sotto (spazio fra le righe: 1,4rem); il movimento d'ingresso lo dà il lampo */
+.anim-pronto[data-effetti~="schede"] .griglia[data-anim-group] > * { transform: none; }
 .ef-schede-on main .foto-zoom img, .ef-schede-on main .notizia-riga img { scale: 1.08; } /* margine per lo scorrimento della foto */
 .ef-riflesso { position: absolute; inset: 0; z-index: 3; pointer-events: none; border-radius: inherit; overflow: hidden; }
 /* riflesso che segue il mouse */
