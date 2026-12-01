@@ -153,7 +153,7 @@ I testi delle routine di Claude che lavorano qui sono in `docs/routine/` (indice
 ## Lavori in corso
 
 - Vedi `docs/stato-lavori.md` § «Da decidere / da fare» (aggiornato al 3/10/2026). Nessun ramo a metà al 11/10/2026.
-- **Effetti «premium» attivabili (01/12/2026, Claude).** Richiesta di Alessandro dal video TikTok degli 8 effetti dei siti premium: modulo unico `assets/js/effetti.js` + `assets/css/effetti.css`, spento di default, acceso dal front matter `effetti` (o `params.effetti_sito`); su Cooprimavera tutti gli effetti in home. Ramo `claude/effetti-premium-20261201`. Prossimo passo: anteprima ad Alessandro, merge solo dopo il suo «approvo» (`.claude/rules/social.md`); poi lo stesso modulo su Misericordia e PC Genzano, solo su richiesta.
+- **Effetti «premium» attivabili (01/12/2026, Claude).** Richiesta di Alessandro dal video TikTok degli 8 effetti dei siti premium: modulo unico `assets/js/effetti.js` + `assets/css/effetti.css`, spento di default, acceso dal front matter `effetti` (o `params.effetti_sito`); su Cooprimavera tutti gli effetti in home. Ramo `claude/effetti-premium-20261201`, PR #120. Prossimo passo: anteprima ad Alessandro, merge solo dopo il suo «approvo» (`.claude/rules/social.md`); poi lo stesso modulo su Misericordia e PC Genzano, solo su richiesta.
 
 ## Richieste
 
