@@ -217,10 +217,14 @@
       cx.setTransform(dpr, 0, 0, dpr, 0, 0);
     }
     misura(); window.addEventListener("resize", misura);
-    if ("IntersectionObserver" in window) new IntersectionObserver(function (v) { visibile = v[0].isIntersecting; if (visibile) requestAnimationFrame(disegna); }).observe(box);
-    document.addEventListener("visibilitychange", function () { if (!document.hidden) requestAnimationFrame(disegna); });
+    /* un solo ciclo di disegno alla volta, anche quando osservatore e visibilità lo richiamano */
+    var richiesta = 0;
+    function pianifica() { if (!richiesta) richiesta = requestAnimationFrame(disegna); }
+    if ("IntersectionObserver" in window) new IntersectionObserver(function (v) { visibile = v[0].isIntersecting; if (visibile) pianifica(); }).observe(box);
+    document.addEventListener("visibilitychange", function () { if (!document.hidden) pianifica(); });
     var interattivo = on("particelle"), segue = on("mouse");
     function disegna(ora) {
+      richiesta = 0;
       if (!visibile || document.hidden) return;
       ora = ora || 0;
       var eroe = box.closest("section") || box;
@@ -253,9 +257,9 @@
         cx.fillRect(sx + q.ox - dim / 2, sy + q.oy - dim / 2, dim, dim);
       }
       cx.globalAlpha = 1;
-      requestAnimationFrame(disegna);
+      pianifica();
     }
-    requestAnimationFrame(disegna);
+    pianifica();
   }
 
   /* ================= 6b. LUCE che segue il mouse nell'eroe ================= */
