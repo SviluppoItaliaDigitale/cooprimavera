@@ -18,14 +18,14 @@ JavaScript puro, nessuna libreria nuova; CSS e JS si caricano solo nelle pagine 
 
 | Nome | Che cosa fa | Dove agisce |
 |---|---|---|
-| `3d` | Fiore a cinque petali fatto di punti, come quello del logo, che ruota in 3D e con lo scroll si apre in mille punti | elemento `[data-ef-3d]` (in home, nell'eroe al posto del logo che galleggia) |
-| `loader` | Schermata d'ingresso con il fiore e la percentuale; solo alla prima pagina della visita, si salta con un tocco, mai più di 2,5 s | pagina che lo accende |
+| `3d` | Il logo in 3D fatto di punti: i cinque petali disposti come nel disegno originale e l'ape scura in alto a destra, che vola sul posto e batte le ali; con lo scroll l'ape vola via e il fiore si apre in mille punti | elemento `[data-ef-3d]` (in home, nell'eroe al posto del logo che galleggia; sul telefono sotto i testi, intero) |
+| `loader` | Schermata d'ingresso chiara con il logo (l'ape nera va sempre su fondo chiaro) e la percentuale; solo alla prima pagina della visita, si salta con un tocco, mai più di 2,5 s | pagina che lo accende |
 | `parallasse` | Livelli che scorrono a velocità diverse | elementi `[data-ef-parallasse="0.1"]` (numero = intensità, negativo = verso opposto) |
 | `suoni` | Suoni leggeri sintetizzati (nessun file): tic al passaggio sui pulsanti, «pop» di bolla al clic, soffio a ogni nuova sezione e al cambio di pagina. **Spenti finché il visitatore non li accende** con il pulsante in basso a sinistra; la scelta resta per le visite successive. Solo con il mouse | tutto il sito |
 | `transizioni` | Dissolvenza morbida fra una pagina e l'altra (View Transitions; i browser che non le hanno cambiano pagina come sempre) | tutto il sito |
-| `particelle` | Le particelle dell'eroe si scostano dal mouse anche sotto i testi e il clic ne aggiunge altre; i punti del fiore 3D scansano il cursore | eroe della home |
+| `particelle` | Le particelle dell'eroe si scostano dal mouse anche sotto i testi e il clic (o il tocco) ne aggiunge altre; i punti del fiore 3D scansano il cursore o il dito. Accese anche su telefono e tablet | eroe della home |
 | `mouse` | Il fiore 3D si orienta verso il mouse e una luce morbida segue il cursore nell'eroe | eroe della home |
-| `scia` | Scia di vapore dietro il cursore (lo «smoke trail» del video, reso come il vapore delle sanificazioni). Solo con il mouse | tutto il sito |
+| `scia` | Scia di vapore dietro il cursore o il dito (lo «smoke trail» del video, reso come il vapore delle sanificazioni) | tutto il sito |
 
 L'ottavo punto del video, «la creatività», è il modo in cui gli effetti sono adattati a Cooprimavera:
 il fiore del logo in 3D, il vapore, il «pop» delle bolle di sapone, la frase del loader.
@@ -33,6 +33,6 @@ il fiore del logo in 3D, il vapore, il «pop» delle bolle di sapone, la frase d
 ## Limiti che restano sempre
 
 - Con «riduci movimento» attivo nel sistema: niente loader, fiore, scia, luce e parallasse; il logo torna fermo al suo posto.
-- Su telefono e tablet: niente scia, niente suoni; il fiore resta tenue dietro il testo e con meno punti.
+- Su telefono e tablet: niente pulsante dei suoni (coprirebbe i contenuti); il fiore sta sotto i testi, mai dietro le parole, con meno punti.
 - Canvas decorativi con `aria-hidden` e `pointer-events: none`; animazioni ferme quando sono fuori schermo o la scheda è nascosta.
 - `localStorage` e `sessionStorage` sempre dentro `try/catch`.

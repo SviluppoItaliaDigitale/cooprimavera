@@ -1,41 +1,44 @@
 /* Effetti «premium» attivabili (vedi assets/js/effetti.js e docs/effetti.md).
    Caricato solo nelle pagine che accendono almeno un effetto. */
 
-/* ---- 2. Loader: solo alla prima pagina della visita, mai più di 2,5 secondi ---- */
+/* ---- 2. Loader: solo alla prima pagina della visita, mai più di 2,5 secondi.
+   Fondo chiaro: il logo con l'ape nera va sempre su chiaro (.claude/rules/social.md) ---- */
 #ef-loader { display: none; }
 .ef-loader-on #ef-loader {
   display: grid; place-items: center; position: fixed; inset: 0; z-index: 1000;
-  background: var(--inchiostro); color: #fff; cursor: pointer;
+  background: var(--verde-fondo); color: var(--inchiostro); cursor: pointer;
   transition: opacity .6s ease, visibility .6s;
 }
 .ef-loader-on body { overflow: hidden; }
 #ef-loader.ef-loader-via { opacity: 0; visibility: hidden; }
 .ef-loader-cuore { display: grid; justify-items: center; gap: .9rem; text-align: center; }
 .ef-loader-cuore img { width: 104px; height: auto; animation: ef-respiro 1.4s ease-in-out infinite; }
-.ef-loader-perc { font-size: clamp(2.4rem, 6vw, 3.4rem); font-weight: 700; line-height: 1; color: var(--verde); font-variant-numeric: tabular-nums; }
+.ef-loader-perc { font-size: clamp(2.4rem, 6vw, 3.4rem); font-weight: 700; line-height: 1; color: var(--verde-testo); font-variant-numeric: tabular-nums; }
 .ef-loader-perc small { font-size: .45em; margin-left: .1em; }
-.ef-loader-frase { margin: 0; font-size: .95rem; color: #d8ec9c; }
-.ef-loader-salta { margin: 0; font-size: .75rem; color: #a9b39c; }
+.ef-loader-frase { margin: 0; font-size: .95rem; color: var(--inchiostro); }
+.ef-loader-salta { margin: 0; font-size: .75rem; color: var(--grigio); }
 @keyframes ef-respiro { 50% { transform: scale(1.06) rotate(8deg); } }
 
 /* ---- 1 + 6. Fiore 3D nell'eroe: sostituisce il logo che galleggia ---- */
 .ef-fiore {
   position: absolute; z-index: 1; pointer-events: none;
-  top: 8%; right: 0; width: min(34vw, 480px); height: min(34vw, 480px);
+  top: 4%; right: 0; width: min(38vw, 560px); height: min(38vw, 560px);
   /* sfuma verso il testo: i punti non passano mai pieni sotto le parole */
-  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 38%);
-  mask-image: linear-gradient(to right, transparent 0, #000 38%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 30%);
+  mask-image: linear-gradient(to right, transparent 0, #000 30%);
 }
 .ef-fiore canvas { display: block; }
 .eroe:has(.ef-fiore) .emblema-logo { display: none; }
 @media (max-width: 991.98px) {
-  .ef-fiore { top: auto; bottom: 8%; right: -14%; width: 78vw; height: 78vw; opacity: .3; -webkit-mask-image: none; mask-image: none; }
+  /* sul telefono il fiore sta sotto i testi, intero e ben visibile, senza coprire le parole */
+  .eroe:has(.ef-fiore) .contenitore { padding-bottom: min(84vw, 560px); }
+  .ef-fiore { top: auto; bottom: 6rem; left: 0; right: 0; margin: 0 auto; width: min(94vw, 560px); height: min(94vw, 560px); -webkit-mask-image: none; mask-image: none; }
 }
 
 /* ---- 6b. Luce che segue il mouse nell'eroe ---- */
 .ef-luce-on::after {
   content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
-  background: radial-gradient(420px circle at var(--ef-mx, 70%) var(--ef-my, 30%), rgba(255, 255, 255, .16), transparent 60%);
+  background: radial-gradient(420px circle at var(--ef-mx, 70%) var(--ef-my, 30%), rgba(255, 255, 255, .24), transparent 60%);
 }
 
 /* ---- 4. Pulsante dei suoni: in basso a sinistra, lontano da telefono e «torna su» ---- */

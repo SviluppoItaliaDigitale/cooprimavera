@@ -175,7 +175,9 @@
 
   /* ---- 9. Particelle nell'hero (solo su schermi grandi con mouse:
      su telefono costano CPU e batteria senza aggiungere nulla) ---- */
-  avviaParticelle(!(hover && window.matchMedia("(min-width: 900px)").matches));
+  /* con l'effetto «particelle» (docs/effetti.md) restano accese anche su telefono e tablet */
+  var particelleRichieste = (document.documentElement.getAttribute("data-effetti") || "").split(" ").indexOf("particelle") !== -1;
+  avviaParticelle(!particelleRichieste && !(hover && window.matchMedia("(min-width: 900px)").matches));
 
   function avviaParticelle(spente) {
     var nodo = document.getElementById("hero-particelle");
