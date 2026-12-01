@@ -10,6 +10,12 @@ JavaScript puro, nessuna libreria nuova; CSS e JS si caricano solo nelle pagine 
 
 ## Come si accendono
 
+Dal 01/12/2026 su Cooprimavera sono accesi tutti, in tutte le pagine (`effetti_sito = ["tutti"]`), per un sito omogeneo.
+Con `3d`, `particelle` o `mouse` le pagine interne hanno la **testata verde** come l'eroe della home
+(`layouts/_partials/testata.html`, con `testata-attiva.html` e `testata-sopra.html` per cartellini e occhielli):
+briciole, titolo e sottotitolo su fondo verde, particelle, luce del mouse e logo 3D accanto al titolo.
+Se gli effetti si spengono, le pagine tornano esattamente come prima.
+
 - Per tutto il sito, in `hugo.toml`: `effetti_sito = ["transizioni", "suoni", "scia"]` sotto `[params]`.
 - Per una pagina, nel front matter: `effetti: ["3d", "parallasse"]`, oppure `effetti: ["tutti"]`.
 - `effetti: ["nessuno"]` spegne in quella pagina anche gli effetti del sito.

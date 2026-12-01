@@ -1,0 +1,25 @@
+{{- /* Testata verde delle pagine interne, uguale alla home, quando gli effetti la chiedono (docs/effetti.md):
+     briciole, titolo e sottotitolo, con particelle, luce che segue il mouse e logo 3D accanto al titolo.
+     Usata da page, section, storia, lavora e candidatura al posto di briciole e titolo. */ -}}
+{{- $ef := partial "effetti.html" . }}
+<section class="eroe testata gradiente-vivo"{{ if in $ef "mouse" }} data-ef-luce{{ end }}>
+  {{- if in $ef "particelle" }}<div id="hero-particelle" aria-hidden="true"></div>{{ end }}
+  <div class="contenitore testata-corpo">
+    <div class="testata-testi">
+      {{ partial "briciole.html" . }}
+      {{ partial "testata-sopra.html" . }}
+      {{- $titolo := .Title }}
+      {{- if and .IsPage (eq .Section "zone") }}{{ $titolo = .Params.titolo_h1 | default (printf "Impresa di pulizie e multiservizi a %s" .Title) }}{{ end }}
+      <h1 class="entra entra-su">{{ $titolo }}</h1>
+      {{ with .Params.sottotitolo }}<p class="sottotitolo entra entra-su entra-r1">{{ . }}</p>{{ end }}
+    </div>
+    {{- if in $ef "3d" }}
+    {{- $l3f := (resources.Get "img/logo3d-fiore.png").Resize "400x webp q90" }}
+    {{- $l3a := (resources.Get "img/logo3d-ape.png").Resize "400x webp q90" }}
+    <div class="ef-fiore" data-ef-3d data-fiore="{{ $l3f.RelPermalink }}" data-ape="{{ $l3a.RelPermalink }}" aria-hidden="true"></div>
+    {{- end }}
+  </div>
+  <div class="divisore divisore-bianco" aria-hidden="true">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none"><path d="M0,30 C240,58 480,4 720,26 C960,48 1200,12 1440,34 L1440,60 L0,60 Z"></path></svg>
+  </div>
+</section>

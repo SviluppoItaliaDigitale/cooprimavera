@@ -2,9 +2,13 @@
 {{- /* Raccolta dei consigli («Consigli da professionisti», dal calendario social), divisi per servizio:
        pagina di riferimento per i motori di ricerca e collegamenti interni verso servizi e articoli. */ -}}
 {{- $consigli := where (where site.RegularPages "Section" "notizie") "Params.tema" "Consigli da professionisti" }}
-<div class="contenitore pagina">
+{{- $testata := partial "testata-attiva.html" . }}
+{{ if $testata }}{{ partial "testata.html" . }}{{ end }}
+<div class="contenitore pagina{{ if $testata }} dopo-testata{{ end }}">
+  {{- if not $testata }}
   {{ partial "briciole.html" . }}
   <h1 class="entra entra-su">{{ .Title }}</h1>
+  {{- end }}
   <div class="prosa intro entra entra-su entra-r1">{{ .Content }}</div>
   {{- with $consigli }}
   {{- range (site.GetPage "/servizi").Pages.ByWeight }}

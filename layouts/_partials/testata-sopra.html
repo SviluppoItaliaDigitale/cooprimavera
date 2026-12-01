@@ -1,0 +1,16 @@
+{{- /* Ciò che sta sopra il titolo in alcune pagine, ripreso dentro la testata verde (testata.html):
+     cartellino dei lavori e delle notizie, occhiello delle zone. Stesso markup dei modelli originali. */ -}}
+{{- if and .IsPage (eq .Section "lavori") }}
+  <p class="lavoro-cartellino entra entra-giu">
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "data-it.html" (dict "data" .Date "giorno" (not .Params.solo_mese)) }}</time>
+    {{- with .Params.luogo }}<span>{{ . }}</span>{{ end }}
+    {{- with .Params.comune }}<span>{{ . }}</span>{{ end }}
+  </p>
+{{- else if and .IsPage (eq .Section "notizie") }}
+  <p class="lavoro-cartellino entra entra-giu">
+    <time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "data-it.html" (dict "data" .Date "giorno" true) }}</time>
+    {{- with .Params.tema }}<span>{{ . }}</span>{{ end }}
+  </p>
+{{- else if and .IsPage (eq .Section "zone") }}
+  <p class="occhiello entra entra-giu">Dove operiamo · {{ .Params.provincia | default "Provincia di Roma" }}</p>
+{{- end }}

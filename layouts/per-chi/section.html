@@ -1,10 +1,14 @@
 {{- /* Indice «Per chi lavoriamo»: un elenco a righe dei tipi di cliente,
        con le richieste principali di ciascuno, poi gli altri settori serviti. */ -}}
 {{ define "main" }}
-<div class="contenitore pagina">
+{{- $testata := partial "testata-attiva.html" . }}
+{{ if $testata }}{{ partial "testata.html" . }}{{ end }}
+<div class="contenitore pagina{{ if $testata }} dopo-testata{{ end }}">
+  {{- if not $testata }}
   {{ partial "briciole.html" . }}
   <h1 class="entra entra-su">{{ .Title }}</h1>
   {{ with .Params.sottotitolo }}<p class="sottotitolo entra entra-su entra-r1">{{ . }}</p>{{ end }}
+  {{- end }}
   <div class="prosa intro entra entra-su entra-r1">{{ .Content }}</div>
   <ol class="clienti" data-anim-group>
     {{ range .Pages.ByWeight }}

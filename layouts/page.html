@@ -1,13 +1,19 @@
 {{ define "main" }}
 {{- $servizio := and .CurrentSection (eq .CurrentSection.RelPermalink "/servizi/") }}
-<div class="contenitore pagina">
-  {{ partial "briciole.html" . }}
+{{- $testata := partial "testata-attiva.html" . }}
+{{ if $testata }}{{ partial "testata.html" . }}{{ end }}
+<div class="contenitore pagina{{ if $testata }} dopo-testata{{ end }}">
+  {{ if not $testata }}{{ partial "briciole.html" . }}{{ end }}
   {{ if .Params.bozza_contenuti }}
   <p class="avviso-bozza">Pagina in bozza: testi da completare e validare con la cooperativa.</p>
   {{ end }}
   {{- /* Titolo e immagine sopra la piega: ingressi CSS, senza attendere GSAP */ -}}
+  {{- if not $testata }}
   <h1 class="entra entra-su">{{ .Title }}</h1>
+  {{- end }}
+  {{- if not $testata }}
   {{ with .Params.sottotitolo }}<p class="sottotitolo entra entra-su entra-r1">{{ . }}</p>{{ end }}
+  {{- end }}
   {{ with .Params.immagine }}
   <div class="pagina-immagine foto-zoom entra entra-zoom entra-r1">{{ partial "immagine.html" (dict "percorso" . "alt" ($.Params.alt_immagine | default (printf "%s — Cooprimavera, Castelli Romani" $.Title)) "larghezza" 1100 "qualita" 76 "sizes" "(min-width: 1140px) 1060px, 92vw" "ancora" $.Params.ritaglio_ancora "prioritaria" true) }}</div>
   {{ end }}

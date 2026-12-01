@@ -64,12 +64,12 @@
 <button id="torna-su" aria-label="Torna in cima alla pagina" title="Torna su" hidden>
   <svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 3.5a.5.5 0 0 1 .354.146l5 5a.5.5 0 0 1-.708.708L8 4.707 3.354 9.354a.5.5 0 1 1-.708-.708l5-5A.5.5 0 0 1 8 3.5z"/></svg>
 </button>
-{{- /* Librerie di animazione: caricate in differita; le particelle solo in home,
-       dove c'è l'eroe che le usa */ -}}
+{{- /* Librerie di animazione: caricate in differita; le particelle solo dove c'è
+       un eroe che le usa (home e testata delle pagine interne) */ -}}
 <script src="{{ "vendor/gsap/gsap.min.js" | relURL }}" defer></script>
 <script src="{{ "vendor/gsap/ScrollTrigger.min.js" | relURL }}" defer></script>
 <script src="{{ "vendor/gsap/SplitText.min.js" | relURL }}" defer></script>
-{{ if .IsHome }}<script src="{{ "vendor/particles/particles.min.js" | relURL }}" defer></script>{{ end }}
+{{ if or .IsHome (partial "testata-attiva.html" .) }}<script src="{{ "vendor/particles/particles.min.js" | relURL }}" defer></script>{{ end }}
 {{ $js := resources.Get "js/animazioni.js" | minify | fingerprint }}
 <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
 {{- with partial "effetti.html" . }}

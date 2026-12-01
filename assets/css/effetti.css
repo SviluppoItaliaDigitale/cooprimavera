@@ -35,8 +35,31 @@
 .eroe:has(.ef-fiore) .emblema-logo { display: none; }
 @media (max-width: 991.98px) {
   /* sul telefono il logo sta sotto i testi, intero e ben visibile, senza coprire le parole */
-  .eroe:has(.ef-fiore) .contenitore { padding-bottom: min(80vw, 520px); }
+  .eroe:not(.testata):has(.ef-fiore) .contenitore { padding-bottom: min(80vw, 520px); }
   .ef-fiore { top: auto; bottom: 7rem; left: 0; right: 0; margin: 0 auto; width: min(66vw, 420px); height: min(66vw, 420px); }
+}
+
+/* ---- Testata verde delle pagine interne (layouts/_partials/testata.html), uguale all'eroe della home.
+   Testi in bianco: il verde chiaro, nel punto più chiaro del fondo (#627c26), resta sotto 4,5:1 ---- */
+.testata { padding: clamp(1.6rem, 4vw, 2.6rem) 0 0; }
+.testata .divisore { margin-top: clamp(1.4rem, 3vw, 2.2rem); }
+.testata-corpo { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1.5rem; }
+.testata h1 { color: #fff; margin: .2rem 0 .6rem; }
+.testata .sottotitolo { color: #fff; margin: 0; }
+.testata .briciole { margin-bottom: .8rem; }
+.testata .briciole li { color: #fff; }
+.testata .briciole li + li::before { color: #d8ec9c; } /* solo il separatore, decorativo */
+.testata .briciole a { color: #fff; }
+.testata .briciole [aria-current="page"] { color: #fff; }
+.testata .occhiello { color: #fff; }
+.testata .ef-fiore {
+  position: relative; inset: auto; margin: 0; transform: none;
+  width: clamp(140px, 18vw, 230px); height: clamp(140px, 18vw, 230px);
+}
+.dopo-testata { padding-top: clamp(1.4rem, 3vw, 2.2rem); }
+@media (max-width: 991.98px) {
+  .testata .ef-fiore { position: relative; inset: auto; bottom: auto; margin: 0; width: 96px; height: 96px; }
+  .testata-corpo { gap: .6rem; }
 }
 
 /* ---- 6b. Luce che segue il mouse nell'eroe ---- */
@@ -98,6 +121,7 @@
 @media (prefers-reduced-motion: reduce) {
   .ef-fiore, .ef-scia, .ef-luce-on::after { display: none; }
   .eroe:has(.ef-fiore) .contenitore { padding-bottom: 0; }
+  .testata-corpo { grid-template-columns: 1fr; }
   .eroe:has(.ef-fiore) .emblema-logo { display: block; }
   [data-ef-parallasse] { transform: none !important; }
   .ef-riflesso { display: none; }
