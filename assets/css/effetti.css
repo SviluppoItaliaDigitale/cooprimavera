@@ -1,0 +1,72 @@
+/* Effetti «premium» attivabili (vedi assets/js/effetti.js e docs/effetti.md).
+   Caricato solo nelle pagine che accendono almeno un effetto. */
+
+/* ---- 2. Loader: solo alla prima pagina della visita, mai più di 2,5 secondi ---- */
+#ef-loader { display: none; }
+.ef-loader-on #ef-loader {
+  display: grid; place-items: center; position: fixed; inset: 0; z-index: 1000;
+  background: var(--inchiostro); color: #fff; cursor: pointer;
+  transition: opacity .6s ease, visibility .6s;
+}
+.ef-loader-on body { overflow: hidden; }
+#ef-loader.ef-loader-via { opacity: 0; visibility: hidden; }
+.ef-loader-cuore { display: grid; justify-items: center; gap: .9rem; text-align: center; }
+.ef-loader-cuore img { width: 104px; height: auto; animation: ef-respiro 1.4s ease-in-out infinite; }
+.ef-loader-perc { font-size: clamp(2.4rem, 6vw, 3.4rem); font-weight: 700; line-height: 1; color: var(--verde); font-variant-numeric: tabular-nums; }
+.ef-loader-perc small { font-size: .45em; margin-left: .1em; }
+.ef-loader-frase { margin: 0; font-size: .95rem; color: #d8ec9c; }
+.ef-loader-salta { margin: 0; font-size: .75rem; color: #a9b39c; }
+@keyframes ef-respiro { 50% { transform: scale(1.06) rotate(8deg); } }
+
+/* ---- 1 + 6. Fiore 3D nell'eroe: sostituisce il logo che galleggia ---- */
+.ef-fiore {
+  position: absolute; z-index: 1; pointer-events: none;
+  top: 8%; right: 0; width: min(34vw, 480px); height: min(34vw, 480px);
+  /* sfuma verso il testo: i punti non passano mai pieni sotto le parole */
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 38%);
+  mask-image: linear-gradient(to right, transparent 0, #000 38%);
+}
+.ef-fiore canvas { display: block; }
+.eroe:has(.ef-fiore) .emblema-logo { display: none; }
+@media (max-width: 991.98px) {
+  .ef-fiore { top: auto; bottom: 8%; right: -14%; width: 78vw; height: 78vw; opacity: .3; -webkit-mask-image: none; mask-image: none; }
+}
+
+/* ---- 6b. Luce che segue il mouse nell'eroe ---- */
+.ef-luce-on::after {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: radial-gradient(420px circle at var(--ef-mx, 70%) var(--ef-my, 30%), rgba(255, 255, 255, .16), transparent 60%);
+}
+
+/* ---- 4. Pulsante dei suoni: in basso a sinistra, lontano da telefono e «torna su» ---- */
+.ef-suoni {
+  position: fixed; left: 1.1rem; bottom: 1.1rem; z-index: 90;
+  display: inline-flex; align-items: center; gap: .4rem;
+  padding: .55rem .85rem; border: 1px solid var(--bordo); border-radius: 999px;
+  background: #fff; color: var(--verde-testo); font: inherit; font-size: .85rem; font-weight: 600;
+  box-shadow: var(--ombra); cursor: pointer;
+}
+.ef-suoni:hover { border-color: var(--verde-scuro); }
+.ef-suoni:focus-visible { outline: 3px solid var(--verde-scuro); outline-offset: 2px; }
+.ef-suoni[aria-pressed="true"] .ef-muto,
+.ef-suoni[aria-pressed="false"] .ef-onde { display: none; }
+
+/* ---- 7. Scia di vapore ---- */
+.ef-scia { position: fixed; inset: 0; z-index: 95; pointer-events: none; }
+
+/* ---- 4b. Transizioni fra pagine (browser che supportano le View Transitions) ---- */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition { navigation: auto; }
+  ::view-transition-old(root) { animation: ef-esce .32s cubic-bezier(.4, 0, .2, 1) both; }
+  ::view-transition-new(root) { animation: ef-entra .42s cubic-bezier(.2, .7, .2, 1) both; }
+}
+@keyframes ef-esce { to { opacity: 0; transform: translateY(-14px) scale(.985); filter: blur(3px); } }
+@keyframes ef-entra { from { opacity: 0; transform: translateY(18px); } }
+
+/* ---- Riduci movimento: tutto fermo ---- */
+@media (prefers-reduced-motion: reduce) {
+  .ef-fiore, .ef-scia, .ef-luce-on::after { display: none; }
+  .eroe:has(.ef-fiore) .emblema-logo { display: block; }
+  [data-ef-parallasse] { transform: none !important; }
+  .ef-loader-cuore img { animation: none; }
+}

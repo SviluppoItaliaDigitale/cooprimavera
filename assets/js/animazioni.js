@@ -180,6 +180,7 @@
   function avviaParticelle(spente) {
     var nodo = document.getElementById("hero-particelle");
     if (!nodo || spente || !window.particlesJS) return;
+    var interattive = (document.documentElement.getAttribute("data-effetti") || "").split(" ").indexOf("particelle") !== -1;
     particlesJS("hero-particelle", {
       particles: {
         number: { value: 46, density: { enable: true, value_area: 900 } },
@@ -190,7 +191,13 @@
         line_linked: { enable: true, distance: 140, color: "#9fc63d", opacity: .22, width: 1 },
         move: { enable: true, speed: 1.1, direction: "none", random: true, out_mode: "out" }
       },
-      interactivity: {
+      /* Con l'effetto «particelle» (docs/effetti.md) reagiscono in tutto l'eroe,
+         anche sotto i testi: si scostano dal mouse e il clic ne aggiunge altre */
+      interactivity: interattive ? {
+        detect_on: "window",
+        events: { onhover: { enable: true, mode: ["grab", "repulse"] }, onclick: { enable: true, mode: "push" }, resize: true },
+        modes: { grab: { distance: 170, line_linked: { opacity: .45 } }, repulse: { distance: 110, duration: .4 }, push: { particles_nb: 4 } }
+      } : {
         detect_on: "canvas",
         events: { onhover: { enable: true, mode: "grab" }, onclick: { enable: false }, resize: true },
         modes: { grab: { distance: 160, line_linked: { opacity: .4 } } }
