@@ -39,6 +39,9 @@ Alessandro, 20/11/2026: «Fai di questo una regola generale. Quello di chiedere 
 - Non inventi pronunce: ogni riga nuova ha la fonte (DiPI, Treccani o DOP) e la data.
 - Non togli righe esistenti dal dizionario senza una fonte che le smentisca.
 
+## Revisione finale del video (dal 30/11/2026, obbligatoria)
+Dopo il montaggio rivedi l'esito di `scripts/controlla-voce-video.py FILE.mp4 --testi motion/voce/NOME/testi.txt` (parole + fonemi: il riconoscitore delle parole da solo «corregge» e non sente errori come «paile» per «pile»). Per ogni frase segnalata decidi: errore da rifare, oppure rumore del controllo con il motivo (assimilazione regolare come «compatente», grafia del riconoscitore). Poi scrivi `motion/voce/NOME/verifica-voce.md`: elenco delle frasi, decisioni, riga `sha256 <impronta> <file>` per ogni MP4 pubblicato e, solo se nessun errore resta aperto, «APPROVATO PRONUNCIA». Senza questa riga `scripts/check-verifica-voce.py` blocca la PR. Ricorda alla regia: niente punti nel testo della voce (Damien li legge «punto»).
+
 ## Consegna
 - Testo pronto per la voce, una riga per frase, con gli accenti scritti.
 - Tabella **parola → pronuncia per la voce → IPA del DiPI → fonte**, con tutte le parole toccate e le righe aggiunte a `pronuncia.tsv`.
