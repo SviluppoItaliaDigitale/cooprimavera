@@ -47,6 +47,9 @@ Nota di consegna: serve a riprendere il lavoro da una sessione nuova.
   per il 2027 restano argomenti di stagione: prato in primavera, irrigazione,
   giardino che beve poco, diserbo, tinteggiature esterne, pannelli, idraulica
   (rose, rampicanti, blatte, ringhiere e salvavita fatti a gennaio e febbraio).
+- **Grafiche in 3D con ombre dal 1° gennaio 2027** (richiesta di Alessandro del 01/12/2026): il generatore
+  `social/grafiche/genera.js` usa lo stile 3D per i post con data dal 2027-01-01 (`DATA_STILE_3D`); i post di
+  dicembre restano com'erano. Prove senza toccare `static/social`: `--anteprima CARTELLA`.
 - **Gennaio 2027 (preparati il 14/11/2026, da approvare)**: n. 56-63, due a
   settimana, lunedì e giovedì alle 9 (4, 7, 11, 14, 18, 21, 25 e 28 gennaio):
   termosifoni (ENEA), zanzara tigre d'inverno (ISS), processionaria del pino
