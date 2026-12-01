@@ -5,7 +5,9 @@
 <section class="eroe gradiente-vivo"{{ if in $ef "mouse" }} data-ef-luce{{ end }}>
   <div id="hero-particelle" aria-hidden="true"></div>
   {{- if in $ef "3d" }}
-  <div class="ef-fiore" data-ef-3d aria-hidden="true"{{ if in $ef "parallasse" }} data-ef-parallasse="-0.18"{{ end }}></div>
+  {{- $l3f := (resources.Get "img/logo3d-fiore.png").Resize "560x webp q90" }}
+  {{- $l3a := (resources.Get "img/logo3d-ape.png").Resize "560x webp q90" }}
+  <div class="ef-fiore" data-ef-3d data-fiore="{{ $l3f.RelPermalink }}" data-ape="{{ $l3a.RelPermalink }}" aria-hidden="true"{{ if in $ef "parallasse" }} data-ef-parallasse="-0.18"{{ end }}></div>
   {{- end }}
   <div class="emblema-logo" aria-hidden="true">
     {{ with resources.Get "img/fiore.png" }}{{ with .Resize "400x webp q85" }}

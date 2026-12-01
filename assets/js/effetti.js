@@ -1,6 +1,6 @@
 /* Effetti «premium» attivabili su richiesta, pagina per pagina.
    Si accendono con il front matter `effetti = [...]` (o `params.effetti_sito` per tutto il sito):
-   3d, loader, parallasse, suoni, transizioni, particelle, mouse, scia (oppure "tutti"). Guida: docs/effetti.md.
+   3d, loader, parallasse, suoni, transizioni, particelle, mouse, scia, schede (oppure "tutti"). Guida: docs/effetti.md.
    JavaScript puro, nessuna libreria. Con «riduci movimento» restano solo i contenuti, fermi. */
 (function () {
   "use strict";
@@ -168,168 +168,64 @@
     });
   }
 
-  /* ================= 1 + 5 + 6. FIORE 3D a punti =================
-     Cinque petali a goccia come nel fiore del logo. Segue il mouse (mouse tracking),
-     si apre in mille punti con lo scroll e scansa il cursore (particelle interattive). */
+  /* ================= 1 + 6. LOGO 3D ================= */
   function avviaFiore3D() {
+    /* Il logo originale in 3D: il fiore (immagine vera del logo) prende spessore con strati
+       sovrapposti e ruota nello spazio seguendo il mouse; l'ape, ritagliata dallo stesso file,
+       gli vola davanti, oscilla e con lo scroll se ne va. Nessuna libreria: trasformazioni CSS 3D. */
     var box = document.querySelector("[data-ef-3d]");
     if (!box) return;
-    var cv = document.createElement("canvas"), cx = cv.getContext("2d");
-    box.appendChild(cv);
     var piccolo = innerWidth < 760;
-    var N = piccolo ? 1500 : 3200, punti = [];
-    var verdi = ["#9fc63d", "#b7d665", "#d8ec9c"], scuro = ["#627c26", "#7d9a35"];
-    var tanA = 0.32 / Math.sqrt(0.68 * 0.68 - 0.32 * 0.32), xTang = (0.68 * 0.68 - 0.32 * 0.32) / 0.68;
-    function dentroPetalo(x, y) {
-      if (Math.hypot(x - 0.68, y) <= 0.32) return true;
-      return x >= 0 && x <= xTang && Math.abs(y) <= x * tanA;
+    var scena = document.createElement("div"); scena.className = "ef-logo3d";
+    var fiore = document.createElement("div"); fiore.className = "ef-logo3d-fiore";
+    var ape = document.createElement("div"); ape.className = "ef-logo3d-ape";
+    var ombra = document.createElement("div"); ombra.className = "ef-logo3d-ombra";
+    var strati = piccolo ? 10 : 18, passo = piccolo ? 1.6 : 1.4;
+    for (var i = strati - 1; i >= 0; i--) { /* dal fondo al davanti: i bordi più scuri danno lo spessore */
+      var im = document.createElement("img");
+      im.src = box.getAttribute("data-fiore"); im.alt = ""; im.decoding = "async";
+      im.style.transform = "translateZ(" + (-i * passo).toFixed(1) + "px)";
+      if (i > 0) im.style.filter = "brightness(" + (0.55 + 0.25 * (1 - i / strati)).toFixed(2) + ")";
+      fiore.appendChild(im);
     }
-    /* petali disposti come nel logo (y verso il basso): in alto, in alto a sinistra (scuro),
-       in basso a sinistra, in basso, in basso a destra; in alto a destra resta il posto dell'ape */
-    var angoli = [-90, -155, 155, 100, 35];
-    var perPetalo = Math.floor(N * 0.19);
-    for (var k = 0; k < 5; k++) {
-      var ang = angoli[k] * Math.PI / 180, ca = Math.cos(ang), sa = Math.sin(ang);
-      for (var n = 0; n < perPetalo; n++) {
-        var x, y, bordo = n < perPetalo * 0.35;
-        if (bordo) { /* contorno: più punti sul bordo, il disegno si legge meglio */
-          var t = Math.random();
-          if (t < 0.62) { var th = (Math.random() * 1.62 - 0.81) * Math.PI; x = 0.68 + 0.32 * Math.cos(th); y = 0.32 * Math.sin(th); }
-          else { x = Math.random() * xTang; y = (Math.random() < 0.5 ? -1 : 1) * x * tanA; }
-        } else {
-          do { x = Math.random(); y = Math.random() * 0.64 - 0.32; } while (!dentroPetalo(x, y));
-        }
-        var z = 0.34 * x * x + (Math.random() - 0.5) * 0.02; /* petalo a coppa */
-        punti.push(nuovoPunto(x * ca - y * sa, x * sa + y * ca, z, k === 1 ? scuro : verdi, bordo));
-      }
+    for (var j = 5; j >= 0; j--) {
+      var ia = document.createElement("img");
+      ia.src = box.getAttribute("data-ape"); ia.alt = ""; ia.decoding = "async";
+      ia.style.transform = "translateZ(" + (-j * 1.2).toFixed(1) + "px)";
+      ape.appendChild(ia);
     }
-    while (punti.length < N) { /* cuore del fiore */
-      var u = Math.random() * 2 * Math.PI, r = Math.sqrt(Math.random()) * 0.09;
-      punti.push(nuovoPunto(Math.cos(u) * r, Math.sin(u) * r, 0.03 + Math.random() * 0.04, ["#ffffff", "#f4f8e8"], true));
-    }
-    function nuovoPunto(x, y, z, tav, bordo) {
-      var dx = Math.random() - 0.5, dy = Math.random() - 0.5, dz = Math.random() - 0.5, l = Math.hypot(dx, dy, dz) || 1;
-      return { x: x, y: y, z: z, dx: dx / l, dy: dy / l, dz: dz / l, v: 0.6 + Math.random() * 1.4,
-        c: tav[Math.floor(Math.random() * tav.length)], s: bordo ? 1.25 : 0.95, ox: 0, oy: 0 };
-    }
-
-    /* ---- L'ape del logo, fatta di punti scuri come nel disegno originale: testa con antenne
-       in alto, addome a strisce verso il basso a destra, ali grandi verso l'alto a destra.
-       Misure ricavate dal logo (petalo = 1). Vola sul posto, batte le ali e con lo scroll se ne va ---- */
-    var ape = [], ali = [];
-    var nero = "#11160b";
-    function puntoApe(x, y, z, s) { ape.push({ x: x, y: y, z: z, s: s, ox: 0, oy: 0 }); }
-    var ax0 = 0.84, ay0 = 0.52, al0 = Math.hypot(ax0, ay0); ax0 /= al0; ay0 /= al0; /* asse del corpo */
-    var px0 = ay0, py0 = -ax0;                                                     /* perpendicolare */
-    var testa = [0.28, -0.36], torace = [0.45, -0.25], addome0 = [0.55, -0.19], lungAddome = 0.67;
-    var nApe = piccolo ? 520 : 1000;
-    while (ape.length < nApe) {
-      var parte = Math.random(), v;
-      if (parte < 0.6) { /* addome: si allarga e poi finisce a punta; tre strisce vuote come nel logo */
-        var t = Math.random();
-        if ((t > 0.3 && t < 0.36) || (t > 0.52 && t < 0.58) || (t > 0.72 && t < 0.77)) continue;
-        var rag = 0.17 * Math.pow(Math.sin(Math.PI * Math.min(1, 0.08 + t * 0.95)), 0.8);
-        var an = Math.random() * 2 * Math.PI, rr2 = rag * (Math.random() < 0.6 ? 1 : Math.sqrt(Math.random()));
-        puntoApe(addome0[0] + ax0 * t * lungAddome + px0 * Math.cos(an) * rr2,
-                 addome0[1] + ay0 * t * lungAddome + py0 * Math.cos(an) * rr2, 0.14 + Math.sin(an) * rr2 * 0.6, 1.25);
-      } else if (parte < 0.8) {
-        v = sfera(0.12); puntoApe(torace[0] + v[0], torace[1] + v[1], 0.14 + v[2] * 0.6, 1.25);
-      } else if (parte < 0.92) {
-        v = sfera(0.095); puntoApe(testa[0] + v[0], testa[1] + v[1], 0.14 + v[2] * 0.6, 1.25);
-      } else { /* due antenne che salgono e si piegano in avanti */
-        var lato = Math.random() < 0.5 ? 0 : 0.07, s2 = Math.random();
-        puntoApe(testa[0] - 0.02 + lato + s2 * 0.06 + s2 * s2 * 0.08, testa[1] - 0.06 - s2 * 0.46, 0.14, 1.1);
-      }
-    }
-    var dirAla = [[0.84, -0.54], [0.55, -0.83]];   /* ala davanti e ala dietro */
-    var nAli = piccolo ? 340 : 700;
-    for (var j = 0; j < nAli; j++) {
-      var dietro = j % 2, uu, vv;
-      if (Math.random() < 0.4) { var t3 = Math.random() * 2 * Math.PI; uu = Math.cos(t3); vv = Math.sin(t3); }
-      else { do { uu = Math.random() * 2 - 1; vv = Math.random() * 2 - 1; } while (uu * uu + vv * vv > 1); }
-      ali.push({ u: (uu + 1) * (dietro ? 0.32 : 0.38), v: vv * (dietro ? 0.16 : 0.2), dietro: dietro, ox: 0, oy: 0 });
-    }
-    function sfera(rr) {
-      var a1 = Math.random() * 2 * Math.PI, b1 = Math.acos(2 * Math.random() - 1), r1 = rr * Math.cbrt(Math.random());
-      return [r1 * Math.sin(b1) * Math.cos(a1), r1 * Math.sin(b1) * Math.sin(a1), r1 * Math.cos(b1)];
-    }
-
-    var L = 0, A = 0, rotX = -0.3, rotY = 0, girata = 0, apertura = 0, visibile = true;
-    function misura() {
-      var r = box.getBoundingClientRect();
-      L = r.width; A = r.height;
-      cv.width = L * dpr; cv.height = A * dpr; cv.style.width = L + "px"; cv.style.height = A + "px";
-      cx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    }
-    misura(); window.addEventListener("resize", misura);
-    /* un solo ciclo di disegno alla volta, anche quando osservatore e visibilità lo richiamano */
+    scena.appendChild(fiore); scena.appendChild(ape);
+    box.appendChild(ombra); box.appendChild(scena);
+    var segue = on("mouse"), visibile = true, rx = 0, ry = 0, apertura = 0;
+    box.closest("section").addEventListener("touchmove", function (e) {
+      var t0 = e.touches[0]; puntatore.nx = t0.clientX / innerWidth * 2 - 1; puntatore.ny = t0.clientY / innerHeight * 2 - 1;
+    }, { passive: true });
     var richiesta = 0;
     function pianifica() { if (!richiesta) richiesta = requestAnimationFrame(disegna); }
     if ("IntersectionObserver" in window) new IntersectionObserver(function (v) { visibile = v[0].isIntersecting; if (visibile) pianifica(); }).observe(box);
     document.addEventListener("visibilitychange", function () { if (!document.hidden) pianifica(); });
-    var interattivo = on("particelle"), segue = on("mouse");
-    /* sul telefono il dito fa da cursore: i punti scansano il tocco */
-    box.closest("section").addEventListener("touchmove", function (e) {
-      var t0 = e.touches[0]; puntatore.x = t0.clientX; puntatore.y = t0.clientY; puntatore.dentro = true;
-    }, { passive: true });
-    var cY, sY, cX, sX, scala, ox, oy, cam = 2.6, mx, my, raggioSpinta;
-    function disegnaPunto(q, x, y, z, colore, dim0, alfa) {
-      var x1 = x * cY + z * sY, z1 = -x * sY + z * cY;
-      var y1 = y * cX - z1 * sX, z2 = y * sX + z1 * cX;
-      var prosp = cam / (cam + z2);
-      var sx = ox + x1 * scala * prosp, sy = oy + y1 * scala * prosp;
-      if (interattivo && puntatore.dentro) { /* il cursore scansa i punti, che poi tornano */
-        var ddx = sx + q.ox - mx, ddy = sy + q.oy - my, d2 = ddx * ddx + ddy * ddy;
-        if (d2 < raggioSpinta * raggioSpinta) { var dd = Math.sqrt(d2) || 1, forza = (1 - dd / raggioSpinta) * 10; q.ox += ddx / dd * forza; q.oy += ddy / dd * forza; }
-      }
-      q.ox *= 0.9; q.oy *= 0.9;
-      cx.globalAlpha = Math.max(0.3, Math.min(1, alfa * (0.8 + (1 - z2) * 0.25)));
-      cx.fillStyle = colore;
-      var dim = dim0 * prosp * (piccolo ? 1.5 : 2.2);
-      cx.fillRect(sx + q.ox - dim / 2, sy + q.oy - dim / 2, dim, dim);
-    }
     function disegna(ora) {
       richiesta = 0;
       if (!visibile || document.hidden) return;
       ora = ora || 0;
-      /* si apre quando il fiore comincia a uscire dallo schermo in alto (anche sul telefono, dove sta più in basso) */
       var bb = box.getBoundingClientRect();
-      var p = Math.min(1, Math.max(0, -bb.top / Math.max(1, bb.height * 0.75)));
+      var p = Math.min(1, Math.max(0, -bb.top / Math.max(1, bb.height * 0.8)));
       apertura += (p - apertura) * 0.08;
-      girata = Math.sin(ora * 0.0004) * 0.45 + apertura * 2.6; /* oscilla, non si mette mai di taglio */
-      var tx = -0.3 + (segue ? puntatore.ny * 0.4 : 0), ty = segue ? puntatore.nx * 0.6 : 0;
-      rotX += (tx - rotX) * 0.06; rotY += (ty - rotY) * 0.06;
-      cY = Math.cos(rotY + girata); sY = Math.sin(rotY + girata); cX = Math.cos(rotX); sX = Math.sin(rotX);
-      scala = Math.min(L, A) * (L < 600 ? 0.4 : 0.34); ox = L * 0.42; oy = A * (L < 600 ? 0.6 : 0.56); /* il fiore a sinistra, l'ape a destra */
-      var b = box.getBoundingClientRect(); mx = puntatore.x - b.left; my = puntatore.y - b.top;
-      raggioSpinta = Math.min(L, A) * 0.18;
-      var respiro = 1 + Math.sin(ora * 0.0012) * 0.02;
-      cx.clearRect(0, 0, L, A);
-      var svanisce = 1 - apertura * 0.75;
-      for (var i = 0; i < punti.length; i++) {
-        var q = punti[i], e = apertura * apertura * 1.8 * q.v;
-        disegnaPunto(q, (q.x + q.dx * e) * respiro, (q.y + q.dy * e) * respiro, q.z + q.dz * e, q.c, q.s, svanisce);
-      }
-      /* ape: vola sul posto, poi con lo scroll se ne va verso l'alto a destra */
-      var volo = apertura * apertura * 2.4;
-      var bx = Math.sin(ora * 0.0021) * 0.035 + volo * 0.9;
-      var by = Math.sin(ora * 0.0033) * 0.03 - volo * 0.7;
-      var vistaApe = 1 - apertura * 0.6;
-      for (var k2 = 0; k2 < ape.length; k2++) {
-        var w = ape[k2];
-        disegnaPunto(w, w.x + bx, w.y + by, w.z, nero, w.s, vistaApe);
-      }
-      var battito = Math.sin(ora * 0.045); /* circa sette battiti al secondo */
-      for (var k3 = 0; k3 < ali.length; k3++) {
-        var al = ali[k3], d = dirAla[al.dietro];
-        var fl = battito * 0.85 + (al.dietro ? 0.3 : 0);
-        var c1 = Math.cos(fl), s1 = Math.sin(fl);
-        /* l'ala parte dal torace e ruota attorno all'attacco, verso chi guarda e indietro */
-        var wx = torace[0] + bx + d[0] * al.u * c1 + (-d[1]) * al.v;
-        var wy = torace[1] + by + d[1] * al.u * c1 + d[0] * al.v;
-        disegnaPunto(al, wx, wy, 0.2 + al.u * s1, al.dietro ? "#2a331c" : nero, 1.1, 0.85 * vistaApe);
-      }
-      cx.globalAlpha = 1;
+      /* rotazione: oscillazione lenta + mouse (o dito); con lo scroll il fiore gira e si allontana */
+      var ty = Math.sin(ora * 0.0006) * 22 + (segue ? puntatore.nx * 30 : 0) + apertura * 200;
+      var tx = Math.sin(ora * 0.0009) * 8 - (segue ? puntatore.ny * 20 : 0) + apertura * 25;
+      ry += (ty - ry) * 0.07; rx += (tx - rx) * 0.07;
+      var sc = 1 - apertura * 0.35;
+      fiore.style.transform = "rotateX(" + rx.toFixed(2) + "deg) rotateY(" + ry.toFixed(2) + "deg) scale(" + sc.toFixed(3) + ")";
+      /* l'ape vola sul posto davanti al fiore, ondeggia, e con lo scroll vola via in alto a destra */
+      var volo = apertura * apertura;
+      var bx = Math.sin(ora * 0.0021) * 10 + volo * bb.width * 0.9;
+      var by = Math.sin(ora * 0.0033) * 8 - volo * bb.height * 0.8;
+      var rz = Math.sin(ora * 0.0027) * 6 - volo * 20;
+      ape.style.transform = "translate3d(" + bx.toFixed(1) + "px," + by.toFixed(1) + "px,46px) rotateX(" + (rx * 0.6).toFixed(2) + "deg) rotateY(" + (ry * 0.35).toFixed(2) + "deg) rotateZ(" + rz.toFixed(2) + "deg)";
+      scena.style.opacity = (1 - apertura * 0.85).toFixed(3);
+      ombra.style.transform = "translateX(-50%) scale(" + (sc * (1 + Math.sin(ora * 0.0033) * 0.04)).toFixed(3) + ", 1)";
+      ombra.style.opacity = (0.55 * (1 - apertura)).toFixed(3);
       pianifica();
     }
     pianifica();
@@ -385,6 +281,63 @@
     }
   }
 
+  /* ================= 9. SCHEDE ANIMATE =================
+     Schede dei servizi, valori, notizie e foto: lampo di luce quando entrano nello schermo,
+     riflesso che segue il mouse, leggera rotazione e foto che scorrono con lo scroll;
+     pulsanti e voci degli elenchi attirati dal mouse. Usa le proprietà CSS «rotate» e
+     «translate», che si sommano alle animazioni già presenti senza toglierle. */
+  function avviaSchede() {
+    var schede = Array.prototype.slice.call(document.querySelectorAll("main [data-tilt], main .notizia-riga a, main .banda-immagine"));
+    if (!schede.length) return;
+    document.documentElement.classList.add("ef-schede-on");
+    schede.forEach(function (c) {
+      var r = document.createElement("span"); r.className = "ef-riflesso"; r.setAttribute("aria-hidden", "true");
+      c.appendChild(r);
+      if (mouseVero) c.addEventListener("pointermove", function (e) {
+        var b = c.getBoundingClientRect();
+        c.style.setProperty("--ef-gx", ((e.clientX - b.left) / b.width * 100).toFixed(1) + "%");
+        c.style.setProperty("--ef-gy", ((e.clientY - b.top) / b.height * 100).toFixed(1) + "%");
+      }, { passive: true });
+    });
+    if ("IntersectionObserver" in window) { /* lampo all'ingresso, una volta per scheda, in fila */
+      var io = new IntersectionObserver(function (voci) {
+        var n = 0;
+        voci.forEach(function (v) {
+          if (!v.isIntersecting) return;
+          var c = v.target; io.unobserve(c);
+          setTimeout(function () { c.classList.add("ef-lucida"); }, 120 * n++);
+        });
+      }, { threshold: 0.45 });
+      schede.forEach(function (c) { io.observe(c); });
+    }
+    /* rotazione e foto che scorrono, legate alla posizione nello schermo */
+    var foto = schede.map(function (c) { return c.querySelector("img"); });
+    var attesa = false;
+    function aggiorna() {
+      attesa = false;
+      var h = innerHeight;
+      for (var i = 0; i < schede.length; i++) {
+        var c = schede[i], b = c.getBoundingClientRect();
+        if (b.bottom < -50 || b.top > h + 50) continue;
+        var p = Math.max(-1, Math.min(1, (b.top + b.height / 2 - h / 2) / (h / 2)));
+        if (!c.classList.contains("banda-immagine")) c.style.rotate = "x " + (p * 9).toFixed(2) + "deg";
+        if (foto[i]) foto[i].style.translate = "0 " + (p * -14).toFixed(1) + "px";
+      }
+    }
+    window.addEventListener("scroll", function () { if (!attesa) { attesa = true; requestAnimationFrame(aggiorna); } }, { passive: true });
+    window.addEventListener("resize", aggiorna);
+    aggiorna();
+    /* pulsanti e voci degli elenchi attirati dal mouse */
+    if (mouseVero) document.querySelectorAll("main .bottone, main .settori li").forEach(function (el) {
+      el.addEventListener("pointermove", function (e) {
+        var b = el.getBoundingClientRect();
+        var dx = (e.clientX - b.left - b.width / 2) / b.width, dy = (e.clientY - b.top - b.height / 2) / b.height;
+        el.style.translate = (dx * 10).toFixed(1) + "px " + (dy * 8).toFixed(1) + "px";
+      }, { passive: true });
+      el.addEventListener("pointerleave", function () { el.style.translate = ""; });
+    });
+  }
+
   function avvia() {
     if (on("loader")) avviaLoader();
     if (on("suoni")) avviaSuoni();
@@ -394,6 +347,7 @@
     if (on("3d")) avviaFiore3D();
     if (on("mouse")) avviaLuce();
     if (on("scia")) avviaScia();
+    if (on("schede")) avviaSchede();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", avvia); else avvia();
 })();
