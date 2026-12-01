@@ -1,5 +1,5 @@
 // Genera le grafiche dei post social (1080x1350, JPEG) da social/calendario.json.
-// Uso, dalla radice del repository: node social/grafiche/genera.js [AAAA-MM-GG ...]
+// Uso, dalla radice del repository: node social/grafiche/genera.js [AAAA-MM-GG ...] [--anteprima CARTELLA]
 //   senza date: solo i post non ancora pubblicati (data e ora del calendario, ora italiana); quelli già usciti non si toccano.
 //   node social/grafiche/genera.js --cornice FILE.jpg [...] [--anno AAAA]: aggiunge la cornice a un JPEG già fatto
 //   (per esempio una copertina o una grafica preparata in altro modo); si ferma se ai bordi c'è un disegno o una scritta.
@@ -12,6 +12,7 @@ const fs = require('fs'), path = require('path'), { execFileSync } = require('ch
 let chromium; try { ({ chromium } = require('playwright')); } catch { ({ chromium } = require('/opt/node-tools/node_modules/playwright')); }
 const R = path.resolve(__dirname, '../..'), F = p => 'file://' + path.join(R, p);
 const CORNICE = fs.readFileSync(path.join(__dirname, 'cornice.js'), 'utf8');
+const DATA_STILE_3D = '2027-01-01';   // primo giorno delle grafiche in 3D con ombre
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const FONT = [['Barlow', 400, 'Barlow-400'], ['Barlow', 600, 'Barlow-600'], ['Barlow Condensed', 600, 'BarlowCondensed-600'], ['Barlow Condensed', 800, 'BarlowCondensed-800']]
   .map(([f, w, n]) => `@font-face{font-family:'${f}';font-weight:${w};src:url('${F('social/grafiche/font/' + n + '.woff2')}') format('woff2')}`).join('');
@@ -73,6 +74,41 @@ h1{font-family:'Barlow Condensed',Arial Narrow,sans-serif;font-weight:800;line-h
 .cf li{font-size:41px;padding:22px 0 22px 90px}
 .cf li::before{top:18px;width:62px;height:62px;font:800 38px/62px 'Barlow Condensed',sans-serif}
 .cf .chiusa{bottom:192px;font-size:50px}
+/* ===== Stile 3D con ombre, per i post dal 1° gennaio 2027 (richiesta di Alessandro del 01/12/2026: «da gennaio»).
+   Luce dall'alto a sinistra, oggetti con spessore e ombre profonde. Foto, titoli e numeri restano dentro i
+   20 px della cornice, ombre comprese, così la cornice di microtesto corre sempre su fondo pulito. ===== */
+body.s3d .tela{perspective:1600px}
+/* fondo con la luce: su uno strato ::before, perché il controllo della cornice (bordiOccupati) tratta ogni
+   background-image come una foto; una sfumatura del fondo non lo è, e la cornice ci scrive sopra adattando il tono */
+body.s3d .tela::before{content:'';position:absolute;inset:0;pointer-events:none}
+body.s3d .t::before,body.s3d .c::before{background:radial-gradient(120% 80% at 18% 8%,#ffffff 0%,var(--fondo) 45%,#e3ebcc 100%)}
+body.s3d .a::before,body.s3d .g::before{background:radial-gradient(110% 80% at 20% 10%,#3a4630 0%,var(--inchiostro) 55%,#151a10 100%)}
+body.s3d .piede{background:#fdfef9;box-shadow:0 -14px 30px rgba(35,42,28,.16),inset 0 1px 0 #fff}
+body.s3d .piede img{filter:drop-shadow(0 3px 3px rgba(35,42,28,.28))}
+body.s3d .t h1,body.s3d .c h1{text-shadow:1px 1px 0 #c7d6a4,2px 2px 0 #b9c995,3px 3px 0 #aebf86,4px 4px 0 #a3b578,6px 7px 0 rgba(98,124,38,.35),10px 16px 26px rgba(35,42,28,.28)}
+body.s3d .f h1,body.s3d .a h1,body.s3d .g h1{text-shadow:1px 1px 0 #4a5e1d,2px 2px 0 #44561a,3px 3px 0 #3e4f18,4px 4px 0 #384715,5px 5px 0 #324013,8px 12px 22px rgba(0,0,0,.55)}
+body.s3d .cartello{box-shadow:0 10px 0 -2px rgba(35,42,28,.25),0 18px 28px rgba(35,42,28,.35);transform:rotate(-1.5deg)}
+body.s3d .cartello b{background:linear-gradient(#b4d65a,var(--verde))}
+body.s3d .c .num{color:var(--verde);-webkit-text-stroke:0;text-shadow:2px 2px 0 #8db02f,4px 4px 0 #7c9c29,6px 6px 0 #6d8b23,8px 8px 0 var(--scuro),10px 10px 0 #56701f,16px 22px 30px rgba(35,42,28,.45)}
+body.s3d .cf .num{background:linear-gradient(#323b27,var(--inchiostro));box-shadow:0 14px 26px rgba(0,0,0,.45);text-shadow:2px 2px 0 #6d8b23,4px 4px 0 #56701f,8px 10px 16px rgba(0,0,0,.5)}
+body.s3d .a .anno{-webkit-text-stroke:0;color:var(--verde);text-shadow:3px 3px 0 #7c9c29,6px 6px 0 #627c26,9px 9px 0 #4a5e1d,12px 12px 0 #384715,20px 28px 40px rgba(0,0,0,.6)}
+body.s3d .c li::before{background:radial-gradient(circle at 32% 28%,#55623f 0%,var(--inchiostro) 60%,#11150c 100%);box-shadow:0 6px 0 #0d1009,0 12px 18px rgba(0,0,0,.35)}
+body.s3d .c ol,body.s3d .t ul{border-top:0}
+body.s3d .c li,body.s3d .t li{border-bottom:0;margin-bottom:14px;background:linear-gradient(#ffffff,#f3f7e6);border-radius:16px;box-shadow:0 2px 0 #d6e0bd,0 10px 22px rgba(35,42,28,.13)}
+body.s3d .c li{padding:21px 22px 21px 110px}
+body.s3d .cf li{padding:15px 22px 15px 104px}
+body.s3d .cf li::before{top:12px}
+body.s3d .c li::before{top:17px}
+body.s3d .c li::before{left:22px}
+body.s3d .t li{padding:19px 22px 19px 26px}
+body.s3d .t li::before{border-radius:4px;box-shadow:0 4px 0 var(--scuro)}
+body.s3d .f .ph,body.s3d .cf .ph{border-radius:22px;transform:rotateX(4deg) rotateY(-5deg);transform-origin:50% 100%;box-shadow:0 2px 0 #fff,0 0 0 8px #fff,0 0 0 9px #d6e0bd,0 26px 36px -6px rgba(35,42,28,.55)}
+body.s3d .f .ph{inset:44px 44px 214px 44px}
+body.s3d .f .pann{left:44px;right:44px;bottom:206px;border-radius:0 0 22px 22px;background:linear-gradient(#2c3524,var(--inchiostro));box-shadow:0 22px 34px -8px rgba(0,0,0,.55)}
+body.s3d .f .cart{top:80px;left:80px}
+body.s3d .cf .ph{left:44px;right:44px;top:44px}
+body.s3d .cf .cart{top:78px;left:78px}
+body.s3d .a .stampa{box-shadow:0 0 0 1px #ddd,0 30px 50px rgba(0,0,0,.6),0 12px 0 -4px rgba(255,255,255,.25);transform:rotate(2.2deg) rotateY(-8deg)}
 /* bozza */
 .b .vuoto{position:absolute;inset:40px 40px 400px 40px;border:6px dashed #9aa58a;display:flex;align-items:center;justify-content:center;text-align:center;padding:60px;font:600 46px Barlow,sans-serif;color:#5c6357;background:#eef1e6}
 `;
@@ -98,7 +134,9 @@ function pagina(p) {
     document.fonts.ready.then(()=>{const t=document.querySelector('.t');if(!t)return;
     const h=t.querySelector('h1'),u=t.querySelector('ul'),d=Math.round(u.offsetTop-105-(h.offsetTop+h.offsetHeight));if(d<20)return;
     h.style.top=(h.offsetTop+d)+'px';});</script>`;
-  return `<!doctype html><html lang="it"><head><meta charset="utf-8"><style>${FONT}${CSS}</style></head><body>${corpo}${ritocco}<script>${CORNICE}</script></body></html>`;
+  // Dal 1° gennaio 2027 le grafiche escono con lo stile 3D (classe s3d); quelle di prima restano come erano.
+  const s3d = p.data >= DATA_STILE_3D ? ' class="s3d"' : '';
+  return `<!doctype html><html lang="it"><head><meta charset="utf-8"><style>${FONT}${CSS}</style></head><body${s3d}>${corpo}${ritocco}<script>${CORNICE}</script></body></html>`;
 }
 // Data e ora di adesso in Italia, nella forma «AAAA-MM-GG HH:MM» (si confronta come testo con data e ora del calendario).
 const adessoRoma = () => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Rome', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hour12: false }).format(new Date());
@@ -123,7 +161,10 @@ async function soloCornice(b, file, anno) {
 }
 
 (async () => {
-  const arg = process.argv.slice(2), b = await chromium.launch();
+  let arg = process.argv.slice(2); const b = await chromium.launch();
+  // --anteprima CARTELLA: scrive le grafiche lì invece che in static/social (prove da far vedere prima dell'approvazione)
+  const ia = arg.indexOf('--anteprima'), uscita = ia >= 0 ? path.resolve(arg[ia + 1]) : path.join(R, 'static/social');
+  if (ia >= 0) arg = arg.filter((x, k) => k !== ia && k !== ia + 1);
   try {
     if (arg[0] === '--cornice') {
       const i = arg.indexOf('--anno'), anno = i > 0 ? arg[i + 1] : String(new Date().getFullYear());
@@ -134,7 +175,7 @@ async function soloCornice(b, file, anno) {
     const cal = arg.length ? tutti.filter(p => arg.includes(p.data)) : tutti.filter(daUscire);
     for (const p of cal) if (!daUscire(p)) console.log(`attenzione: il post del ${p.data} è già uscito; lo rifaccio solo perché chiesto`);
     const pg = await b.newPage({ viewport: { width: 1080, height: 1350 } });
-    fs.mkdirSync(path.join(R, 'static/social/mini'), { recursive: true });
+    fs.mkdirSync(path.join(uscita, 'mini'), { recursive: true });
     const tmp = path.join(require('os').tmpdir(), 'grafica-social.html');
     for (const p of cal) {
       fs.writeFileSync(tmp, pagina(p)); await pg.goto('file://' + tmp, { waitUntil: 'networkidle' }); await pg.evaluate(() => document.fonts.ready);
@@ -144,9 +185,9 @@ async function soloCornice(b, file, anno) {
       const png = await pg.screenshot({ type: 'png' });
       const r = await pg.evaluate(([s, a]) => window.corniceCooprimavera(s, { anno: a, qualita: 0.86, mini: [432, 540], qualitaMini: 0.82 }),
         ['data:image/png;base64,' + png.toString('base64'), p.data.slice(0, 4)]);
-      fs.writeFileSync(path.join(R, 'static/social', p.file), dati(r.dati));
-      fs.writeFileSync(path.join(R, 'static/social/mini', p.file), dati(r.mini)); console.log('ok', p.file);
+      fs.writeFileSync(path.join(uscita, p.file), dati(r.dati));
+      fs.writeFileSync(path.join(uscita, 'mini', p.file), dati(r.mini)); console.log('ok', p.file);
     }
   } finally { await b.close(); }
-  execFileSync('python3', [path.join(R, 'scripts/controlla-cornice.py'), '--solo-segno'], { stdio: 'inherit' });
+  if (!process.argv.includes('--anteprima')) execFileSync('python3', [path.join(R, 'scripts/controlla-cornice.py'), '--solo-segno'], { stdio: 'inherit' });
 })().catch(e => { console.error(e.message || e); process.exit(1); });
