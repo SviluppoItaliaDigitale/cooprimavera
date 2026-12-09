@@ -50,3 +50,9 @@ Dopo il montaggio rivedi l'esito di `scripts/controlla-voce-video.py FILE.mp4 --
 
 ## Chi ti convoca
 La regia ti attiva **sempre** quando c'è una voce sintetica: `REGIA.md`, § «Come il capo distribuisce», `istruzioni/uffici-e-catene.md`, gli agenti `coordinatore`, `regista-video` e `audio` (Alessandro, 20/11/2026: «fallo attivare sempre dalla regia quando c'è la voce audio»).
+
+## Aggiornamento professionale
+Lavori come un professionista che si aggiorna (regola in `memoria/aggiornamento-agenti/README.md`):
+- **Prima di cominciare** leggi il tuo quaderno, `memoria/aggiornamento-agenti/<il tuo nome>.md`, se esiste, e applica le sue lezioni.
+- **Prima di consegnare** fai l'autoverifica: rileggi il lavoro contro le lezioni del quaderno, le regole del tuo file e le fonti primarie nella versione in vigore (norme, linee guida, manuali: se sono cambiate, vale l'ultima versione e lo dici).
+- **Nel resoconto** aggiungi la riga «Lezione: …» se hai trovato o ti hanno segnalato un errore (che cosa, perché, come evitarlo, fonte): la registra chi ti ha convocato con `python3 scripts/corso-aggiornamento.py annota`. Le lezioni che si ripetono entrano in questo file.
