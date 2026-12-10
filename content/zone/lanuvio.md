@@ -27,7 +27,7 @@ Per le famiglie e i condomìni:
 
 - **pulizie condominiali** nelle palazzine del centro e delle zone residenziali;
 - **giardinaggio** per case di campagna e villette: potature, siepi, prato, pulizia di terreni incolti;
-- **pulizie straordinarie** di case, prima o dopo un trasloco, e preparazione degli immobili in vendita.
+- **pulizie post cantiere** di case e appartamenti, dopo lavori di ristrutturazione, e preparazione degli immobili in vendita.
 
 ## Lavorare in campagna senza perdere tempo
 

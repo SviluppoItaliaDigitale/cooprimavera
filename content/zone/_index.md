@@ -7,7 +7,7 @@ testo_finale: |
 
   La sede operativa di Cooprimavera è ad **Ariccia**, in via Giuseppe Lugli, con ufficio e magazzino: da qui le squadre partono ogni mattina verso gli appalti di Roma e dei Castelli Romani. Essere sul posto significa **tempi di intervento brevi**, sopralluoghi rapidi e la possibilità di intervenire in urgenza, ad esempio per una sanificazione dopo un caso di contagio o per una disinfestazione improvvisa.
 
-  Conosciamo il territorio e le sue esigenze: dai condomìni delle zone residenziali agli uffici e alle aziende lungo la via Appia e la via Nettunense, dalle scuole e dagli enti pubblici dei comuni alle attività di ristorazione e ricettive che lavorano con i visitatori del lago di Albano e delle ville storiche.
+  Conosciamo il territorio e le sue esigenze: dai condomìni delle zone residenziali agli uffici e alle aziende lungo la via Appia e la via Nettunense, dalle scuole e dagli enti pubblici dei comuni alle attività di ristorazione che lavorano con i visitatori del lago di Albano e delle ville storiche.
 faq:
   - domanda: "Fate interventi anche fuori dai Castelli Romani?"
     risposta: "Sì. Oltre ai Castelli Romani lavoriamo stabilmente a **Roma** e valutiamo richieste in tutta la provincia. Per interventi lontani dalla sede consigliamo contratti periodici o lavori di una certa dimensione, così da organizzare al meglio squadre e spostamenti."

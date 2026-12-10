@@ -388,7 +388,13 @@ def pubblica_video(rete, testo, video, **prog):
 def a_modifica(rete, ident, testo, **_):
     if rete == "ig":
         esci("Instagram non permette di modificare la didascalia di un post pubblicato: va eliminato e ripubblicato")
-    esito(chiama("POST", richiedi("id", ident), message=richiedi("testo", testo)), f"Testo del post `{ident}` aggiornato")
+    r = chiama("POST", richiedi("id", ident), message=richiedi("testo", testo))
+    # Post con foto (quelli del calendario): Meta rifiuta la modifica sia del post (#100) sia della didascalia
+    # della foto (#10), prova del 10/12/2026; il testo si cambia a mano dall'app di Facebook.
+    if "errore" in r and r.get("codice_meta") == 100:
+        esci(f"{r['errore']}. Meta non permette a questa app di modificare i post con foto: "
+             "il testo si cambia a mano dall'app o dal sito di Facebook (Modifica post)")
+    esito(r, f"Testo del post `{ident}` aggiornato")
 
 
 def a_elimina(rete, ident, conf, **_):

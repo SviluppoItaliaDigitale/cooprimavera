@@ -46,6 +46,9 @@ permessi pubblicitari e di negozio.
 
 Limiti della piattaforma: su Instagram un post pubblicato non si modifica (si
 elimina e si ripubblica); su Facebook si riscrive il testo ma non le immagini.
+I post di Facebook con foto (quelli del calendario) però non si modificano dall'app:
+Meta rifiuta sia il post (#100) sia la didascalia della foto (#10), prova del
+10/12/2026; il testo si cambia a mano dall'app o dal sito di Facebook.
 
 ## Gestione da qualsiasi dispositivo («🛠️ Gestione social»)
 

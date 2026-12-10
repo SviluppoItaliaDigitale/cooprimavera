@@ -29,7 +29,7 @@ lavori: ["lavori/2015-palestra-scuola-francesco-de-sanctis", "lavori/2013-sala-o
 servizi: ["servizi-comuni-enti", "giardinaggio", "pulizie-professionali", "servizi-ausiliari", "sanificazioni", "portierato", "forniture-igieniche"]
 faq:
   - domanda: "Lavorate anche per scuole private e strutture sanitarie?"
-    risposta: "Sì: gli ausiliari scolastici li forniamo a istituti **pubblici e privati**, e puliamo anche **strutture sanitarie e socio-assistenziali**, case di cura, alberghi, convitti e caserme."
+    risposta: "Sì: gli ausiliari scolastici li forniamo a istituti **pubblici e privati**, e puliamo anche **strutture sanitarie e socio-assistenziali**, case di cura, convitti e caserme."
   - domanda: "Fate anche la raccolta dei rifiuti?"
     risposta: "No: raccolta e trasporto dei rifiuti urbani restano al gestore del servizio di igiene urbana del comune. Noi ci occupiamo della **pulizia e del decoro** di strade, piazze e spazi pubblici."
   - domanda: "In quali comuni intervenite?"

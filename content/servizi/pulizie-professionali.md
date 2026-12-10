@@ -11,7 +11,7 @@ faq:
   - domanda: "Quanto costa un'impresa di pulizie a Roma e nei Castelli Romani?"
     risposta: "Il prezzo dipende da **metratura, frequenza e tipo di ambiente**: per questo il sopralluogo è obbligatorio e gratuito. Dopo averlo fatto ricevi un preventivo chiaro, a canone mensile per i contratti continuativi o a corpo per gli interventi singoli."
   - domanda: "Lavorate anche per i privati o solo per le aziende?"
-    risposta: "Entrambi. Oltre a uffici, condomìni, scuole ed enti, eseguiamo per i **privati** pulizie straordinarie, sgrossi post cantiere, pulizia vetrate e sanificazioni, e per agenzie immobiliari e aste giudiziarie la [pulizia degli immobili in vendita](/servizi/valorizzazione-immobili/)."
+    risposta: "Entrambi. Oltre a uffici, condomìni, scuole ed enti, nelle case e negli appartamenti facciamo solo la **pulizia post cantiere**, dopo lavori di ristrutturazione, e la [pulizia degli immobili da vendere o affittare](/servizi/valorizzazione-immobili/), per privati, agenzie immobiliari e aste giudiziarie: non facciamo pulizie domestiche ordinarie."
   - domanda: "Quali prodotti usate?"
     risposta: "Prodotti professionali **Sanitec di Italchimica**, con linee **Ecolabel** e conformi ai **CAM**, e prodotti idonei alle procedure **HACCP** per le attività alimentari. Le schede tecniche e di sicurezza sono disponibili su richiesta."
   - domanda: "Il personale è assicurato e formato?"
@@ -64,9 +64,9 @@ Il nostro servizio di pulizia post cantiere è essenziale per rendere rapidament
 
 Pietra, cotto e mosaici rovinati da muffa, calcare o sporco di anni si recuperano con il prodotto giusto e la macchina giusta: **monospazzola**, detergenti specifici come l'acido tamponato per la pietra, poi i **trattamenti protettivi** antiusura e antisporco e, dove serve, la lucidatura. Alcuni esempi nel [registro dei lavori](/lavori/).
 
-## Strutture sanitarie, alberghi, caserme e beni storici
+## Strutture sanitarie, convitti, caserme e beni storici
 
-Puliamo anche **strutture sanitarie e socio-assistenziali**, **alberghi e convitti**, **caserme** ed edifici e **beni di interesse storico e artistico**, pubblici e privati, con prodotti e metodi adatti a ogni ambiente. Per le attività di supporto (riassetto camere, cucine, ausiliari) vedi i [servizi ausiliari](/servizi/servizi-ausiliari/).
+Puliamo anche **strutture sanitarie e socio-assistenziali**, **convitti**, **caserme** ed edifici e **beni di interesse storico e artistico**, pubblici e privati, con prodotti e metodi adatti a ogni ambiente. Per le attività di supporto (riassetto camere, cucine, ausiliari) vedi i [servizi ausiliari](/servizi/servizi-ausiliari/).
 
 ## Pulizia palestre
 

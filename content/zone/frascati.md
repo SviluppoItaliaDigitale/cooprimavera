@@ -2,7 +2,7 @@
 title: "Frascati"
 titolo_seo: "Impresa di pulizie a Frascati: uffici, condomini, sanificazioni | Cooprimavera"
 description: "Pulizie, sanificazioni, disinfestazioni, giardinaggio e portierato a Frascati, Grottaferrata e Monte Porzio. Cooprimavera, impresa multiservizi dei Castelli."
-sottotitolo: "Uffici, centri di ricerca, strutture ricettive, condomìni e ville storiche dei Colli Tuscolani."
+sottotitolo: "Uffici, centri di ricerca, ristoranti, condomìni e ville storiche dei Colli Tuscolani."
 distanza: "a circa venticinque minuti da Frascati"
 weight: 50
 faq:
@@ -12,13 +12,13 @@ faq:
     risposta: "Sì: la manutenzione di **giardini di ville e residenze storiche** richiede potature rispettose delle specie, cura di siepi formali e prati, gestione degli impianti di irrigazione. I nostri giardinieri sono attrezzati anche per interventi in quota."
 ---
 
-**Frascati** è il centro dei Colli Tuscolani e uno dei poli di uffici, ricerca e turismo dei Castelli Romani: sedi di aziende e istituti, strutture ricettive e di ristorazione, ville storiche e quartieri residenziali. Cooprimavera raggiunge Frascati dalla sede di Ariccia in circa venticinque minuti e serve anche i comuni vicini di **Grottaferrata, Monte Porzio Catone, Monte Compatri e Rocca di Papa**.
+**Frascati** è il centro dei Colli Tuscolani e uno dei poli di uffici, ricerca e turismo dei Castelli Romani: sedi di aziende e istituti, ristoranti, ville storiche e quartieri residenziali. Cooprimavera raggiunge Frascati dalla sede di Ariccia in circa venticinque minuti e serve anche i comuni vicini di **Grottaferrata, Monte Porzio Catone, Monte Compatri e Rocca di Papa**.
 
 ## Cosa facciamo a Frascati
 
 - **Pulizie di uffici e sedi aziendali**, comprese le realtà legate ai centri di ricerca e alle società tecnologiche presenti nell'area tuscolana, con passaggi fuori orario e personale riservato.
 - **Pulizie condominiali** e di residence nelle zone residenziali di Frascati e Grottaferrata.
-- **Pulizie per hotel, B&B, ristoranti e cantine**: camere, sale, cucine con procedure HACCP e superfici igienizzate per l'accoglienza dei visitatori.
+- **Pulizie per ristoranti e cantine**: sale, cucine con procedure HACCP e superfici igienizzate per l'accoglienza dei visitatori.
 - **Pulizia vetrate** di negozi, uffici e vetrine del centro storico, anche in altezza.
 - **Sanificazioni** di uffici, palestre, scuole e studi medici.
 - **Giardinaggio** per ville, giardini storici, aree verdi condominiali e aziendali: potature anche ad alto fusto, siepi, prati, irrigazione.
