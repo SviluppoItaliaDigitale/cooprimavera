@@ -23,7 +23,7 @@ Nel febbraio 2014 abbiamo [bonificato un terreno sopra il lago](/lavori/2014-bon
 - **Pulizia di terreni incolti** e terrazzamenti invasi da rovi e sterpaglie, con trinciatrice e decespugliatori.
 - **Manutenzione di giardini e orti** di case e ville: potature, siepi, prato, irrigazione.
 - **Pulizie post cantiere** di case e seconde case, dopo lavori di ristrutturazione.
-- **Pulizie e sanificazioni di ristoranti, bar e strutture ricettive**, con procedure HACCP per cucine e sale.
+- **Pulizie e sanificazioni di ristoranti e bar**, con procedure HACCP per cucine e sale.
 - **Disinfestazioni**: zanzare nella stagione calda, vespe, roditori in cantine e magazzini.
 - **Allestimenti** per feste e cerimonie, con sedie e moquette.
 
