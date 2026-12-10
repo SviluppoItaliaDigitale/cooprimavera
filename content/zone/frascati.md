@@ -18,7 +18,7 @@ faq:
 
 - **Pulizie di uffici e sedi aziendali**, comprese le realtà legate ai centri di ricerca e alle società tecnologiche presenti nell'area tuscolana, con passaggi fuori orario e personale riservato.
 - **Pulizie condominiali** e di residence nelle zone residenziali di Frascati e Grottaferrata.
-- **Pulizie per hotel, B&B, ristoranti e cantine**: camere, sale, cucine con procedure HACCP e superfici igienizzate per l'accoglienza dei visitatori.
+- **Pulizie per hotel, ristoranti e cantine**: camere, sale, cucine con procedure HACCP e superfici igienizzate per l'accoglienza dei visitatori.
 - **Pulizia vetrate** di negozi, uffici e vetrine del centro storico, anche in altezza.
 - **Sanificazioni** di uffici, palestre, scuole e studi medici.
 - **Giardinaggio** per ville, giardini storici, aree verdi condominiali e aziendali: potature anche ad alto fusto, siepi, prati, irrigazione.
