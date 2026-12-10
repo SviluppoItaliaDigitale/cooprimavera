@@ -1,7 +1,7 @@
 ---
 title: "Colonna"
-titolo_seo: "Impresa di pulizie a Colonna: case, condomini, giardini | Cooprimavera"
-description: "Pulizie di case, condomìni e locali, giardinaggio, disinfestazioni e sanificazioni a Colonna, sui Castelli Romani lungo la via Casilina. Sopralluogo gratuito."
+titolo_seo: "Impresa di pulizie a Colonna: condomini, negozi, giardini | Cooprimavera"
+description: "Pulizie di condomìni e locali, pulizie post cantiere, giardinaggio, disinfestazioni e sanificazioni a Colonna, sui Castelli Romani lungo la via Casilina. Sopralluogo gratuito."
 sottotitolo: "Il paese sulla collina sopra la via Casilina: case, condomìni, giardini e attività del borgo."
 distanza: "a circa quaranta minuti da Colonna"
 weight: 170
@@ -16,7 +16,7 @@ faq:
 
 ## Cosa facciamo a Colonna
 
-- **Pulizie di case e appartamenti**, anche straordinarie: dopo un trasloco, dopo lavori di ristrutturazione, prima di affittare o vendere.
+- **Pulizie post cantiere** di case e appartamenti, dopo lavori di ristrutturazione.
 - **Pulizie condominiali** e delle parti comuni.
 - **Pulizie di negozi, studi e piccoli uffici**, con passaggi fuori dall'orario di apertura.
 - **Giardinaggio** per villette e giardini: prato, siepi, potature e pulizia di terreni incolti.

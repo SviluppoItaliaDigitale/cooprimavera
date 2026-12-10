@@ -21,7 +21,7 @@ Un territorio di salite, boschi e case con giardino chiede soprattutto cura del 
 - **Giardinaggio**: potature d'alto fusto, siepi, prati, irrigazione, pulizia di terrazzamenti e scarpate.
 - **Pulizie condominiali** di scale, androni, ascensori, garage e cortili, con un referente unico per l'amministratore.
 - **Pulizie di uffici, negozi e studi** del centro e delle frazioni, con la frequenza che serve: giornaliera, settimanale o su chiamata.
-- **Pulizie straordinarie di case**: prima di un trasloco, dopo lavori di ristrutturazione, per preparare un immobile alla vendita.
+- **Pulizie post cantiere di case**, dopo lavori di ristrutturazione, e preparazione degli immobili in vendita.
 - **Disinfestazioni**: vespe e calabroni nei sottotetti, roditori in cantine e rimesse, trattamenti contro le zanzare nella stagione calda.
 - **Sanificazioni** di uffici, studi medici e palestre.
 - **Allestimenti** per feste e manifestazioni, con palco modulare, sedie e moquette.

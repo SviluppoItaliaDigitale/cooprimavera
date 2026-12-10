@@ -20,7 +20,7 @@ faq:
 
 **Per aziende, magazzini e laboratori**: pulizie di uffici e locali, pulizia di vetrate e pannelli fotovoltaici, sanificazioni degli ambienti di lavoro, derattizzazioni e disinfestazioni programmate.
 
-E per tutti: [sanificazioni](/servizi/sanificazioni/) di ambulatori, palestre e locali aperti al pubblico, pulizie straordinarie dopo lavori o traslochi, [portierato](/servizi/portierato/) per condomìni e sedi.
+E per tutti: [sanificazioni](/servizi/sanificazioni/) di ambulatori, palestre e locali aperti al pubblico, pulizie post cantiere dopo lavori, [portierato](/servizi/portierato/) per condomìni e sedi.
 
 ## Un comune lontano, un calendario fisso
 

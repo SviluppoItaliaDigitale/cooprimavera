@@ -8,8 +8,8 @@ weight: 10
 faq:
   - domanda: "Dove si trova la sede di Cooprimavera ad Ariccia?"
     risposta: "In **via Giuseppe Lugli 2/4**, nella zona di Monte Gentile: qui ci sono l'ufficio e il magazzino con attrezzature e prodotti. L'ingresso è dalla via adiacente, tra il parcheggio del supermercato e l'autolavaggio. Gli orari sono lun–gio 9:00–14:00 e ven 9:00–18:00."
-  - domanda: "Fate pulizie una tantum per privati ad Ariccia?"
-    risposta: "Sì: oltre ai contratti periodici per aziende e condomìni, ad Ariccia interveniamo anche per **pulizie straordinarie**, sgrossi dopo lavori, sanificazioni e giardinaggio per privati. Il sopralluogo è gratuito."
+  - domanda: "Lavorate anche per i privati ad Ariccia?"
+    risposta: "Sì: oltre ai contratti periodici per aziende e condomìni, per i privati facciamo giardinaggio, disinfestazioni e, nelle case e negli appartamenti, la **pulizia post cantiere** dopo lavori di ristrutturazione. Non facciamo pulizie domestiche ordinarie. Il sopralluogo è gratuito."
 ---
 
 Ariccia è la **sede operativa di Cooprimavera**: qui, in via Giuseppe Lugli, abbiamo l'ufficio e il magazzino da cui ogni mattina partono le squadre. Per le imprese, i condomìni e le famiglie di Ariccia questo significa il vantaggio di un fornitore **a pochi minuti di distanza**, che conosce il paese e può passare per un sopralluogo o un intervento urgente in giornata.

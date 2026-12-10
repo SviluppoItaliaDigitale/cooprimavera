@@ -12,12 +12,12 @@ faq:
     risposta: "Sì: per **case vacanza, B&B e strutture ricettive** offriamo pulizie e sanificazioni programmate tra un soggiorno e l'altro, con cambio biancheria su richiesta e rifornimento dei materiali igienici."
 ---
 
-**Castel Gandolfo**, sul lago Albano, è un comune residenziale e turistico a dieci minuti dalla sede di Cooprimavera: ville e residenze con grandi giardini, ristoranti e strutture ricettive che accolgono i visitatori delle ville pontificie, condomìni e attività commerciali del borgo e delle zone verso la via Appia. Qui la richiesta più frequente riguarda il **verde** e la cura di **case e strutture ricettive**.
+**Castel Gandolfo**, sul lago Albano, è un comune residenziale e turistico a dieci minuti dalla sede di Cooprimavera: ville e residenze con grandi giardini, ristoranti e strutture ricettive che accolgono i visitatori delle ville pontificie, condomìni e attività commerciali del borgo e delle zone verso la via Appia. Qui la richiesta più frequente riguarda il **verde** di ville e residenze e le **strutture ricettive**.
 
 ## Cosa facciamo a Castel Gandolfo
 
 - **Giardinaggio e manutenzione del verde** per ville, residenze e condomìni: potature di alberi ad alto fusto, siepi, prati, impianti di irrigazione, pulizia di vialetti e aree esterne.
-- **Pulizie di ville e abitazioni private**, straordinarie o programmate, anche in occasione di aperture stagionali.
+- **Pulizie post cantiere** di ville e abitazioni, dopo lavori di ristrutturazione.
 - **Pulizie per ristoranti, bar e strutture ricettive** con vista lago: cucine con procedure HACCP, sale, camere e servizi.
 - **Pulizie e sanificazioni di case vacanza e B&B** tra un soggiorno e l'altro.
 - **Pulizie condominiali** nelle zone residenziali del comune.

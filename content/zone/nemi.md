@@ -1,7 +1,7 @@
 ---
 title: "Nemi"
-titolo_seo: "Pulizie e giardinaggio a Nemi: terreni, case, locali | Cooprimavera"
-description: "Giardinaggio, pulizia di terreni, pulizie di case e locali, disinfestazioni a Nemi. Nel 2014 abbiamo bonificato un terreno sopra il lago."
+titolo_seo: "Pulizie e giardinaggio a Nemi: terreni, giardini, locali | Cooprimavera"
+description: "Giardinaggio, pulizia di terreni, pulizie di locali e post cantiere, disinfestazioni a Nemi. Nel 2014 abbiamo bonificato un terreno sopra il lago."
 sottotitolo: "Il borgo sul lago di Nemi, con i terrazzamenti, i giardini e i locali che accolgono i visitatori."
 distanza: "a circa un quarto d'ora da Nemi"
 weight: 110
@@ -22,7 +22,7 @@ Nel febbraio 2014 abbiamo [bonificato un terreno sopra il lago](/lavori/2014-bon
 
 - **Pulizia di terreni incolti** e terrazzamenti invasi da rovi e sterpaglie, con trinciatrice e decespugliatori.
 - **Manutenzione di giardini e orti** di case e ville: potature, siepi, prato, irrigazione.
-- **Pulizie di case**, anche seconde case da riaprire dopo mesi di chiusura.
+- **Pulizie post cantiere** di case e seconde case, dopo lavori di ristrutturazione.
 - **Pulizie e sanificazioni di ristoranti, bar e strutture ricettive**, con procedure HACCP per cucine e sale.
 - **Disinfestazioni**: zanzare nella stagione calda, vespe, roditori in cantine e magazzini.
 - **Allestimenti** per feste e cerimonie, con sedie e moquette.
