@@ -153,7 +153,7 @@ I testi delle routine di Claude che lavorano qui sono in `docs/routine/` (indice
 ## Lavori in corso
 
 - Vedi `docs/stato-lavori.md` § «Da decidere / da fare» (aggiornato al 3/10/2026). Nessun ramo a metà al 11/10/2026.
-- **Manuali per i dipendenti (dal 12/12/2026, preso da Claude).** Sei manuali fatti e approvati (PR #138). Su scelta del presidente stanno solo nella sua cartella privata di Drive «Cooprimavera › Manuali per i dipendenti» (PDF) con «Testi da modificare» (testi e punti da confermare); nel repository resta `manuali/genera.py` (istruzioni in `manuali/README.md`). **Prossimo passo:** risposte del presidente ai punti da confermare, poi testi completati, PDF rifatti e ricaricati su Drive.
+- **Manuali per i dipendenti (dal 12/12/2026, preso da Claude).** Seconda edizione fatta il 12/12/2026: sette manuali (pulizie, eventi, disinfestazioni, piccole manutenzioni, verde e decoro, portierato e reception, facchinaggio consegne e rifornimenti), con leggi del settore, schede da spuntare, «perché si fa così», trucchi del mestiere con la fonte e «come spiegarlo al cliente»; ogni manuale verificato sulle fonti primarie da una revisione separata. Su scelta del presidente stanno solo nella sua cartella privata di Drive «Cooprimavera › Manuali per i dipendenti» (PDF e «LEGGIMI - seconda edizione e punti da confermare»), con i testi in «Testi da modificare»; nel repository resta `manuali/genera.py` (istruzioni in `manuali/README.md`, controllo bloccante del colore del panno del bidet con prove a ogni avvio, PR #142). **Prossimo passo:** risposte del presidente ai punti del LEGGIMI (fra cui iscrizione all'Albo degli autotrasportatori e uso dei furgoni del cliente), poi testi completati, PDF rifatti e ricaricati su Drive.
 
 ## Richieste
 
