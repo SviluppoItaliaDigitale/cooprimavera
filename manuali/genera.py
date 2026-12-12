@@ -81,6 +81,35 @@ tr { break-inside: avoid; }
 blockquote { margin: 3mm 0; padding: 2.5mm 4mm; border-left: 2.2pt solid var(--rosso); background: #fbf1f0;
              break-inside: avoid; }
 blockquote p:last-child { margin-bottom: 0; }
+/* Riquadri colorati: il tipo si riconosce dalla prima parola in grassetto («> **In pillole.** …»). */
+blockquote.box { position: relative; border: 0; border-left: 3mm solid var(--b); background: var(--bf);
+                 border-radius: 0 1.5mm 1.5mm 0; padding: 3mm 4mm 3mm 4.5mm; }
+blockquote.box > p:first-child > strong:first-child { display: inline-block; background: var(--b); color: #fff;
+                 padding: .2mm 2.2mm; border-radius: 1mm; margin-right: 1.5mm; font-size: 9.6pt; letter-spacing: .02em; }
+blockquote.box ul, blockquote.box ol { margin-bottom: 0; }
+.box-pillole { --b: var(--c, #627c26); --bf: #f4f8e8; border: .8pt solid var(--b) !important; border-left-width: 3mm !important; }
+.box-pillole ul { columns: 2; column-gap: 7mm; }
+.box-pillole li { break-inside: avoid; }
+.box-attenzione { --b: #b3261e; --bf: #fbeceb; }
+.box-trucco { --b: #a86400; --bf: #fdf4e3; }
+.box-cliente { --b: #1d5fa8; --bf: #eaf2fb; }
+.box-ricorda { --b: #2e7d32; --bf: #edf6ee; }
+.box-dose { --b: #0f766e; --bf: #e7f5f3; }
+.box-tempi { --b: #6b4fa0; --bf: #f2eef9; }
+/* Tabelle: intestazione nel colore del capitolo e righe alterne, per leggerle a colpo d'occhio. */
+.capitolo th { background: var(--c); color: #fff; border-color: var(--c); }
+.capitolo tbody tr:nth-child(even) td { background: #f6f7f2; }
+td.panno { font-weight: 600; text-align: center; }
+/* «### Riepilogo del capitolo»: titolo su fascia nel colore del capitolo, con la tabella subito sotto. */
+h3.riepilogo { background: var(--c); color: #fff; padding: 1.2mm 3mm; margin-bottom: 0; border-radius: 1mm 1mm 0 0;
+               break-before: auto; }
+h3.riepilogo .seg { color: var(--c); }
+h3.riepilogo + table { margin-top: 0; break-inside: avoid; }
+.capitolo tbody tr td.panno-rosso { background: #c62828; color: #fff; }
+.capitolo tbody tr td.panno-giallo { background: #f9d71c; color: #232a1c; }
+.capitolo tbody tr td.panno-blu { background: #1d5fa8; color: #fff; }
+.capitolo tbody tr td.panno-verde { background: #2e7d32; color: #fff; }
+.capitolo tbody tr td.panno-bianco { background: #fff; color: #232a1c; outline: .8pt solid #9aa290; outline-offset: -1.6mm; }
 hr { border: 0; border-top: .6pt solid var(--bordo); margin: 5mm 0; }
 .pagina { break-before: page; height: 0; }
 code { font-family: 'DejaVu Sans Mono', monospace; font-size: 9pt; }
@@ -117,7 +146,8 @@ COLORI = ["#627c26", "#1d5fa8", "#c2410c", "#0f766e", "#a3233a", "#8a6d00", "#3f
 
 # Sezioni che si ripetono in ogni capitolo di lavoro: nell'indice generale non si elencano, in «Trova subito» nemmeno.
 RIPETUTE = {"che cosa stai facendo e a che cosa serve", "che cosa ti serve", "come si fa, passo per passo",
-            "come si fa ogni cosa", "errori da non fare", "controllo finale"}
+            "come si fa ogni cosa", "errori da non fare", "controllo finale", "riepilogo del capitolo",
+            "quando e quanto tempo"}
 
 # Microtesto in alto (cornice, regola grafica.md): da lontano è una riga grigia, ingrandendo si legge.
 TESTA = """<div style="width:100%;box-sizing:border-box;padding:0 17mm"><div style="font-family:Arial,sans-serif;font-size:4.5pt;
@@ -167,12 +197,36 @@ def converti(testo):
         sottotitolo, resto = m.group(1), resto[m.end():]
     # «<!-- pagina -->» su una riga: la scheda che segue comincia su una pagina nuova.
     resto = resto.replace("<!-- pagina -->", '<div class="pagina"></div>')
+    # In un riquadro «>», un elenco che segue subito l'etichetta va staccato con una riga «>» vuota, se manca.
+    resto = re.sub(r"(?m)^(>(?!\s*(?:[-*+]|\d+\.)\s)[^\n]*\S[^\n]*\n)(>\s*(?:[-*+]|\d+\.)\s)", r"\1>\n\2", resto)
     corpo = markdown.markdown(resto, extensions=["tables", "sane_lists"], output_format="html")
     # Caselle da spuntare: «- [ ] testo» diventa una casella vuota disegnata.
     corpo = re.sub(r"<li>\s*(?:<p>)?\[ \]\s*", "<li class=\"casella\">", corpo)
     corpo = re.sub(r"<ul>(\s*<li class=\"casella\">)", r'<ul class="caselle">\1', corpo)
+    corpo = riquadri(corpo)
+    # Caselle del codice colore dei panni: la casella che contiene solo il nome del colore prende quel colore.
+    corpo = re.sub(r"<td>(?:<strong>)?(Rosso|Giallo|Blu|Verde|Bianco)(?:</strong>)?</td>",
+                   lambda m: f'<td class="panno panno-{m.group(1).lower()}">{m.group(1)}</td>', corpo)
     corpo, voci = capitoli(corpo)
     return titolo, sottotitolo, corpo, voci
+
+
+# Prima parola in grassetto di un riquadro «>» → colore del riquadro.
+TIPI_RIQUADRO = [("in pillole", "pillole"), ("in breve", "pillole"), ("attenzione", "attenzione"),
+                 ("pericolo", "attenzione"), ("mai", "attenzione"), ("il trucco", "trucco"),
+                 ("come spiegarlo al cliente", "cliente"), ("al cliente", "cliente"), ("ricorda", "ricorda"),
+                 ("consiglio", "ricorda"), ("buona pratica", "ricorda"), ("dose", "dose"), ("le dosi", "dose"),
+                 ("miscela", "dose"), ("tempi", "tempi"), ("quando", "tempi"), ("misure", "tempi")]
+
+
+def riquadri(corpo):
+    def tipo(m):
+        etichetta = pulito(m.group(1)).lower()
+        for inizio, classe in TIPI_RIQUADRO:
+            if etichetta.startswith(inizio):
+                return f'<blockquote class="box box-{classe}">{m.group(0)[len("<blockquote>"):]}'
+        return m.group(0)
+    return re.sub(r"<blockquote>\s*<p><strong>(.*?)</strong>", tipo, corpo, flags=re.S)
 
 
 def pulito(frammento):
@@ -196,7 +250,8 @@ def capitoli(corpo):
             ident = f"s{len(voci) + 1}"
             voci.append((int(liv), ident, pulito(dentro), n))
             num = f'<span class="num">{n}</span>' if liv == "2" else ""
-            return f'<h{liv} id="{ident}">{num}{dentro}<span class="seg">QZ{ident}ZQ</span></h{liv}>'
+            classe = ' class="riepilogo"' if liv == "3" and pulito(dentro).lower().startswith("riepilogo") else ""
+            return f'<h{liv} id="{ident}"{classe}>{num}{dentro}<span class="seg">QZ{ident}ZQ</span></h{liv}>'
 
         pezzo = re.sub(r"<h([234])>(.*?)</h\1>", segna, pezzo, flags=re.S)
         fuori.append(f'<section class="capitolo" style="--c:{colore}">{pezzo}</section>')
