@@ -63,6 +63,8 @@ deve dire solo ciò che qui è «Sì». Si aggiorna quando cambia un servizio.
 - 58. Prodotti e materiale di consumo: Sì
 - 59. Sfalci e potature portati via (Albo gestori ambientali): Sì
 - 60. Zona Roma e Castelli Romani: Sì
+- 61. Trasferimenti di archivi, documenti, mobili e attrezzature fra sedi dello stesso cliente, con furgoni nostri o del cliente: Sì (presidente, 12/12/2026)
+- 62. Consegna di cancelleria, carta e consumabili e rifornimento delle sedi: Sì (presidente, 12/12/2026)
 
 Già esclusi prima (10-12/12/2026): pulizie ordinarie di case, B&B, case vacanza,
 hotel e strutture ricettive; distribuzione dei pasti; riassetto delle camere e
