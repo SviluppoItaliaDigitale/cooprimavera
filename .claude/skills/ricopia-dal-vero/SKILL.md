@@ -25,7 +25,7 @@ Salva ogni riferimento in `<scratchpad>/<lavoro>/riferimento/` con un file `font
 
 Per leggere una pagina o scaricare un'immagine:
 - WebSearch e WebFetch;
-- la skill `leggi-web`;
+- la skill `browser-locale`;
 - un link `share.google`, che si apre con `curl -sL` su `https://www.google.com/share.google?q=<codice>` e da cui si legge `imgurl`.
 
 ## 2. Modelli veri, mai forme inventate per mani, volti e corpi
