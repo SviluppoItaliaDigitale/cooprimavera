@@ -49,9 +49,12 @@ jobs:
           num=$(gh issue list --state open --label automazione --search "in:title \"$TITOLO\"" \
                 --json number,title --jq "map(select(.title == \"$TITOLO\")) | .[0].number // empty")
           # pagina non leggibile = guasto (guasti.md): etichetta fonte-rotta finché non torna leggibile
-          if [ "$rc" -ne 0 ]; then guasto="--add-label fonte-rotta"; crea="--label fonte-rotta"; else guasto="--remove-label fonte-rotta"; crea=""; fi
+          if [ "$rc" -ne 0 ]; then crea="--label fonte-rotta"; else crea=""; fi
           if [ "$avvisi" -gt 0 ] || [ "$rc" -ne 0 ]; then
-            if [ -n "$num" ]; then gh issue edit "$num" --body-file corpo.md $guasto
+            if [ -n "$num" ]; then
+              gh issue edit "$num" --body-file corpo.md
+              if [ "$rc" -ne 0 ]; then gh issue edit "$num" --add-label fonte-rotta
+              else gh issue edit "$num" --remove-label fonte-rotta || true; fi
             else gh issue create --title "$TITOLO" --label automazione $crea --body-file corpo.md; fi
           elif [ -n "$num" ]; then
             gh issue edit "$num" --remove-label fonte-rotta || true
