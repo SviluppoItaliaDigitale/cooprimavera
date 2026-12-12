@@ -3,7 +3,7 @@
 
 Uso: python3 manuali/genera.py [nome ...]   (senza nomi li fa tutti; es. python3 manuali/genera.py pulizie)
 Markdown -> HTML (libreria python «markdown») con logo, colori e carattere Barlow del sito, poi PDF con Chromium
-(Playwright). Le righe «- [ ] » diventano caselle da spuntare a penna. Ogni pagina ha a piè di pagina il nome della
+(Playwright). Una riga «<!-- pagina -->» manda a pagina nuova ciò che segue (le schede di controllo). Le righe «- [ ] » diventano caselle da spuntare a penna. Ogni pagina ha a piè di pagina il nome della
 cooperativa, il manuale e il numero di pagina. I PDF sono documenti interni: non vanno pubblicati sul sito.
 """
 import base64
@@ -75,6 +75,7 @@ blockquote { margin: 3mm 0; padding: 2.5mm 4mm; border-left: 2.2pt solid var(--r
              break-inside: avoid; }
 blockquote p:last-child { margin-bottom: 0; }
 hr { border: 0; border-top: .6pt solid var(--bordo); margin: 5mm 0; }
+.pagina { break-before: page; height: 0; }
 code { font-family: 'DejaVu Sans Mono', monospace; font-size: 9pt; }
 """
 
@@ -106,6 +107,8 @@ def converti(testo):
     m = re.match(r"\*(.+?)\*\s*\n", resto)
     if m:
         sottotitolo, resto = m.group(1), resto[m.end():]
+    # «<!-- pagina -->» su una riga: la scheda che segue comincia su una pagina nuova.
+    resto = resto.replace("<!-- pagina -->", '<div class="pagina"></div>')
     corpo = markdown.markdown(resto, extensions=["tables", "sane_lists"], output_format="html")
     # Caselle da spuntare: «- [ ] testo» diventa una casella vuota disegnata.
     corpo = re.sub(r"<li>\s*(?:<p>)?\[ \]\s*", "<li class=\"casella\">", corpo)
