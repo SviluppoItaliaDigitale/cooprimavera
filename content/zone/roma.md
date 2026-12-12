@@ -9,7 +9,7 @@ faq:
   - domanda: "In quali zone di Roma lavorate?"
     risposta: "Seguiamo clienti in tutta la città, con una presenza particolarmente forte nei **quadranti sud ed est** — Appio, Tuscolano, Cinecittà, Anagnina, EUR, Laurentina, Ostiense e Roma sud fino a Ciampino — che raggiungiamo rapidamente dalla sede di Ariccia lungo la via Appia e il Grande Raccordo Anulare."
   - domanda: "Gestite appalti di pulizia per enti pubblici e gare?"
-    risposta: "Sì: lavoriamo con **enti pubblici, scuole e strutture sanitarie** e usiamo prodotti conformi ai **CAM** (Criteri Ambientali Minimi) e alle linee **Ecolabel** richiesti nei capitolati pubblici. Forniamo la documentazione tecnica e le schede dei prodotti su richiesta."
+    risposta: "Sì: lavoriamo con **enti pubblici, scuole e strutture sanitarie** e usiamo prodotti professionali, comprese linee **Ecolabel**, e seguiamo come buona prassi i metodi dei **CAM** (Criteri Ambientali Minimi): dosatori, microfibra, formazione. Le schede tecniche e di sicurezza dei prodotti sono disponibili su richiesta."
   - domanda: "Fate anche pulizie post cantiere a Roma?"
     risposta: "Certo: gli **sgrossi post ristrutturazione** per appartamenti, uffici e negozi sono tra le richieste più frequenti a Roma. Rimuoviamo polvere, residui di vernice e calce e consegniamo gli ambienti pronti per l'uso, con tempi concordati con l'impresa edile."
 ---

@@ -1,6 +1,6 @@
 ---
 title: "Sanificazioni"
-description: "Sanificazione professionale a Roma e Castelli Romani con disinfettanti certificati: uffici, palestre, scuole, cucine, studi medici. Prodotti Ecolabel e CAM."
+description: "Sanificazione professionale a Roma e Castelli Romani con disinfettanti certificati: uffici, palestre, scuole, cucine, studi medici. Prodotti professionali, anche Ecolabel."
 immagine: "img/sanificazioni.jpg"
 weight: 40
 titolo_seo: "Sanificazione ambienti a Roma e Castelli Romani | Cooprimavera"
@@ -17,7 +17,7 @@ faq:
 
 Eliminazione efficace di germi e batteri per ambienti sicuri e protetti: la sanificazione professionale va oltre la pulizia ordinaria e riduce in modo mirato la carica batterica e virale di ambienti e superfici, con **disinfettanti e igienizzanti professionali certificati** e procedure operative definite.
 
-**I prodotti che usiamo:** impieghiamo prodotti professionali **Sanitec di Italchimica**, scelti perché certificati ed efficaci — comprese le linee **Ecolabel** e conformi ai **CAM** (Criteri Ambientali Minimi), richieste negli appalti pubblici e negli eventi sostenibili.
+**I prodotti che usiamo:** impieghiamo prodotti professionali **Sanitec di Italchimica**, concentrati e da diluire, comprese linee **Ecolabel**; seguiamo come buona prassi i metodi dei **CAM** (Criteri Ambientali Minimi): dosatori, panni in microfibra, formazione del personale. La linea Sanitec che usiamo comprende anche prodotti che Italchimica indica per i CAM; chi vuole può leggere le schede sul sito del fabbricante: [prodotti Sanitec Ecolabel](https://prodotti.italchimica.it/catalogo/sanitec/ecolabel/) e [prodotti indicati per i CAM](https://prodotti.italchimica.it/catalogo/sanitec/cam/).
 
 ![Erogazione di disinfettante su una superficie](img/prodotti-disinfezione.jpg)
 

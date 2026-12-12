@@ -9,7 +9,7 @@ faq:
   - domanda: "Coprite anche Lariano e le campagne di Velletri?"
     risposta: "Sì: seguiamo clienti a **Lariano** e nelle zone rurali del comune di Velletri. Per le aziende agricole e le cantine offriamo pulizie e sanificazioni HACCP dei locali di lavorazione e la manutenzione del verde delle aree esterne."
   - domanda: "Fate pulizie per uffici pubblici e studi legali?"
-    risposta: "Sì: a Velletri, sede di **uffici giudiziari, enti e numerosi studi professionali**, offriamo pulizie programmate fuori dall'orario di lavoro, con personale riservato e formato e prodotti conformi ai CAM richiesti dalla pubblica amministrazione."
+    risposta: "Sì: a Velletri, sede di **uffici giudiziari, enti e numerosi studi professionali**, offriamo pulizie programmate fuori dall'orario di lavoro, con personale riservato e formato, prodotti professionali comprese linee Ecolabel e i metodi dei Criteri Ambientali Minimi come buona prassi."
 ---
 
 **Velletri** è il comune più esteso e popoloso dei Castelli Romani: qui Cooprimavera lavora per uffici, enti, studi professionali, strutture sanitarie, condomìni e aziende del territorio, raggiungendo la città dalla sede di Ariccia in circa venti minuti lungo la via Appia. Serviamo anche la vicina **Lariano** e le zone rurali del comune.
@@ -27,4 +27,4 @@ faq:
 
 ## Perché scegliere Cooprimavera a Velletri
 
-Un unico fornitore per pulizie, verde e servizi alla sede, con **prezzi chiari dopo il sopralluogo** e squadre che conoscono il territorio. Per gli enti e le realtà che partecipano a gare pubbliche usiamo prodotti **Ecolabel e conformi ai CAM** e forniamo la documentazione tecnica necessaria.
+Un unico fornitore per pulizie, verde e servizi alla sede, con **prezzi chiari dopo il sopralluogo** e squadre che conoscono il territorio. Per gli enti e le realtà che partecipano a gare pubbliche usiamo anche prodotti **Ecolabel**, seguiamo come buona prassi i metodi dei **CAM** e forniamo le schede tecniche e di sicurezza dei prodotti.
