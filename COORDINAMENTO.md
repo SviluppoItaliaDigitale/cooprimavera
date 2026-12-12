@@ -153,6 +153,7 @@ I testi delle routine di Claude che lavorano qui sono in `docs/routine/` (indice
 ## Lavori in corso
 
 - Vedi `docs/stato-lavori.md` § «Da decidere / da fare» (aggiornato al 3/10/2026). Nessun ramo a metà al 11/10/2026.
+- **Manuali per i dipendenti (dal 12/12/2026, preso da Claude).** Richiesta del presidente: un manuale per ogni settore, PDF A4 da stampare, contenuto pratico e completo (procedure, attrezzature e prodotti, sicurezza e DPI con norme citate, clienti, problemi). Sei settori: pulizie, verde e decoro urbano, eventi, disinfestazioni, portierato e reception, piccole manutenzioni. Testi in `manuali/*.md`, PDF generati in `manuali/pdf/`, non pubblicati sul sito. Ramo `claude/manuali-dipendenti-20261212`. Prossimo passo: testi dei sei settori, generatore PDF, controlli, PR da approvare.
 
 ## Richieste
 
