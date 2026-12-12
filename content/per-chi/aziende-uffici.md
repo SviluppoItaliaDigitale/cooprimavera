@@ -27,10 +27,12 @@ richieste:
     risposta: "Pulizia e sanificazione secondo le **procedure HACCP**. Per la derattizzazione, postazioni numerate in contenitori di sicurezza, con planimetria, verifiche periodiche e reportistica per l'autocontrollo."
   - voce: "Neve davanti all'ingresso"
     risposta: "Quando nevica togliamo la neve e spargiamo il sale nei [piccoli tratti davanti alla sede](/servizi/pulizie-professionali/#neve-e-sale-davanti-a-case-e-aziende): ingresso, scale e marciapiede antistante. Conviene accordarsi prima dell'inverno."
+  - voce: "Trasferimenti fra sedi"
+    risposta: "Spostiamo **archivi, cancelleria, mobili e attrezzature** fra le filiali della stessa azienda o fra piani e uffici della stessa sede, con l'elenco dei colli firmato alla partenza e all'arrivo. [Come funziona](/servizi/trasferimenti-sedi/)."
   - voce: "Il verde intorno alla sede"
     risposta: "Aiuole, siepi e prato delle aree verdi aziendali, anche nello stesso contratto delle pulizie e con lo stesso referente."
 lavori: ["lavori/2020-sanificazione-vapore-ozono", "lavori/2020-nuova-filiale-bcc-colli-albani"]
-servizi: ["pulizie-uffici", "sanificazioni", "forniture-igieniche", "portierato", "disinfestazioni", "giardinaggio"]
+servizi: ["pulizie-uffici", "sanificazioni", "forniture-igieniche", "portierato", "disinfestazioni", "giardinaggio", "trasferimenti-sedi"]
 faq:
   - domanda: "Quanto costa la pulizia della nostra sede?"
     risposta: "Dipende da **metratura, frequenza e servizi inclusi** (bagni, cucina, vetrate, forniture igieniche). Il sopralluogo è gratuito e obbligatorio: dopo averlo fatto proponiamo un canone mensile chiaro."

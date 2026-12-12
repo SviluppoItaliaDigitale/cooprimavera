@@ -139,3 +139,9 @@ Nota di consegna: serve a riprendere il lavoro da una sessione nuova.
 - Precisazione del presidente: neve e sale anche davanti alle abitazioni. Sezione
   «Neve e sale davanti a case e aziende» in pulizie professionali, richiamata da
   aziende, amministratori di condominio, Rocca Priora e dai post del 30/11 e 09/12.
+
+## Servizio «Trasferimenti fra sedi e spostamenti interni» (12/12/2026)
+- Indicazione del presidente: spostiamo documentazione e ogni altro bene (dalla cancelleria ai mobili) fra filiali della stessa azienda; furgoni nostri o del cliente.
+- Pagina `content/servizi/trasferimenti-sedi.md`, voce nella pagina per aziende e uffici.
+- Foto `assets/img/trasferimenti-sedi.jpg`: Pexels 6169669, «Close-up Photo of Stacked Carton Boxes» di Tima Miroshnichenko (licenza Pexels, uso libero), ritagliata 3:2 a 1600×1067.
+- Da confermare: iscrizione all'Albo degli autotrasportatori per i trasporti con furgoni propri (il manuale interno lo segnala).
