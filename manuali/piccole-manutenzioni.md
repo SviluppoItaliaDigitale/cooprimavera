@@ -283,14 +283,14 @@ Intonaci, malte, cemento, laterizi e piastrelle contengono **silice cristallina*
 
 ### Rumore e vibrazioni
 
-Smerigliatrici, demolitori e trapani a percussione fanno rumore. Per legge, sopra 80 dB(A) di esposizione giornaliera il datore di lavoro mette a disposizione gli **otoprotettori**, da 85 dB(A) in su vanno **usati per forza** (D.Lgs. 81/2008, articoli 189 e 193). Quando servono, il responsabile te lo dice in base al DVR. Gli utensili che vibrano si usano con pause e impugnature in buono stato; se senti formicolio o perdi sensibilità alle mani, dillo al responsabile.
+Smerigliatrici, demolitori e trapani a percussione fanno rumore. Per legge, sopra 80 dB(A) di esposizione giornaliera il datore di lavoro mette a disposizione gli **otoprotettori**, da 85 dB(A) in su vanno **usati per forza** (D.Lgs. 81/2008, articoli 189 e 193). Quando servono, il responsabile te lo dice in base al DVR. Per gli utensili che vibrano segui le pause e le indicazioni del responsabile; se senti formicolio o perdi sensibilità alle mani, diglielo.
 
 ### Carichi pesanti
 
 Sacchi di malta, secchi di pittura, scatoloni di piastrelle, chiusini, scale lunghe. La cooperativa deve organizzare il lavoro e fornire i mezzi per evitare o ridurre la movimentazione manuale dei carichi (art. 168). In pratica:
 
 - usa carrelli e carriole quando ci sono;
-- solleva piegando le ginocchia, con il carico vicino al corpo e la schiena dritta, senza torcerti;
+- solleva come ti hanno insegnato nella formazione;
 - dividi il carico o fatti aiutare da un collega quando è pesante o ingombrante;
 - non portare carichi pesanti salendo su una scala.
 
