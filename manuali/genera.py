@@ -13,6 +13,7 @@ porta un segno invisibile che si ritrova nel testo del PDF. Il PDF ha anche i se
 import base64
 import html
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -33,6 +34,28 @@ IMMAGINI = CARTELLA / "immagini"
 
 def dati(percorso, tipo):
     return f"data:{tipo};base64," + base64.b64encode(percorso.read_bytes()).decode()
+
+
+def per_stampa(percorso, tipo):
+    """Immagine raster per il PDF: larga al massimo 1300 px (circa 200 dpi sulla colonna) e in JPEG di qualità alta,
+    così i manuali restano sotto i 7 MB caricabili sul Drive. Il file originale non cambia."""
+    if tipo == "image/svg+xml":
+        return dati(percorso, tipo)
+    import io
+    from PIL import Image
+    im = Image.open(percorso)
+    if im.mode in ("RGBA", "LA", "P"):
+        im = im.convert("RGBA")
+        fondo = Image.new("RGB", im.size, "white")
+        fondo.paste(im, mask=im.split()[-1])
+        im = fondo
+    else:
+        im = im.convert("RGB")
+    if im.width > 1300:
+        im = im.resize((1300, round(im.height * 1300 / im.width)), Image.LANCZOS)
+    buf = io.BytesIO()
+    im.save(buf, "JPEG", quality=88, subsampling=0, optimize=True)
+    return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
 
 
 def font_face():
@@ -259,7 +282,7 @@ def figure(corpo):
         if fonte:
             didascalia += f'<span class="fonte">{fonte}</span>'
         didascalia += "</figcaption>"
-        return f'<figure><img src="{dati(percorso, tipo)}" alt="{html.escape(alt)}">{didascalia}</figure>'
+        return f'<figure><img src="{per_stampa(percorso, tipo)}" alt="{html.escape(alt)}">{didascalia}</figure>'
     return re.sub(r'<p><img alt="([^"]*)" src="([^"]+)" ?/?>(?:\s*(?:<br ?/?>)?\s*<em>(.*?)</em>)?</p>'
                   r'(?:\s*<p><em>(Fonte:.*?)</em></p>)?',
                   sostituisci, corpo, flags=re.S)
@@ -414,6 +437,17 @@ def stampa(browser, documento, titolo, pdf):
     doc.close()
 
 
+def compatta(pdf):
+    """Con qpdf (se c'è) il PDF si compatta senza perdere nulla: segnalibri, tag e testo restano uguali."""
+    if not shutil.which("qpdf"):
+        print("  qpdf non installato: PDF non compattato (apt-get install qpdf)")
+        return
+    tmp = pdf.with_suffix(".tmp.pdf")
+    subprocess.run(["qpdf", "--object-streams=generate", "--recompress-flate", "--compression-level=9",
+                    str(pdf), str(tmp)], check=True)
+    tmp.replace(pdf)
+
+
 def main():
     prova_controlla()
     nomi = sys.argv[1:] or sorted(p.stem for p in CARTELLA.glob("*.md") if p.stem.lower() != "readme")
@@ -442,6 +476,7 @@ def main():
                 pagine = trovate
             else:
                 sys.exit(f"{nome}: i numeri di pagina dell'indice non si stabilizzano")
+            compatta(pdf)
             print(f"{pdf.relative_to(RADICE)}  ({pdf.stat().st_size // 1024} KB, {len(voci)} voci d'indice)")
         browser.close()
 
