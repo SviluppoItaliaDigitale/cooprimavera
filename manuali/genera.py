@@ -192,6 +192,24 @@ def controlla(nome, testo):
                 inizio += len(pezzo)
 
 
+VOCE = re.compile(r"(?:[-*+]|\d+\.)\s")
+
+
+def stacca_elenchi(testo):
+    """Fuori dai riquadri, un elenco attaccato a un paragrafo (prima o dopo) va staccato con una riga vuota:
+    senza, Markdown lo legge come testo di seguito o incolla il paragrafo all'ultima voce."""
+    out = []
+    for riga in testo.split("\n"):
+        prima = out[-1] if out else ""
+        if prima.strip() and not prima.startswith((">", "|", "<", " ", "\t")) and not riga.startswith((">", "|")):
+            era_voce, e_voce = bool(VOCE.match(prima)), bool(VOCE.match(riga))
+            testo_semplice = riga.strip() and not riga.startswith((" ", "\t", "<", "#"))
+            if (e_voce and not era_voce and not prima.startswith("#")) or (era_voce and testo_semplice and not e_voce):
+                out.append("")
+        out.append(riga)
+    return "\n".join(out)
+
+
 def converti(testo):
     righe = testo.splitlines()
     if not righe or not righe[0].startswith("# "):
@@ -208,6 +226,7 @@ def converti(testo):
     resto = re.sub(r"(?m)^(>[^\n]*\n)[ \t]*\n(?=>)", r"\1\n<!-- -->\n\n", resto)
     # In un riquadro «>», un elenco che segue subito l'etichetta va staccato con una riga «>» vuota, se manca.
     resto = re.sub(r"(?m)^(>(?!\s*(?:[-*+]|\d+\.)\s)[^\n]*\S[^\n]*\n)(>\s*(?:[-*+]|\d+\.)\s)", r"\1>\n\2", resto)
+    resto = stacca_elenchi(resto)
     corpo = markdown.markdown(resto, extensions=["tables", "sane_lists"], output_format="html")
     # Caselle da spuntare: «- [ ] testo» diventa una casella vuota disegnata.
     corpo = re.sub(r"<li>\s*(?:<p>)?\[ \]\s*", "<li class=\"casella\">", corpo)
