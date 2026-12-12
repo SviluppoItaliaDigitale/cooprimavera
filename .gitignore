@@ -16,3 +16,4 @@ __pycache__/
 manuali/*.md
 !manuali/README.md
 manuali/pdf/
+manuali/immagini/
