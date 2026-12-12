@@ -49,6 +49,9 @@ elimina e si ripubblica); su Facebook si riscrive il testo ma non le immagini.
 I post di Facebook con foto (quelli del calendario) però non si modificano dall'app:
 Meta rifiuta sia il post (#100) sia la didascalia della foto (#10), prova del
 10/12/2026; il testo si cambia a mano dall'app o dal sito di Facebook.
+Anche l'eliminazione di un post di Facebook dall'app non riesce: Meta risponde
+(#200) «endpoint non supportato nella nuova esperienza delle Pagine» (prova del
+12/12/2026 sul post del 07/12); si elimina a mano. Su Instagram `elimina` funziona.
 
 ## Gestione da qualsiasi dispositivo («🛠️ Gestione social»)
 
