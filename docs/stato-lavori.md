@@ -125,6 +125,9 @@ Nota di consegna: serve a riprendere il lavoro da una sessione nuova.
   smistamento dei pasti e riassetto delle camere e rifacimento dei letti da
   servizi ausiliari, pulizie professionali, enti pubblici e scuole e dal post del
   07/12 (testo e grafica sul sito). Resta il rigoverno di cucine e stoviglie (HACCP).
+- Stesso giorno: «I mezzi non li puliamo!». Tolta la pulizia e sanificazione dei
+  mezzi di trasporto (pullman, scuolabus, furgoni, flotte); resta solo
+  l'accompagnamento dei bambini sugli scuolabus, che non è una pulizia.
 - Foto nuova `assets/img/servizi-ausiliari-aula.jpg`: aula vuota, Pexels 37829288
   di jessica olivella (licenza Pexels, uso libero), ritagliata 3:2; sostituisce la
   foto della donna che rifà il letto.

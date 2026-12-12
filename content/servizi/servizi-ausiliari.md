@@ -1,12 +1,12 @@
 ---
 title: "Servizi ausiliari"
 titolo_seo: "Servizi ausiliari per scuole, cucine e mense | Cooprimavera"
-description: "Servizi ausiliari a Roma e Castelli Romani: ausiliari scolastici, rigoverno di cucine e stoviglie nelle mense, pulizia di mezzi di trasporto."
+description: "Servizi ausiliari a Roma e Castelli Romani: ausiliari scolastici e rigoverno di cucine e stoviglie nelle mense."
 immagine: "img/servizi-ausiliari-aula.jpg"
 alt_immagine: "Aula scolastica vuota con file di banchi e sedie blu"
 weight: 37
 tipo_servizio: "Servizi ausiliari"
-offerte: ["Ausiliari scolastici e bidellaggio", "Rigoverno di cucine, stoviglie e attrezzature", "Pulizia e sanificazione di mezzi di trasporto", "Accompagnamento sugli scuolabus"]
+offerte: ["Ausiliari scolastici e bidellaggio", "Rigoverno di cucine, stoviglie e attrezzature", "Accompagnamento sugli scuolabus"]
 faq:
   - domanda: "Preparate o servite anche i pasti?"
     risposta: "No: nelle cucine e nelle mense ci occupiamo **del rigoverno di cucina, stoviglie e locali**. Preparazione e distribuzione dei pasti restano all'azienda di ristorazione."
@@ -23,10 +23,6 @@ Accanto alle pulizie ci sono tanti lavori che fanno funzionare una scuola o una 
 ## Cucine e mense
 
 **Rigoverno di cucine, stoviglie e attrezzature** e pulizia dei locali cucina in mense e collettività, nel rispetto delle procedure HACCP. Non prepariamo e non distribuiamo pasti.
-
-## Mezzi di trasporto
-
-**Pulizia e sanificazione di mezzi di trasporto**: pullman, scuolabus, furgoni e flotte aziendali, dentro e fuori.
 
 ## Accoglienza
 
