@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Lettore di pagine web in locale, al posto di Firecrawl: apre la pagina in un vero browser (Chromium con Playwright),
+"""Browser locale (skill browser-locale, fino al 12/12/2026 «leggi-web»), al posto di Firecrawl: apre la pagina in un vero browser (Chromium con Playwright),
 aspetta che il JavaScript la costruisca e restituisce il contenuto in Markdown, testo, HTML o elenco dei link; legge anche i PDF.
 Gratis e senza limiti. Non aggira CAPTCHA né verifiche anti-bot: se il sito ne mostra una lo dice (uscita 3) e si passa al Chrome di Alessandro.
 Secondo motore, dal 12/12/2026: Obscura (Rust e V8, Apache 2.0, https://github.com/h4ckf0r0day/obscura, versione fissa 0.2.9
 verificata con l'impronta SHA256 ufficiale), con circa metà della memoria; lo usa --motore obscura, oppure parte da solo se
 Chromium non si avvia. Rispetta robots.txt e non usa il modo «stealth».
 
-Skill: .claude/skills/leggi-web/SKILL.md.
+Skill: .claude/skills/browser-locale/SKILL.md.
 Esempi:
   leggi.py https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32016R0679
   leggi.py URL --formato link                  # link della pagina (come «map»)
@@ -285,7 +285,7 @@ def leggi_semplice(url, args):
     """Ripiego senza browser: certi server rispondono male al browser automatico ma bene a una richiesta semplice
     (l'albo pretorio di Genzano dà 500 al browser e 200 così). I certificati si verificano sempre."""
     import urllib.request
-    richiesta = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) leggi-web", "Accept-Language": args.lingua})
+    richiesta = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) browser-locale", "Accept-Language": args.lingua})
     with urllib.request.urlopen(richiesta, timeout=args.attesa_massima) as risposta:
         dati, tipo, stato = risposta.read(), risposta.headers.get("content-type", "").lower(), risposta.status
         codifica = risposta.headers.get_content_charset() or "utf-8"
