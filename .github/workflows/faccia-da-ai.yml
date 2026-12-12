@@ -48,10 +48,13 @@ jobs:
           avvisi=$(grep -oP 'Segnalazioni da correggere: \K[0-9]+' corpo.md || echo 0)
           num=$(gh issue list --state open --label automazione --search "in:title \"$TITOLO\"" \
                 --json number,title --jq "map(select(.title == \"$TITOLO\")) | .[0].number // empty")
+          # pagina non leggibile = guasto (guasti.md): etichetta fonte-rotta finché non torna leggibile
+          if [ "$rc" -ne 0 ]; then guasto="--add-label fonte-rotta"; crea="--label fonte-rotta"; else guasto="--remove-label fonte-rotta"; crea=""; fi
           if [ "$avvisi" -gt 0 ] || [ "$rc" -ne 0 ]; then
-            if [ -n "$num" ]; then gh issue edit "$num" --body-file corpo.md
-            else gh issue create --title "$TITOLO" --label automazione --body-file corpo.md; fi
+            if [ -n "$num" ]; then gh issue edit "$num" --body-file corpo.md $guasto
+            else gh issue create --title "$TITOLO" --label automazione $crea --body-file corpo.md; fi
           elif [ -n "$num" ]; then
+            gh issue edit "$num" --remove-label fonte-rotta || true
             gh issue edit "$num" --body-file corpo.md
             gh issue close "$num" --comment "Nessuna segnalazione da correggere al controllo del $(TZ=Europe/Rome date '+%d/%m/%Y'): chiusa da sola."
           fi
