@@ -229,7 +229,7 @@ def figure(corpo):
     """«![didascalia](file)» su una riga, seguita facoltativamente da «*Fonte: …*»: figura con l'immagine incorporata.
     I file stanno in manuali/immagini/; un file che manca ferma la generazione."""
     def sostituisci(m):
-        src, alt, fonte = m.group(2), html.unescape(m.group(1)), m.group(3) or m.group(4)
+        src, alt, fonte = html.unescape(m.group(2)), html.unescape(m.group(1)), m.group(3) or m.group(4)
         percorso = (IMMAGINI / src).resolve()
         if IMMAGINI.resolve() not in percorso.parents or not percorso.is_file():
             sys.exit(f"Immagine mancante o fuori da manuali/immagini/: {src}")
