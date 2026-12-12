@@ -38,7 +38,7 @@ Oltre alla routine, programmiamo interventi di fondo: **lavaggio e trattamento d
 
 ## I prodotti e il metodo
 
-Usiamo prodotti professionali **Sanitec di Italchimica**, con linee **Ecolabel** e conformi ai **CAM**, e attrezzature dedicate per ogni sede (nessuna condivisione tra cantieri). Ogni squadra segue un **piano di lavoro scritto**, con frequenze e controlli, e il responsabile dell'appalto è sempre raggiungibile per segnalazioni e variazioni.
+Usiamo prodotti professionali **Sanitec di Italchimica**, comprese linee **Ecolabel**, con i metodi dei **Criteri Ambientali Minimi** come buona prassi (dosatori, microfibra, formazione), e attrezzature dedicate per ogni sede (nessuna condivisione tra cantieri). Ogni squadra segue un **piano di lavoro scritto**, con frequenze e controlli, e il responsabile dell'appalto è sempre raggiungibile per segnalazioni e variazioni.
 
 ## Per chi
 

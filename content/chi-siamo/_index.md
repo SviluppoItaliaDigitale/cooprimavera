@@ -42,5 +42,5 @@ La sede operativa, con ufficio e magazzino, è ad **Ariccia**; la sede legale a 
 
 - **Dal 2006** al servizio di imprese, enti e famiglie.
 - **Un unico referente** per tutti i servizi, dalle pulizie agli eventi.
-- **Prodotti certificati**: linee Ecolabel, conformi ai CAM e idonee alle procedure HACCP.
+- **Prodotti professionali**: anche linee Ecolabel, idonee alle procedure HACCP, con i metodi dei Criteri Ambientali Minimi come buona prassi.
 - **Soci lavoratori del territorio**, formati e assicurati, con squadre stabili su ogni appalto.

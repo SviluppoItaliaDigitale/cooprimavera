@@ -14,7 +14,7 @@ faq:
   - domanda: "Lavorate anche per i privati o solo per le aziende?"
     risposta: "Entrambi. Oltre a uffici, condomìni, scuole ed enti, nelle case e negli appartamenti facciamo solo la **pulizia post cantiere**, dopo lavori di ristrutturazione, e la [pulizia degli immobili da vendere o affittare](/servizi/valorizzazione-immobili/), per privati, agenzie immobiliari e aste giudiziarie: non facciamo pulizie domestiche ordinarie."
   - domanda: "Quali prodotti usate?"
-    risposta: "Prodotti professionali **Sanitec di Italchimica**, con linee **Ecolabel** e conformi ai **CAM**, e prodotti idonei alle procedure **HACCP** per le attività alimentari. Le schede tecniche e di sicurezza sono disponibili su richiesta."
+    risposta: "Prodotti professionali **Sanitec di Italchimica**, comprese linee **Ecolabel**, metodi dei **Criteri Ambientali Minimi** (dosatori, microfibra, formazione) come buona prassi, e prodotti idonei alle procedure **HACCP** per le attività alimentari. Le schede tecniche e di sicurezza sono disponibili su richiesta."
   - domanda: "Il personale è assicurato e formato?"
     risposta: "Sì: i nostri soci e dipendenti sono regolarmente assunti, assicurati e formati su sicurezza, prodotti e procedure. Le squadre sono stabili e ogni appalto ha un referente."
   - domanda: "In quanto tempo potete iniziare?"
@@ -37,7 +37,7 @@ In tutti i nostri appalti impieghiamo prodotti professionali **Sanitec di Italch
 - **prodotti per superfici lapidee e metalliche** (marmi, graniti, acciai): pulizia, disossidazione e protezione;
 - **detergenti per lavanderia** (tessuti, moquette, tendaggi);
 - **linee per la cura della persona** (saponi e mousse igienizzanti per i dispenser dei bagni);
-- linee **Ecolabel** e conformi ai **CAM** (Criteri Ambientali Minimi), richieste negli appalti pubblici.
+- linee **Ecolabel** e i metodi dei **CAM** (Criteri Ambientali Minimi) come buona prassi: dosatori, panni in microfibra, formazione del personale.
 
 ## Pulizia uffici
 
