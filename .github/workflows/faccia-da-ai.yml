@@ -1,0 +1,58 @@
+name: "🎨 Faccia da AI e leggibilità delle pagine"
+
+# Ogni settimana controlla le pagine principali del sito pubblicato con il rilevatore di impeccable
+# (regole fisse, senza AI; Apache-2.0, versione fissa in scripts/controlla-faccia-da-ai.py): segni di
+# «faccia da AI» della regola grafica.md e problemi di leggibilità (contrasto, testo piccolo, righe lunghe).
+# Tiene aggiornata una sola issue, che si chiude da sola quando non restano segnalazioni da correggere.
+# Una pagina che non si può controllare rende rosso il run (guasti.md). Nato il 12/12/2026, scelta di Alessandro.
+
+on:
+  schedule:
+    - cron: "57 5 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: faccia-da-ai
+  cancel-in-progress: false
+
+jobs:
+  controlla:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      TITOLO: "Pagine del sito: «faccia da AI» e leggibilità"
+      SITO: "https://www.cooprimavera.com"
+      PAGINE: "/ /servizi/ /notizie/ /chi-siamo/ /preventivo/"
+      # Regole da non contare perché sono scelte del marchio (scrivere il motivo accanto); vuoto = tutte contano.
+      IGNORA: ""
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Controlla le pagine e aggiorna la issue
+        id: controllo
+        run: |
+          rc=0
+          python3 scripts/controlla-faccia-da-ai.py --sito "$SITO" --pagine $PAGINE --ignora "$IGNORA" --rapporto corpo.md || rc=$?
+          {
+            echo
+            echo "Come si corregge: regola \`.claude/rules/grafica.md\` (§ «Rifare una pagina che sembra fatta con l'AI»); prova in locale con \`python3 scripts/controlla-faccia-da-ai.py --sito $SITO --pagine /\`."
+            echo
+            echo "Ultimo controllo: [run ${GITHUB_RUN_NUMBER}](${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}), $(TZ=Europe/Rome date '+%d/%m/%Y %H:%M') ora italiana."
+          } >> corpo.md
+          avvisi=$(grep -oP 'Segnalazioni da correggere: \K[0-9]+' corpo.md || echo 0)
+          num=$(gh issue list --state open --label automazione --search "in:title \"$TITOLO\"" \
+                --json number,title --jq "map(select(.title == \"$TITOLO\")) | .[0].number // empty")
+          if [ "$avvisi" -gt 0 ] || [ "$rc" -ne 0 ]; then
+            if [ -n "$num" ]; then gh issue edit "$num" --body-file corpo.md
+            else gh issue create --title "$TITOLO" --label automazione --body-file corpo.md; fi
+          elif [ -n "$num" ]; then
+            gh issue edit "$num" --body-file corpo.md
+            gh issue close "$num" --comment "Nessuna segnalazione da correggere al controllo del $(TZ=Europe/Rome date '+%d/%m/%Y'): chiusa da sola."
+          fi
+          if [ "$rc" -ne 0 ]; then echo "::error::Una o più pagine non si sono potute controllare: vedi la issue «$TITOLO»."; exit 1; fi
