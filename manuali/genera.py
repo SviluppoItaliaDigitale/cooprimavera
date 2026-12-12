@@ -5,11 +5,18 @@ Uso: python3 manuali/genera.py [nome ...]   (senza nomi li fa tutti; es. python3
 Markdown -> HTML (libreria python «markdown») con logo, colori e carattere Barlow del sito, poi PDF con Chromium
 (Playwright). Una riga «<!-- pagina -->» manda a pagina nuova ciò che segue (le schede di controllo). Le righe «- [ ] » diventano caselle da spuntare a penna. Ogni pagina ha a piè di pagina il nome della
 cooperativa, il manuale e il numero di pagina. I PDF sono documenti interni: non vanno pubblicati sul sito.
+Ogni capitolo «##» comincia su una pagina nuova e ha una fascia colorata lungo il bordo destro; dopo la copertina
+ci sono l'indice generale (capitoli e sezioni, con i colori delle fasce) e l'indice «Trova subito» (sezioni e
+oggetti in ordine alfabetico). I numeri di pagina degli indici si ricavano con un primo giro di stampa: ogni titolo
+porta un segno invisibile che si ritrova nel testo del PDF. Il PDF ha anche i segnalibri cliccabili.
 """
 import base64
 import html
 import re
+import subprocess
 import sys
+import tempfile
+import unicodedata
 from pathlib import Path
 
 import markdown
@@ -35,7 +42,7 @@ def font_face():
 
 
 CSS = """
-@page { size: A4; margin: 18mm 17mm 20mm 17mm; }
+@page { size: A4; margin: 18mm 0 20mm 17mm; }
 :root { --verde:#9fc63d; --verde-scuro:#627c26; --verde-testo:#5a7222; --fondo:#f4f8e8; --inchiostro:#232a1c;
         --grigio:#5c6357; --bordo:#d9e0c9; --rosso:#b3261e; }
 * { box-sizing: border-box; }
@@ -77,7 +84,40 @@ blockquote p:last-child { margin-bottom: 0; }
 hr { border: 0; border-top: .6pt solid var(--bordo); margin: 5mm 0; }
 .pagina { break-before: page; height: 0; }
 code { font-family: 'DejaVu Sans Mono', monospace; font-size: 9pt; }
+/* Capitoli: pagina nuova e fascia colorata lungo il bordo destro (la pagina non ha margine a destra). */
+.capitolo { break-before: page; border-right: 7mm solid var(--c); padding-right: 11mm; }
+.capitolo > h2:first-child { margin-top: 0; border-top-color: var(--c); }
+.capitolo h2 .num { display: inline-block; min-width: 9mm; padding: 0 2mm; margin-right: 2.5mm; background: var(--c);
+                    color: #fff; text-align: center; border-radius: 1mm; }
+.copertina, .indice { margin-right: 17mm; }
+.seg { position: absolute; font-size: 2px; color: #fff; }
+.indice { break-before: page; }
+.indice h2 { margin-top: 0; }
+.indice ol { list-style: none; padding: 0; margin: 0 0 4mm; }
+.indice li { margin: 0; }
+.indice .cap { display: flex; align-items: baseline; font: 600 12pt/1.3 'Barlow Condensed', sans-serif; margin-top: 2.6mm; }
+.indice .cap .chip { flex: none; width: 9mm; margin-right: 2.5mm; background: var(--c); color: #fff; text-align: center;
+                     border-radius: 1mm; font-size: 10.5pt; }
+.indice .sez { display: flex; align-items: baseline; padding-left: 11.5mm; font-size: 9.6pt; line-height: 1.35; }
+.indice .t { flex: 0 1 auto; }
+.indice .pun { flex: 1 1 auto; border-bottom: .8pt dotted #a7ae9c; margin: 0 1.5mm; min-width: 6mm; transform: translateY(-1mm); }
+.indice .pg { flex: none; font-variant-numeric: tabular-nums; min-width: 7mm; text-align: right; }
+.indice a { color: inherit; }
+.indice .dove { color: var(--grigio); }
+.indice .colonne { columns: 2; column-gap: 8mm; }
+.indice .colonne .sez { padding-left: 0; break-inside: avoid; }
+.indice .lettera { font: 800 12pt 'Barlow Condensed', sans-serif; color: var(--verde-testo); margin: 2.5mm 0 .6mm;
+                   break-after: avoid; }
+.indice .nota { font-size: 9.6pt; color: var(--grigio); margin-bottom: 4mm; }
 """
+
+# Colori delle fasce dei capitoli, scelti ben distinti fra loro (il verde scuro del marchio per primo).
+COLORI = ["#627c26", "#1d5fa8", "#c2410c", "#0f766e", "#a3233a", "#8a6d00", "#3f4a5a", "#2e7d32",
+          "#b45309", "#0369a1", "#9d174d", "#4d7c0f", "#5b4636", "#0e7490"]
+
+# Sezioni che si ripetono in ogni capitolo di lavoro: nell'indice generale non si elencano, in «Trova subito» nemmeno.
+RIPETUTE = {"che cosa stai facendo e a che cosa serve", "che cosa ti serve", "come si fa, passo per passo",
+            "come si fa ogni cosa", "errori da non fare", "controllo finale"}
 
 # Microtesto in alto (cornice, regola grafica.md): da lontano è una riga grigia, ingrandendo si legge.
 TESTA = """<div style="width:100%;box-sizing:border-box;padding:0 17mm"><div style="font-family:Arial,sans-serif;font-size:4.5pt;
@@ -131,10 +171,89 @@ def converti(testo):
     # Caselle da spuntare: «- [ ] testo» diventa una casella vuota disegnata.
     corpo = re.sub(r"<li>\s*(?:<p>)?\[ \]\s*", "<li class=\"casella\">", corpo)
     corpo = re.sub(r"<ul>(\s*<li class=\"casella\">)", r'<ul class="caselle">\1', corpo)
-    return titolo, sottotitolo, corpo
+    corpo, voci = capitoli(corpo)
+    return titolo, sottotitolo, corpo, voci
 
 
-def pagina(titolo, sottotitolo, corpo):
+def pulito(frammento):
+    return html.unescape(re.sub(r"<[^>]+>", "", frammento)).strip()
+
+
+def capitoli(corpo):
+    """Racchiude ogni «##» in una sezione colorata e dà a h2, h3 e h4 un id e un segno invisibile per l'indice."""
+    voci = []  # (livello, id, testo, numero del capitolo)
+    pezzi = re.split(r"(?=<h2>)", corpo)
+    fuori = [pezzi[0]] if not pezzi[0].startswith("<h2>") else []
+    n = 0
+    for pezzo in pezzi:
+        if not pezzo.startswith("<h2>"):
+            continue
+        n += 1
+        colore = COLORI[(n - 1) % len(COLORI)]
+
+        def segna(m):
+            liv, dentro = m.group(1), m.group(2)
+            ident = f"s{len(voci) + 1}"
+            voci.append((int(liv), ident, pulito(dentro), n))
+            num = f'<span class="num">{n}</span>' if liv == "2" else ""
+            return f'<h{liv} id="{ident}">{num}{dentro}<span class="seg">QZ{ident}ZQ</span></h{liv}>'
+
+        pezzo = re.sub(r"<h([234])>(.*?)</h\1>", segna, pezzo, flags=re.S)
+        fuori.append(f'<section class="capitolo" style="--c:{colore}">{pezzo}</section>')
+    return "".join(fuori), voci
+
+
+def chiave(testo):
+    base = unicodedata.normalize("NFKD", testo).encode("ascii", "ignore").decode().lower()
+    base = re.sub(r"^\d+[.)]?\s*", "", base)
+    return re.sub(r"^(il|lo|la|i|gli|le|l|un|una|uno)\b\W*", "", base)
+
+
+def indice(voci, pagine):
+    """Indice generale (capitoli e sezioni) e «Trova subito» (sezioni e oggetti in ordine alfabetico)."""
+    def riga(cls, ident, testo, extra=""):
+        pg = pagine.get(ident, "000")
+        return (f'<li class="{cls}"><a href="#{ident}" class="t">{extra}{html.escape(testo)}</a>'
+                f'<span class="pun"></span><span class="pg">{pg}</span></li>')
+
+    titoli = {n: t for liv, _, t, n in voci if liv == 2}
+    gen = ['<section class="indice"><h2>Indice</h2><p class="nota">Ogni capitolo ha il suo colore, lo stesso della '
+           'fascia sul bordo destro delle sue pagine: sfoglia il manuale guardando il bordo per arrivare subito al '
+           'capitolo che ti serve. Più avanti, «Trova subito» elenca in ordine alfabetico le cose da fare.</p><ol>']
+    for liv, ident, testo, n in voci:
+        colore = COLORI[(n - 1) % len(COLORI)]
+        if liv == 2:
+            gen.append(riga("cap", ident, testo, f'<span class="chip" style="--c:{colore}">{n}</span>'))
+        elif liv == 3 and testo.lower() not in RIPETUTE:
+            gen.append(riga("sez", ident, testo))
+    gen.append("</ol></section>")
+
+    alfa = [(chiave(t), t, ident, titoli[n]) for liv, ident, t, n in voci
+            if liv in (3, 4) and t.lower() not in RIPETUTE and not t.startswith("Scheda ")]
+    alfa.sort()
+    trova = ['<section class="indice"><h2>Trova subito</h2><p class="nota">Le sezioni e le cose da fare in ordine '
+             'alfabetico, con il capitolo in cui si trovano.</p><div class="colonne"><ol>']
+    lettera = ""
+    for k, t, ident, cap in alfa:
+        if k[:1].upper() != lettera:
+            lettera = k[:1].upper()
+            trova.append(f'<li class="lettera">{html.escape(lettera)}</li>')
+        trova.append(riga("sez", ident, t, "").replace("</a>", f' <span class="dove">· {html.escape(cap)}</span></a>', 1))
+    trova.append("</ol></div></section>")
+    return "".join(gen) + "".join(trova)
+
+
+def numeri_di_pagina(pdf):
+    """Pagina di ogni titolo, letta dai segni invisibili nel testo del PDF (pdftotext)."""
+    testo = subprocess.run(["pdftotext", str(pdf), "-"], capture_output=True, text=True, check=True).stdout
+    pagine = {}
+    for i, pag in enumerate(testo.split("\f"), 1):
+        for m in re.finditer(r"QZ(s\d+)ZQ", pag.replace(" ", "").replace("\n", "")):
+            pagine.setdefault(m.group(1), str(i))
+    return pagine
+
+
+def pagina(titolo, sottotitolo, corpo, voci, pagine):
     nome = titolo.removeprefix("Manuale ").strip()
     return f"""<!doctype html><html lang="it"><head><meta charset="utf-8"><title>{html.escape(titolo)}</title>
 <style>{font_face()}{CSS}</style></head><body>
@@ -149,6 +268,7 @@ def pagina(titolo, sottotitolo, corpo):
   Lugli 2/4 (ufficio e magazzino) · tel. 06 63 46 70 · www.cooprimavera.com<br>Documento interno, riservato ai
   lavoratori della cooperativa</div>
 </section>
+{indice(voci, pagine)}
 {corpo}
 </body></html>"""
 
@@ -175,6 +295,16 @@ def prova_controlla():
             sys.exit(f"Il controllo del bidet sbaglia sulla frase di prova: «{frase}»")
 
 
+def stampa(browser, documento, titolo, pdf):
+    doc = browser.new_page()
+    doc.set_content(documento, wait_until="load")
+    doc.evaluate("document.fonts.ready")
+    doc.pdf(path=str(pdf), format="A4", print_background=True, display_header_footer=True, outline=True, tagged=True,
+            header_template=TESTA, footer_template=PIE.format(titolo=html.escape(titolo)),
+            margin={"top": "18mm", "bottom": "20mm", "left": "17mm", "right": "0mm"})
+    doc.close()
+
+
 def main():
     prova_controlla()
     nomi = sys.argv[1:] or sorted(p.stem for p in CARTELLA.glob("*.md") if p.stem.lower() != "readme")
@@ -188,16 +318,22 @@ def main():
             sorgente = CARTELLA / f"{nome}.md"
             testo = sorgente.read_text(encoding="utf-8")
             controlla(nome, testo)
-            titolo, sotto, corpo = converti(testo)
-            doc = browser.new_page()
-            doc.set_content(pagina(titolo, sotto, corpo), wait_until="load")
-            doc.evaluate("document.fonts.ready")
+            titolo, sotto, corpo, voci = converti(testo)
             pdf = USCITA / f"{nome}.pdf"
-            doc.pdf(path=str(pdf), format="A4", print_background=True, display_header_footer=True,
-                    header_template=TESTA, footer_template=PIE.format(titolo=html.escape(titolo)),
-                    margin={"top": "18mm", "bottom": "20mm", "left": "17mm", "right": "17mm"})
-            doc.close()
-            print(f"{pdf.relative_to(RADICE)}  ({pdf.stat().st_size // 1024} KB)")
+            pagine = {}
+            # Primo giro con i numeri dell'indice vuoti, poi si ristampa finché i numeri non cambiano più.
+            for giro in range(4):
+                stampa(browser, pagina(titolo, sotto, corpo, voci, pagine), titolo, pdf)
+                trovate = numeri_di_pagina(pdf)
+                mancanti = [v[1] for v in voci if v[1] not in trovate]
+                if mancanti:
+                    sys.exit(f"{nome}: titoli senza numero di pagina nell'indice: {mancanti[:5]}")
+                if trovate == pagine:
+                    break
+                pagine = trovate
+            else:
+                sys.exit(f"{nome}: i numeri di pagina dell'indice non si stabilizzano")
+            print(f"{pdf.relative_to(RADICE)}  ({pdf.stat().st_size // 1024} KB, {len(voci)} voci d'indice)")
         browser.close()
 
 
