@@ -91,10 +91,28 @@ display:flex;justify-content:space-between"><span>Cooprimavera Società Cooperat
 
 def controlla(nome, testo):
     """Controlli bloccanti nati dalle revisioni: codice colore dei panni (rosso solo per WC e bidet, INAIL 2023)."""
+    # Per ogni «bidet» vale il colore del suo pezzo di frase: l'ultimo scritto prima, o se manca il primo dopo.
+    # Il pezzo finisce a virgole, «mentre», «e per»: «per il lavabo il giallo e per il bidet il rosso» dà al bidet
+    # il rosso, non il giallo del lavabo (revisione del 12/12/2026); un pezzo senza colori usa la frase intera.
+    # Un «rosso» detto in un'altra frase per il WC non deve coprire un bidet messo nel giallo
+    # (errore ritrovato il 12/12/2026 nonostante il controllo precedente, che guardava la riga intera).
+    def colore_del_bidet(pezzo, pos):
+        colori = [(m.start(), m.group(1)) for m in re.finditer(r"\b(rosso|giallo|blu|bianco)\b", pezzo)]
+        prima = [c for c in colori if c[0] < pos]
+        dopo = [c for c in colori if c[0] > pos]
+        return prima[-1][1] if prima else (dopo[0][1] if dopo else None)
+
     for n, riga in enumerate(testo.splitlines(), 1):
-        r = riga.lower()
-        if re.search(r"\b(giallo|blu)\b", r) and re.search(r"\bbidet\b", r) and "rosso" not in r:
-            sys.exit(f"{nome}.md riga {n}: il bidet va con il panno rosso, non giallo o blu")
+        for frase in re.split(r"[;.]|\bpoi\b", riga.lower()):
+            inizio = 0
+            for pezzo in re.split(r",|\bmentre\b|\be per\b", frase):
+                inizio = frase.index(pezzo, inizio)
+                for bd in re.finditer(r"\bbidet\b", pezzo):
+                    # Pezzo senza colori (elenco spezzato da virgole): vale la frase intera.
+                    colore = colore_del_bidet(pezzo, bd.start()) or colore_del_bidet(frase, inizio + bd.start())
+                    if colore in ("giallo", "blu", "bianco"):
+                        sys.exit(f"{nome}.md riga {n}: il bidet va con il panno rosso, non {colore}")
+                inizio += len(pezzo)
 
 
 def converti(testo):
@@ -135,7 +153,30 @@ def pagina(titolo, sottotitolo, corpo):
 </body></html>"""
 
 
+# Prove del controllo, eseguite a ogni avvio: True = frase giusta, False = deve fermare il PDF.
+PROVE_BIDET = {
+    "Per il lavabo usa il panno giallo e per il bidet usa il panno rosso.": True,
+    "Rosso per WC e bidet; giallo per arredi, lavabi e piastrelle.": True,
+    "Panno rosso per WC, bidet e orinatoi.": True,
+    "Usa il rosso per il WC; il giallo per lavabo e bidet.": False,
+    "Il WC con il rosso, poi bidet e lavabo con il giallo.": False,
+    "Panno giallo per lavabo, bidet e piastrelle.": False,
+}
+
+
+def prova_controlla():
+    for frase, giusta in PROVE_BIDET.items():
+        try:
+            controlla("prova", frase)
+            passa = True
+        except SystemExit:
+            passa = False
+        if passa != giusta:
+            sys.exit(f"Il controllo del bidet sbaglia sulla frase di prova: «{frase}»")
+
+
 def main():
+    prova_controlla()
     nomi = sys.argv[1:] or sorted(p.stem for p in CARTELLA.glob("*.md") if p.stem.lower() != "readme")
     USCITA.mkdir(exist_ok=True)
     with sync_playwright() as pw:
