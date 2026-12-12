@@ -358,6 +358,47 @@ class Prova(unittest.TestCase):
         self.assertNotIn("alt_text", ig)
         self.assertEqual(len(r.post(f"{PAGINA}/videos")), 1)
 
+    def test_pubblica_oggi_due_post(self):
+        """Due post nello stesso giorno: il primo è già uscito (su Instagram e su Facebook), esce solo il secondo."""
+        oggi = datetime.now(ROMA).strftime("%Y-%m-%d")
+        self.calendario([
+            {"data": oggi, "ora": "00:00", "titolo": "Mattina", "immagine": FOTO, "ig": "IG mattina", "fb": "FB mattina"},
+            {"data": oggi, "ora": "00:01", "titolo": "Sera", "immagine": FOTO, "ig": "IG sera", "fb": "FB sera"},
+        ])
+        adesso = datetime.now(ROMA).astimezone(ZoneInfo("UTC")).strftime("%Y-%m-%dT%H:%M:%S+0000")
+
+        def regole(metodo, percorso, param, n):
+            if metodo == "GET" and percorso == f"{IG}/media" and n == 0:
+                return {"data": [{"id": "1", "timestamp": adesso, "caption": "IG mattina"}]}
+            if metodo == "GET" and percorso == f"{PAGINA}/posts" and n == 0:
+                return {"data": [{"id": "2", "message": "FB mattina"}]}
+
+        r = self.rete(regole)
+        gs.a_pubblica_oggi()
+        self.assertEqual([c["caption"] for c in r.post(f"{IG}/media")], ["IG sera"])
+        self.assertEqual([c["caption"] for c in r.post(f"{PAGINA}/photos")], ["FB sera"])
+
+    def test_pubblica_oggi_secondo_gia_uscito(self):
+        """Rilancio dopo che sono usciti tutti e due: nessun doppione."""
+        oggi = datetime.now(ROMA).strftime("%Y-%m-%d")
+        self.calendario([
+            {"data": oggi, "ora": "00:00", "titolo": "Mattina", "immagine": FOTO, "ig": "IG mattina", "fb": "FB mattina"},
+            {"data": oggi, "ora": "00:01", "titolo": "Sera", "immagine": FOTO, "ig": "IG sera", "fb": "FB sera"},
+        ])
+        adesso = datetime.now(ROMA).astimezone(ZoneInfo("UTC")).strftime("%Y-%m-%dT%H:%M:%S+0000")
+
+        def regole(metodo, percorso, param, n):
+            if metodo == "GET" and percorso == f"{IG}/media":
+                return {"data": [{"id": "1", "timestamp": adesso, "caption": "IG sera"},
+                                 {"id": "0", "timestamp": adesso, "caption": "IG mattina"}]}
+            if metodo == "GET" and percorso == f"{PAGINA}/posts":
+                return {"data": [{"id": "3", "message": "FB sera"}, {"id": "2", "message": "FB mattina"}]}
+
+        r = self.rete(regole)
+        gs.a_pubblica_oggi()
+        self.assertEqual(r.post(f"{IG}/media"), [])
+        self.assertEqual(r.post(f"{PAGINA}/photos"), [])
+
     # --- avvio dal workflow e azione «prova» --------------------------------
 
     def test_main_legge_alt(self):

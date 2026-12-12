@@ -12,7 +12,7 @@ Azioni (variabile AZIONE, o campo "azione" del file comando):
   elenco              ultimi post di Facebook e Instagram con identificativi
   statistiche         follower e copertura di pagina e account Instagram
   programma-calendario programma su Facebook i post di social/calendario.json entro 28 giorni
-  pubblica-oggi       pubblica il post del calendario di oggi (Instagram, e Facebook se non programmato);
+  pubblica-oggi       pubblica i post del calendario di oggi già all'ora (Instagram, e Facebook se non programmato);
                       lo lancia da solo il workflow il lunedì e il giovedì
   pubblica            pubblica su RETE (fb o ig): TESTO, e IMMAGINE_URL (obbligatoria su ig);
                       su fb con QUANDO (es. 2026-10-05T09:00:00+02:00) il post viene programmato;
@@ -670,29 +670,41 @@ def a_programma_calendario(**_):
 
 
 def a_pubblica_oggi(**_):
-    """Pubblica il post del calendario di oggi (ora italiana) se è passata l'ora prevista:
-    su Instagram se oggi non c'è già un post; su Facebook se non è già programmato né pubblicato."""
+    """Pubblica i post del calendario di oggi (ora italiana) già arrivati alla loro ora.
+    Più post nello stesso giorno (dal 12/12/2026): l'n-esimo esce su una rete solo se lì oggi ci sono meno
+    di n post e nessuno ha già la sua didascalia; su Facebook mai se è già programmato."""
     from datetime import datetime
     oggi = datetime.now(_roma())
-    x = next((x for x in json.loads(CALENDARIO.read_text(encoding="utf-8"))["post"] if x["data"] == oggi.strftime("%Y-%m-%d")), None)
-    if not x:
+    di_oggi = [x for x in json.loads(CALENDARIO.read_text(encoding="utf-8"))["post"] if x["data"] == oggi.strftime("%Y-%m-%d")]
+    if not di_oggi:
         scrivi("Nessun post in calendario oggi.")
         return
-    if time.time() < _quando(x):
+    pronti = [x for x in di_oggi if time.time() >= _quando(x)]
+    for x in di_oggi[len(pronti):]:
         scrivi(f"Post di oggi «{x['titolo']}» previsto alle {x.get('ora', '09:00')}: non ancora.")
+    if not pronti:
         return
     inizio = int(oggi.replace(hour=0, minute=0, second=0, microsecond=0).timestamp())
-    media = chiama("GET", f"{ig_id()}/media", fields="id,timestamp", limit=10).get("data", [])
-    if any(datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00")).timestamp() >= inizio for m in media):
-        scrivi(f"Instagram: oggi c'è già un post, «{x['titolo']}» non viene ripubblicato.")
-    else:
-        a_pubblica(rete="ig", testo=x["ig"], immagine=x.get("video") or x["immagine"], alt=x.get("alt") or "")
-    if _quando(x) in _programmati_fb():
-        scrivi("Facebook: programmato, esce da solo.")
-    elif chiama("GET", f"{PAGE_ID}/posts", fields="id", since=inizio, limit=5).get("data"):
-        scrivi("Facebook: oggi c'è già un post.")
-    else:
-        a_pubblica(rete="fb", testo=x["fb"], immagine=x.get("video") or x["immagine"], alt=x.get("alt") or "")
+    media = [m for m in chiama("GET", f"{ig_id()}/media", fields="id,timestamp,caption", limit=10).get("data", [])
+             if datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00")).timestamp() >= inizio]
+    post_fb = chiama("GET", f"{PAGE_ID}/posts", fields="id,message", since=inizio, limit=10).get("data", [])
+    programmati = _programmati_fb()
+
+    def gia_uscito(testo, lista, campo):
+        return any((m.get(campo) or "").strip()[:80] == testo.strip()[:80] for m in lista)
+
+    for n, x in enumerate(pronti):
+        immagine, alt = x.get("video") or x["immagine"], x.get("alt") or ""
+        if gia_uscito(x["ig"], media, "caption") or len(media) > n:
+            scrivi(f"Instagram: oggi c'è già un post, «{x['titolo']}» non viene ripubblicato.")
+        else:
+            a_pubblica(rete="ig", testo=x["ig"], immagine=immagine, alt=alt)
+        if _quando(x) in programmati:
+            scrivi(f"Facebook: «{x['titolo']}» programmato, esce da solo.")
+        elif gia_uscito(x["fb"], post_fb, "message") or len(post_fb) > n:
+            scrivi(f"Facebook: oggi c'è già un post, «{x['titolo']}» non viene ripubblicato.")
+        else:
+            a_pubblica(rete="fb", testo=x["fb"], immagine=immagine, alt=alt)
 
 
 AZIONI = {

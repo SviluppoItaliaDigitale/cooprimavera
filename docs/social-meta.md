@@ -221,7 +221,8 @@ Numeri di telefono e anni nella voce vanno scritti in lettere.
 - **Social**: il workflow «🛠️ Gestione social» parte da solo il lunedì e il
   giovedì (07:00 e 08:00 UTC, cioè le 9:00 italiane con l'ora legale e con
   quella solare) con `pubblica-oggi`: pubblica su Instagram e su Facebook il post
-  di quel giorno preso da `social/calendario.json`. Salta Facebook se il post è
+  di quel giorno preso da `social/calendario.json`. Con più post nello stesso giorno
+  (dal 12/12/2026) pubblica quelli già arrivati alla loro ora, saltando quelli già usciti. Salta Facebook se il post è
   già programmato o pubblicato, salta Instagram se oggi c'è già un post.
 - **Sito**: ogni post del calendario è anche una pagina in `/notizie/`, creata da
   `content/notizie/_content.gotmpl` (content adapter di Hugo). Le pagine con data
