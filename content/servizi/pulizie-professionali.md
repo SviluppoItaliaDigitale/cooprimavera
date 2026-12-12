@@ -7,7 +7,7 @@ aliases: ["/servizi/servizi-ausiliari/"]
 titolo_seo: "Impresa di pulizie a Roma e Castelli Romani | Cooprimavera"
 alt_immagine: "Impresa di pulizie professionali a Roma e Castelli Romani: operatore al lavoro"
 tipo_servizio: "Pulizie professionali"
-offerte: ["Pulizia uffici", "Pulizia vetrate", "Pulizia enti pubblici e privati", "Pulizia post cantiere", "Recupero pavimenti in pietra, cotto e mosaico", "Pulizia palestre", "Pulizia scuole", "Pulizia aziende alimentari", "Pulizia pannelli fotovoltaici", "Pulizie condominiali"]
+offerte: ["Pulizia uffici", "Pulizia vetrate", "Pulizia enti pubblici e privati", "Pulizia post cantiere", "Recupero pavimenti in pietra, cotto e mosaico", "Pulizia palestre", "Pulizia scuole", "Pulizia aziende alimentari", "Pulizia pannelli fotovoltaici", "Pulizie condominiali", "Neve e sale davanti a case e aziende"]
 faq:
   - domanda: "Quanto costa un'impresa di pulizie a Roma e nei Castelli Romani?"
     risposta: "Il prezzo dipende da **metratura, frequenza e tipo di ambiente**: per questo il sopralluogo è obbligatorio e gratuito. Dopo averlo fatto ricevi un preventivo chiaro, a canone mensile per i contratti continuativi o a corpo per gli interventi singoli."
@@ -88,3 +88,7 @@ Siamo specializzati nella pulizia e sanificazione di aziende del settore aliment
 ## Pulizia pannelli fotovoltaici
 
 La pulizia professionale dei pannelli fotovoltaici è cruciale per mantenerne l'efficienza e massimizzare la produzione di energia. Rimuoviamo polvere, smog, guano, muschio e altri depositi che riducono la resa energetica, con tecniche delicate — acqua demineralizzata e spazzole specifiche — che non danneggiano la superficie dei pannelli e ottimizzano il tuo investimento nell'energia solare.
+
+## Neve e sale davanti a case e aziende
+
+Quando nevica togliamo la neve e spargiamo il sale nei **piccoli tratti davanti ad abitazioni, condomini e aziende**: ingresso, scale, vialetto e marciapiede antistante. Non facciamo lo sgombero di strade e spazi pubblici. Conviene accordarsi prima dell'inverno, così sappiamo dove andare per primi.

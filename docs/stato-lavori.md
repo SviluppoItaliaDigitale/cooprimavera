@@ -136,3 +136,6 @@ Nota di consegna: serve a riprendere il lavoro da una sessione nuova.
   servizi ausiliari (l'indirizzo rimanda a pulizie professionali) e il post del 07/12
   dal sito; neve e sale solo nei piccoli tratti davanti alle aziende (post del 30/11 e
   del 09/12 aggiornati sul sito); niente direzione tecnica negli allestimenti.
+- Precisazione del presidente: neve e sale anche davanti alle abitazioni. Sezione
+  «Neve e sale davanti a case e aziende» in pulizie professionali, richiamata da
+  aziende, amministratori di condominio, Rocca Priora e dai post del 30/11 e 09/12.

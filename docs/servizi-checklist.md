@@ -42,7 +42,7 @@ deve dire solo ciò che qui è «Sì». Si aggiorna quando cambia un servizio.
 - 37. Mercati, fiere, spettacoli: Sì
 - 38. Rimozione graffiti: Sì
 - 39. Affissione manifesti: Sì
-- 40. Sgombero neve e sale: solo piccoli tratti antistanti aziende
+- 40. Sgombero neve e sale: solo piccoli tratti davanti ad aziende e abitazioni (non strade e spazi pubblici)
 - 41. Ausiliari scolastici e bidellaggio: NO
 - 42. Rigoverno cucine e stoviglie nelle mense: NO
 - 43. Accompagnamento scuolabus: NO

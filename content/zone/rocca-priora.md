@@ -7,7 +7,7 @@ distanza: "a circa mezz'ora da Rocca Priora"
 weight: 160
 faq:
   - domanda: "Fate lo sgombero della neve?"
-    risposta: "Solo nei **piccoli tratti davanti alle aziende**: ingresso, scale e marciapiede antistante, con lo spargimento del sale. Non facciamo lo sgombero di strade e spazi pubblici. A Rocca Priora, dove la neve può restare a terra per giorni, conviene accordarsi prima dell'inverno."
+    risposta: "Sì, nei **[piccoli tratti davanti ad abitazioni, condomini e aziende](/servizi/pulizie-professionali/#neve-e-sale-davanti-a-case-e-aziende)**: ingresso, scale, vialetto e marciapiede antistante, con lo spargimento del sale. Non facciamo lo sgombero di strade e spazi pubblici. A Rocca Priora, dove la neve può restare a terra per giorni, conviene accordarsi prima dell'inverno."
   - domanda: "Arrivate anche a Colle di Fuori?"
     risposta: "Sì: **Colle di Fuori** è frazione di Rocca Priora e la copriamo come il centro, per pulizie, giardinaggio e disinfestazioni. Per i lavori periodici fissiamo giorni stabiliti, così una sola uscita serve più clienti della zona."
 ---
@@ -22,7 +22,7 @@ faq:
 - **Disinfestazioni**: vespe e calabroni nei sottotetti, roditori in cantine e rimesse.
 - **Sanificazioni** di ambulatori, palestre e sale aperte al pubblico.
 - **Per comuni ed enti**: spazzamento e diserbo di strade e piazze, cura di parchi e aiuole.
-- **Per le aziende**: neve e sale nei piccoli tratti davanti all'ingresso.
+- **Neve e sale** nei piccoli tratti davanti a case, condomini e aziende.
 
 ## Un calendario per le stagioni
 
