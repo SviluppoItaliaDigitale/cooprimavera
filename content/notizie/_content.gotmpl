@@ -2,7 +2,8 @@
        Le pagine con data futura non vengono pubblicate (buildFuture è spento):
        compaiono quando il sito si ricompila dopo l'ora del post. */ -}}
 {{- $cal := os.ReadFile "social/calendario.json" | transform.Unmarshal }}
-{{- range $cal.post }}
+{{- /* "nascosto": post già uscito sui social che il sito non mostra più (servizio non più offerto) */ -}}
+{{- range where $cal.post "nascosto" "eq" nil }}
   {{- $foto := .grafica.foto | default "" }}
   {{- $testo := replaceRE `(cooprimavera\.com(/[a-z0-9/\-]*)?)` "[$1](https://www.$1)" .fb }}
   {{- $testo = replace $testo "\n" "\n\n" }}
