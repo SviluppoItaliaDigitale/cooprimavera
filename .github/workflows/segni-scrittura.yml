@@ -1,0 +1,64 @@
+name: "✍️ Segni della scrittura da AI"
+
+# Passa scripts/segni-scrittura-ai.py sui testi di content/ cambiati nella PR e scrive i segni in un solo
+# commento, aggiornato a ogni giro. Non blocca mai l'unione: è un aiuto per chi rilegge (istruzioni/segni-scrittura-ai.md).
+# Nato il 12/12/2026 (Alessandro: «applicare in tutti i siti web che noi gestiamo»).
+
+on:
+  pull_request:
+    paths:
+      - "content/**/*.md"
+
+permissions:
+  contents: read
+  pull-requests: write
+
+concurrency:
+  group: segni-scrittura-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  segni:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+
+      - name: Cerca i segni nei testi cambiati
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          # Lingue straniere, versioni facili e pagine a struttura fissa: qui frasi brevi e ripetute sono volute.
+          ESCLUSI: ""
+        run: |
+          git diff --name-only --diff-filter=AM "$BASE"...HEAD -- 'content/**/*.md' \
+            | { if [ -n "$ESCLUSI" ]; then grep -vE "$ESCLUSI"; else cat; fi; } > cambiati.txt || true
+          {
+            echo "<!-- segni-scrittura-ai -->"
+            echo "### ✍️ Segni della scrittura da AI"
+            echo
+            if [ -s cambiati.txt ]; then
+              xargs -d '\n' python3 scripts/segni-scrittura-ai.py --markdown < cambiati.txt
+            else
+              echo "Nessun testo da controllare in questa PR."
+            fi
+            echo
+            echo "_Controllo di aiuto, non blocca l'unione. Schemi e come correggerli: \`istruzioni/segni-scrittura-ai.md\`. I segni «deboli» contano solo insieme ad altri; AGID, WCAG e strutture fisse prevalgono._"
+          } > rapporto.md
+          cat rapporto.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Aggiorna il commento sulla PR
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+          REPO: ${{ github.repository }}
+        run: |
+          id=$(gh api "repos/$REPO/issues/$PR/comments?per_page=100" \
+                 --jq '[.[] | select(.body | startswith("<!-- segni-scrittura-ai -->"))][0].id // empty')
+          if [ -n "$id" ]; then
+            gh api -X PATCH "repos/$REPO/issues/comments/$id" -F body=@rapporto.md > /dev/null
+          elif ! grep -q "Nessun testo da controllare\|Nessun segno da guardare" rapporto.md; then
+            gh api -X POST "repos/$REPO/issues/$PR/comments" -F body=@rapporto.md > /dev/null
+          fi
