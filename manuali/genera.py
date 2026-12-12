@@ -88,6 +88,14 @@ display:flex;justify-content:space-between"><span>Cooprimavera Società Cooperat
 <span>pagina <span class="pageNumber"></span> di <span class="totalPages"></span></span></div>"""
 
 
+def controlla(nome, testo):
+    """Controlli bloccanti nati dalle revisioni: codice colore dei panni (rosso solo per WC e bidet, INAIL 2023)."""
+    for n, riga in enumerate(testo.splitlines(), 1):
+        r = riga.lower()
+        if re.search(r"\b(giallo|blu)\b", r) and re.search(r"\bbidet\b", r) and "rosso" not in r:
+            sys.exit(f"{nome}.md riga {n}: il bidet va con il panno rosso, non giallo o blu")
+
+
 def converti(testo):
     righe = testo.splitlines()
     if not righe or not righe[0].startswith("# "):
@@ -134,7 +142,9 @@ def main():
             browser = pw.chromium.launch(executable_path="/opt/pw-browsers/chromium")
         for nome in nomi:
             sorgente = CARTELLA / f"{nome}.md"
-            titolo, sotto, corpo = converti(sorgente.read_text(encoding="utf-8"))
+            testo = sorgente.read_text(encoding="utf-8")
+            controlla(nome, testo)
+            titolo, sotto, corpo = converti(testo)
             doc = browser.new_page()
             doc.set_content(pagina(titolo, sotto, corpo), wait_until="load")
             doc.evaluate("document.fonts.ready")

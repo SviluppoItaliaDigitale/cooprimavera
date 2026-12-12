@@ -138,7 +138,7 @@ Qui sotto trovi la **fase 2, l'esecuzione**, per ogni tipo di cantiere.
 4. Ricarica e pulisci i dispenser di sapone, carta mani, carta igienica.
 5. Scopa o aspira il pavimento, anche negli angoli nascosti.
 6. Pulisci l'interno della tazza con lo scopino.
-7. **Lavabo e bidet con il panno giallo**, poi **WC con il panno rosso**, sempre dal pulito allo sporco. Detergente-disinfettante, tempo di contatto, risciacquo.
+7. **Lavabo con il panno giallo**, poi **bidet e WC con il panno rosso**, sempre dal pulito allo sporco. Detergente-disinfettante, tempo di contatto, risciacquo.
 8. Prima di usare il disincrostante tira lo sciacquone, per togliere i residui di altri prodotti.
 9. Specchi e piastrelle, dall'alto verso il basso.
 10. Lava il pavimento per ultimo, verso l'uscita.

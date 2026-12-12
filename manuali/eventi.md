@@ -91,7 +91,7 @@ Il sopralluogo lo organizza il responsabile, spesso insieme al cliente. Se ci va
 2. Controlla i moduli prima di usarli: niente piedini piegati, piani crepati, ganci rotti. Un pezzo rovinato si mette da parte e si segnala.
 3. **Livella** il palco su un fondo stabile. Sotto i piedini mettere solo gli spessori previsti dal fabbricante.
 4. Serra bene i collegamenti tra i moduli.
-5. Se il palco è alto e il cliente l'ha chiesto, monta **ringhiera e scaletta** prima di lasciar salire qualcuno. La scaletta deve essere stabile e con gradini antiscivolo.
+5. **Ringhiera, parapetti e scaletta** si montano quando li prevedono il manuale del fabbricante, la valutazione dei rischi o il responsabile, anche se il cliente non li ha chiesti, e prima di lasciar salire qualcuno sul palco. La scaletta deve essere stabile e con gradini antiscivolo.
 6. Se c'è la moquette sul palco, va stesa **tesa e fissata**: la guida INAIL chiede che le superfici del palco eliminino ogni rischio di scivolamento o di inciampo.
 7. Alla fine il capo squadra controlla tutto il palco prima di consegnarlo.
 
