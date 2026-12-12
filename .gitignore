@@ -11,3 +11,8 @@ Thumbs.db
 .vscode/
 *.swp
 __pycache__/
+
+# Manuali per i dipendenti: testi e PDF solo su Drive (riservati)
+manuali/*.md
+!manuali/README.md
+manuali/pdf/
