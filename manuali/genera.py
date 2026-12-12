@@ -42,8 +42,8 @@ def per_stampa(percorso, tipo):
     if tipo == "image/svg+xml":
         return dati(percorso, tipo)
     import io
-    from PIL import Image
-    im = Image.open(percorso)
+    from PIL import Image, ImageOps
+    im = ImageOps.exif_transpose(Image.open(percorso))
     if im.mode in ("RGBA", "LA", "P"):
         im = im.convert("RGBA")
         fondo = Image.new("RGB", im.size, "white")
