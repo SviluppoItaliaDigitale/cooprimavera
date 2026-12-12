@@ -45,6 +45,12 @@ jobs:
       - name: Compila il sito
         run: hugo --minify
 
+      - name: Nessun link bloccato da Hugo (#ZgotmplZ)
+        # Hugo scrive #ZgotmplZ al posto di un indirizzo che considera non sicuro (successo con il
+        # telefono della pagina Preventivo, 12/12/2026): il link sembra a posto ma non funziona
+        run: |
+          if grep -rl "ZgotmplZ" public; then echo "::error::Link bloccati da Hugo nelle pagine qui sopra"; exit 1; fi
+
       - name: Pubblica via FTPS su Aruba
         uses: SamKirkland/FTP-Deploy-Action@8e83cea8672e3fbcbb9fdafff34debf6ae4c5f65 # v4.3.5
         with:

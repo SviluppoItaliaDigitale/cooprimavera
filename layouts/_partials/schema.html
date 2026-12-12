@@ -23,6 +23,8 @@
 {{- $logo := "" }}
 {{- with resources.Get "img/logo.png" }}{{ with .Resize "600x png" }}{{ $logo = dict "@type" "ImageObject" "url" .Permalink "width" .Width "height" .Height }}{{ end }}{{ end }}
 
+{{- /* Competenze dall'elenco dei servizi (tipo_servizio di ogni pagina): sempre allineate al sito */ -}}
+{{- $competenze := slice }}{{- range (site.GetPage "/servizi").Pages.ByWeight }}{{ $competenze = $competenze | append (.Params.tipo_servizio | default .Title) }}{{- end }}
 {{- $org := dict
   "@type" (slice "LocalBusiness" "Organization")
   "@id" $idOrg
@@ -42,7 +44,7 @@
   "paymentAccepted" "Bonifico bancario"
   "knowsLanguage" "it"
   "areaServed" $aree
-  "knowsAbout" (slice "Pulizie professionali" "Pulizie uffici" "Pulizie condomini" "Sanificazioni" "Disinfestazioni" "Derattizzazione" "Giardinaggio" "Manutenzione del verde" "Portierato" "Allestimenti per eventi" "Noleggio sedie" "Moquette per eventi" "Forniture igieniche")
+  "knowsAbout" $competenze
   "address" (dict "@type" "PostalAddress" "streetAddress" "Via Giuseppe Lugli 2/4" "postalCode" "00072" "addressLocality" "Ariccia" "addressRegion" "RM" "addressCountry" "IT")
   "geo" (dict "@type" "GeoCoordinates" "latitude" site.Params.geo_lat "longitude" site.Params.geo_lon)
   "hasMap" site.Params.mappa_link

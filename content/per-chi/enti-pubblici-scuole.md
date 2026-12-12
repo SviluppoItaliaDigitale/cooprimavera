@@ -1,8 +1,8 @@
 ---
 title: "Enti pubblici e scuole"
 titolo_seo: "Servizi per comuni, enti pubblici e scuole a Roma e Castelli Romani | Cooprimavera"
-description: "Per comuni, enti e scuole: iscritti al MePA, gare e convenzioni, verde pubblico con idoneità legge 154/2016, decoro urbano, pulizie e ausiliari scolastici."
-sottotitolo: "Pulizie, verde pubblico, decoro urbano e ausiliari scolastici, con gara, affidamento o convenzione."
+description: "Per comuni, enti e scuole: iscritti al MePA, gare e convenzioni, verde pubblico con idoneità legge 154/2016, decoro urbano, pulizie e sanificazioni."
+sottotitolo: "Pulizie, verde pubblico e decoro urbano, con gara, affidamento o convenzione."
 immagine: "img/decoro-urbano.jpg"
 alt_immagine: "Operatore pulisce dalle foglie un marciapiede in città con il soffiatore"
 weight: 30
@@ -17,19 +17,17 @@ richieste:
     risposta: "**Spazzamento manuale** di strade, piazze e marciapiedi, raccolta delle foglie, **diserbo** lungo bordi e cordoli, pulizia di fontane e bagni pubblici, rimozione di graffiti e affissione di manifesti. La raccolta e il trasporto dei rifiuti urbani restano al gestore del servizio comunale."
   - voce: "Scuole pulite"
     risposta: "Aule, laboratori, palestre, mense, bagni e aree comuni. Le pulizie straordinarie le facciamo a scuola chiusa, come la pulizia e la lucidatura del parquet della palestra della scuola Francesco De Sanctis a Genzano di Roma, ad agosto 2015."
-  - voce: "Ausiliari scolastici"
-    risposta: "**Bidellaggio** in istituti pubblici e privati: apertura e chiusura, sorveglianza dei corridoi, supporto al personale. Su richiesta, accompagnamento dei bambini sugli scuolabus. Nelle mense distribuiamo pasti preparati da altri e facciamo il rigoverno di cucine e stoviglie."
-  - voce: "Mercati, fiere e neve"
-    risposta: "Pulizia prima, durante e dopo mercati settimanali, fiere, sagre e spettacoli in piazza. Quando serve, **sgombero della neve** da marciapiedi, scale e accessi agli edifici pubblici e spargimento del sale."
+  - voce: "Mercati, fiere e spettacoli"
+    risposta: "Pulizia prima, durante e dopo mercati settimanali, fiere, sagre e spettacoli in piazza."
   - voce: "Uffici pubblici, sportelli e biblioteche"
     risposta: "Pulizia e sanificazione degli ambienti ad alta frequentazione, portierato e controllo accessi, **forniture igieniche** per i bagni in formati professionali per dispenser."
   - voce: "Documenti sui prodotti e sugli interventi"
     risposta: "Prodotti professionali **Sanitec di Italchimica**, comprese linee **Ecolabel**, con schede tecniche e di sicurezza su richiesta. Dopo ogni sanificazione consegniamo un rapporto con data, ambienti trattati e prodotti usati."
 lavori: ["lavori/2015-palestra-scuola-francesco-de-sanctis", "lavori/2013-sala-ordine-avvocati-velletri"]
-servizi: ["servizi-comuni-enti", "giardinaggio", "pulizie-professionali", "servizi-ausiliari", "sanificazioni", "portierato", "forniture-igieniche"]
+servizi: ["servizi-comuni-enti", "giardinaggio", "pulizie-professionali", "sanificazioni", "portierato", "forniture-igieniche"]
 faq:
   - domanda: "Lavorate anche per scuole private e strutture sanitarie?"
-    risposta: "Sì: gli ausiliari scolastici li forniamo a istituti **pubblici e privati**, e puliamo anche **strutture sanitarie e socio-assistenziali**, case di cura, convitti e caserme."
+    risposta: "Sì: puliamo scuole **pubbliche e private** e anche **strutture sanitarie e socio-assistenziali**, case di cura, convitti e caserme."
   - domanda: "Fate anche la raccolta dei rifiuti?"
     risposta: "No: raccolta e trasporto dei rifiuti urbani restano al gestore del servizio di igiene urbana del comune. Noi ci occupiamo della **pulizia e del decoro** di strade, piazze e spazi pubblici."
   - domanda: "In quali comuni intervenite?"

@@ -5,6 +5,8 @@
 {{- range $cal.post }}
   {{- $foto := .grafica.foto | default "" }}
   {{- $testo := replaceRE `(cooprimavera\.com(/[a-z0-9/\-]*)?)` "[$1](https://www.$1)" .fb }}
+  {{- /* La barra finale evita il rinvio del server (che passa anche da http) */ -}}
+  {{- $testo = replaceRE `\(https://www\.cooprimavera\.com(/[a-z0-9/\-]*[a-z0-9\-])\)` "(https://www.cooprimavera.com$1/)" $testo }}
   {{- $testo = replace $testo "\n" "\n\n" }}
   {{- /* I consigli hanno un articolo più lungo, con fonti e collegamenti: sul sito vale quello */ -}}
   {{- with .articolo }}{{ $testo = . }}{{ end }}

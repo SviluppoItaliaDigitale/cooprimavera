@@ -118,3 +118,24 @@ Nota di consegna: serve a riprendere il lavoro da una sessione nuova.
   in `.github/social/esito.md` sullo stesso ramo.
 - Rigenerare le grafiche dopo una modifica al calendario:
   `node social/grafiche/genera.js` (o con le date, es. `2026-12-24`).
+
+## Servizi ausiliari senza pasti né camere (12/12/2026)
+- Alessandro, 12/12/2026: «Per le cucine e mense non facciamo quel servizio di
+  distribuzione pasti, nessun riordino camere hotel». Tolti distribuzione e
+  smistamento dei pasti e riassetto delle camere e rifacimento dei letti da
+  servizi ausiliari, pulizie professionali, enti pubblici e scuole e dal post del
+  07/12 (testo e grafica sul sito). Resta il rigoverno di cucine e stoviglie (HACCP).
+- Stesso giorno: «I mezzi non li puliamo!». Tolta la pulizia e sanificazione dei
+  mezzi di trasporto (pullman, scuolabus, furgoni, flotte); resta solo
+  l'accompagnamento dei bambini sugli scuolabus, che non è una pulizia.
+- Foto nuova `assets/img/servizi-ausiliari-aula.jpg`: aula vuota, Pexels 37829288
+  di jessica olivella (licenza Pexels, uso libero), ritagliata 3:2; sostituisce la
+  foto della donna che rifà il letto.
+- Stesso giorno, checklist punto per punto (`docs/servizi-checklist.md`): niente
+  ausiliari scolastici, rigoverno delle mense né scuolabus, quindi tolta la pagina
+  servizi ausiliari (l'indirizzo rimanda a pulizie professionali) e il post del 07/12
+  dal sito; neve e sale solo nei piccoli tratti davanti alle aziende (post del 30/11 e
+  del 09/12 aggiornati sul sito); niente direzione tecnica negli allestimenti.
+- Precisazione del presidente: neve e sale anche davanti alle abitazioni. Sezione
+  «Neve e sale davanti a case e aziende» in pulizie professionali, richiamata da
+  aziende, amministratori di condominio, Rocca Priora e dai post del 30/11 e 09/12.

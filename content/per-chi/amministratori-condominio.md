@@ -25,6 +25,8 @@ richieste:
     risposta: "Presenza in guardiola, controllo accessi, gestione di posta e consegne, anche solo in alcune fasce orarie. È un presidio **non armato**, svolto da personale formato."
   - voce: "I piccoli lavori"
     risposta: "La piastrella rotta sul pianerottolo, la ringhiera da riverniciare, il tratto di scala da ritinteggiare: li facciamo noi, poi la pulizia finale. Non siamo un'impresa edile: per lavori strutturali e impianti serve un'impresa abilitata."
+  - voce: "Neve e sale davanti al palazzo"
+    risposta: "Quando nevica togliamo la neve e spargiamo il sale [davanti al condominio](/servizi/pulizie-professionali/#neve-e-sale-davanti-a-case-e-aziende): ingresso, scale, vialetto e marciapiede antistante."
   - voce: "Una sola fattura"
     risposta: "Pulizie, verde, disinfestazioni e portierato possono stare in un **unico contratto**, con un solo referente e una sola fattura."
 servizi: ["pulizie-condomini", "giardinaggio", "disinfestazioni", "portierato", "sanificazioni", "piccole-manutenzioni"]
