@@ -52,6 +52,9 @@ Per le aziende prepariamo **pacchetti completi**: [pulizie degli uffici](/serviz
 
 ## Per chi
 
-- **Aziende con più sedi**, che spostano persone, archivi e materiali fra le filiali.
-- **Uffici ed enti** che riorganizzano piani e stanze.
-- **Studi professionali** che trasferiscono archivi di pratiche.
+- **Banche e istituti di credito**, con filiali da rifornire e archivi da spostare fra agenzie e sede centrale.
+- **Assicurazioni e società finanziarie**, con agenzie sul territorio.
+- **Ministeri, prefetture e uffici pubblici**, che riorganizzano archivi e uffici.
+- **Comuni ed enti locali**, fra municipio, uffici distaccati e archivi. Per gli enti pubblici siamo [iscritti al MePA](/per-chi/enti-pubblici-scuole/).
+- **Aziende con più sedi** e catene di negozi, che spostano archivi, arredi e materiali fra le filiali.
+- **Studi professionali** di notai, avvocati e commercialisti, che trasferiscono archivi di pratiche.
