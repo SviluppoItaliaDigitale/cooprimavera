@@ -402,7 +402,12 @@ def a_elimina(rete, ident, conf, **_):
     ident = richiedi("id", ident)
     if rete == "ig":
         ident = risolvi_ig(ident)
-    esito(chiama("DELETE", ident), f"Eliminato `{ident}` ({rete})")
+    r = chiama("DELETE", ident)
+    # Facebook, nuova esperienza delle Pagine: Meta rifiuta l'eliminazione dei post (#200), prova del 12/12/2026
+    if "errore" in r and rete == "fb" and r.get("codice_meta") == 200:
+        esci(f"{r['errore']}. Meta non permette a questa app di eliminare i post della Pagina: "
+             "si elimina a mano dall'app o dal sito di Facebook (Elimina post)")
+    esito(r, f"Eliminato `{ident}` ({rete})")
 
 
 def a_commenti(rete, ident, **_):
