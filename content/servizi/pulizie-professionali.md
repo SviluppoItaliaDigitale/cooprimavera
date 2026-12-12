@@ -37,7 +37,7 @@ In tutti i nostri appalti impieghiamo prodotti professionali **Sanitec di Italch
 - **prodotti per superfici lapidee e metalliche** (marmi, graniti, acciai): pulizia, disossidazione e protezione;
 - **detergenti per lavanderia** (tessuti, moquette, tendaggi);
 - **linee per la cura della persona** (saponi e mousse igienizzanti per i dispenser dei bagni);
-- linee **Ecolabel** e i metodi dei **CAM** (Criteri Ambientali Minimi) come buona prassi: dosatori, panni in microfibra, formazione del personale.
+- linee **Ecolabel** e i metodi dei **CAM** (Criteri Ambientali Minimi) come buona prassi: dosatori, panni in microfibra, formazione del personale. Le schede ufficiali dei prodotti sono sul sito del fabbricante: [prodotti Sanitec Ecolabel](https://prodotti.italchimica.it/catalogo/sanitec/ecolabel/) e [prodotti che Italchimica indica per i CAM](https://prodotti.italchimica.it/catalogo/sanitec/cam/), fra cui la [linea Green Life](https://www.italchimica.it/2025/05/08/italchimica-lancia-green-life-by-sanitec/).
 
 ## Pulizia uffici
 

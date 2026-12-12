@@ -13,7 +13,7 @@ faq:
   - domanda: "Posso chiedere un preventivo su WhatsApp?"
     risposta: "Certo: [scrivici su WhatsApp](https://wa.me/3906634670) al 06 63 46 70. Puoi anche **allegare foto o video degli ambienti**: ci aiutano a capire il lavoro e a preparare il sopralluogo."
   - domanda: "Quali prodotti usate per pulizie e sanificazioni?"
-    risposta: "Prodotti professionali **Sanitec di Italchimica**, comprese linee **Ecolabel**, metodi dei **CAM** (Criteri Ambientali Minimi) come buona prassi e prodotti idonei alle procedure **HACCP** per il settore alimentare."
+    risposta: "Prodotti professionali **Sanitec di Italchimica**, comprese linee **Ecolabel**, metodi dei **CAM** (Criteri Ambientali Minimi) come buona prassi e prodotti idonei alle procedure **HACCP** per il settore alimentare. Le schede ufficiali sono sul sito del fabbricante: [prodotti Ecolabel](https://prodotti.italchimica.it/catalogo/sanitec/ecolabel/) e [prodotti indicati per i CAM](https://prodotti.italchimica.it/catalogo/sanitec/cam/)."
   - domanda: "Quali sono gli orari dell'ufficio?"
     risposta: "L'ufficio risponde **dal lunedì al giovedì dalle 9:00 alle 14:00 e il venerdì dalle 9:00 alle 18:00**. Fuori orario puoi scriverci su WhatsApp o via email: ti ricontattiamo appena possibile."
   - domanda: "Assumete personale?"

@@ -17,7 +17,7 @@ faq:
 
 Eliminazione efficace di germi e batteri per ambienti sicuri e protetti: la sanificazione professionale va oltre la pulizia ordinaria e riduce in modo mirato la carica batterica e virale di ambienti e superfici, con **disinfettanti e igienizzanti professionali certificati** e procedure operative definite.
 
-**I prodotti che usiamo:** impieghiamo prodotti professionali **Sanitec di Italchimica**, concentrati e da diluire, comprese linee **Ecolabel**; seguiamo come buona prassi i metodi dei **CAM** (Criteri Ambientali Minimi): dosatori, panni in microfibra, formazione del personale.
+**I prodotti che usiamo:** impieghiamo prodotti professionali **Sanitec di Italchimica**, concentrati e da diluire, comprese linee **Ecolabel**; seguiamo come buona prassi i metodi dei **CAM** (Criteri Ambientali Minimi): dosatori, panni in microfibra, formazione del personale. Chi vuole può leggere le schede sul sito del fabbricante: [prodotti Sanitec Ecolabel](https://prodotti.italchimica.it/catalogo/sanitec/ecolabel/) e [prodotti indicati per i CAM](https://prodotti.italchimica.it/catalogo/sanitec/cam/).
 
 ![Erogazione di disinfettante su una superficie](img/prodotti-disinfezione.jpg)
 
