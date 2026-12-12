@@ -27,6 +27,8 @@ CARTELLA = RADICE / "manuali"
 USCITA = CARTELLA / "pdf"
 LOGO = RADICE / "assets/img/logo.png"
 FONT = RADICE / "social/grafiche/font"
+# Immagini dei manuali: riservate come i testi (anche materiale altrui ad uso interno), fuori da git.
+IMMAGINI = CARTELLA / "immagini"
 
 
 def dati(percorso, tipo):
@@ -100,6 +102,11 @@ blockquote.box ul, blockquote.box ol { margin-bottom: 0; }
 .capitolo th { background: var(--c); color: #fff; border-color: var(--c); }
 .capitolo tbody tr:nth-child(even) td { background: #f6f7f2; }
 td.panno { font-weight: 600; text-align: center; }
+figure { margin: 3mm 0 4mm; break-inside: avoid; text-align: center; }
+figure img { max-width: 100%; max-height: 95mm; object-fit: contain; border: .6pt solid var(--bordo); border-radius: 1mm;
+             background: #fff; }
+figcaption { font-size: 9pt; color: var(--grigio); margin-top: 1.2mm; text-align: left; }
+figcaption .fonte { display: block; font-size: 8pt; font-style: italic; }
 /* «### Riepilogo del capitolo»: titolo su fascia nel colore del capitolo, con la tabella subito sotto. */
 h3.riepilogo { background: var(--c); color: #fff; padding: 1.2mm 3mm; margin-bottom: 0; border-radius: 1mm 1mm 0 0;
                break-before: auto; }
@@ -197,18 +204,46 @@ def converti(testo):
         sottotitolo, resto = m.group(1), resto[m.end():]
     # «<!-- pagina -->» su una riga: la scheda che segue comincia su una pagina nuova.
     resto = resto.replace("<!-- pagina -->", '<div class="pagina"></div>')
+    # Due riquadri «>» separati da una riga vuota restano due riquadri distinti (Markdown li unirebbe).
+    resto = re.sub(r"(?m)^(>[^\n]*\n)[ \t]*\n(?=>)", r"\1\n<!-- -->\n\n", resto)
     # In un riquadro «>», un elenco che segue subito l'etichetta va staccato con una riga «>» vuota, se manca.
     resto = re.sub(r"(?m)^(>(?!\s*(?:[-*+]|\d+\.)\s)[^\n]*\S[^\n]*\n)(>\s*(?:[-*+]|\d+\.)\s)", r"\1>\n\2", resto)
     corpo = markdown.markdown(resto, extensions=["tables", "sane_lists"], output_format="html")
     # Caselle da spuntare: «- [ ] testo» diventa una casella vuota disegnata.
     corpo = re.sub(r"<li>\s*(?:<p>)?\[ \]\s*", "<li class=\"casella\">", corpo)
     corpo = re.sub(r"<ul>(\s*<li class=\"casella\">)", r'<ul class="caselle">\1', corpo)
+    corpo = figure(corpo)
     corpo = riquadri(corpo)
     # Caselle del codice colore dei panni: la casella che contiene solo il nome del colore prende quel colore.
     corpo = re.sub(r"<td>(?:<strong>)?(Rosso|Giallo|Blu|Verde|Bianco)(?:</strong>)?</td>",
                    lambda m: f'<td class="panno panno-{m.group(1).lower()}">{m.group(1)}</td>', corpo)
     corpo, voci = capitoli(corpo)
     return titolo, sottotitolo, corpo, voci
+
+
+TIPI_IMMAGINE = {".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".svg": "image/svg+xml",
+                 ".webp": "image/webp"}
+
+
+def figure(corpo):
+    """«![didascalia](file)» su una riga, seguita facoltativamente da «*Fonte: …*»: figura con l'immagine incorporata.
+    I file stanno in manuali/immagini/; un file che manca ferma la generazione."""
+    def sostituisci(m):
+        src, alt, fonte = html.unescape(m.group(2)), html.unescape(m.group(1)), m.group(3) or m.group(4)
+        percorso = (IMMAGINI / src).resolve()
+        if IMMAGINI.resolve() not in percorso.parents or not percorso.is_file():
+            sys.exit(f"Immagine mancante o fuori da manuali/immagini/: {src}")
+        tipo = TIPI_IMMAGINE.get(percorso.suffix.lower())
+        if not tipo:
+            sys.exit(f"Formato d'immagine non previsto: {src}")
+        didascalia = f"<figcaption>{html.escape(alt)}"
+        if fonte:
+            didascalia += f'<span class="fonte">{fonte}</span>'
+        didascalia += "</figcaption>"
+        return f'<figure><img src="{dati(percorso, tipo)}" alt="{html.escape(alt)}">{didascalia}</figure>'
+    return re.sub(r'<p><img alt="([^"]*)" src="([^"]+)" ?/?>(?:\s*(?:<br ?/?>)?\s*<em>(.*?)</em>)?</p>'
+                  r'(?:\s*<p><em>(Fonte:.*?)</em></p>)?',
+                  sostituisci, corpo, flags=re.S)
 
 
 # Prima parola in grassetto di un riquadro «>» → colore del riquadro.
