@@ -204,6 +204,8 @@ def converti(testo):
         sottotitolo, resto = m.group(1), resto[m.end():]
     # «<!-- pagina -->» su una riga: la scheda che segue comincia su una pagina nuova.
     resto = resto.replace("<!-- pagina -->", '<div class="pagina"></div>')
+    # Due riquadri «>» separati da una riga vuota restano due riquadri distinti (Markdown li unirebbe).
+    resto = re.sub(r"(?m)^(>[^\n]*\n)[ \t]*\n(?=>)", r"\1\n<!-- -->\n\n", resto)
     # In un riquadro «>», un elenco che segue subito l'etichetta va staccato con una riga «>» vuota, se manca.
     resto = re.sub(r"(?m)^(>(?!\s*(?:[-*+]|\d+\.)\s)[^\n]*\S[^\n]*\n)(>\s*(?:[-*+]|\d+\.)\s)", r"\1>\n\2", resto)
     corpo = markdown.markdown(resto, extensions=["tables", "sane_lists"], output_format="html")
