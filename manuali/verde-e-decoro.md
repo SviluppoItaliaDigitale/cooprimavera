@@ -246,7 +246,7 @@ Mai avvicinarsi con rami, aste, scale o piattaforma a una linea elettrica aerea.
 - Bevi spesso, anche senza sete; mangia frutta e verdura; vesti abiti leggeri e chiari e un cappello a tesa larga; usa la crema solare; non lavorare a capo scoperto (Regione Lazio, kit «Colpo di calore? Colpa del calore!», 2026).
 - Fai pause all'ombra, rallenta il ritmo, evita di lavorare da solo e tieni d'occhio i colleghi.
 - Se ti senti male (giramenti di testa, nausea, crampi, confusione) fermati, avvisa i colleghi e mettiti all'ombra. Se i sintomi sono gravi, chiama il 112.
-- Nel Lazio ogni estate un'ordinanza regionale vieta il lavoro prolungato all'aperto dalle 12:30 alle 16:00 nei giorni con rischio «alto» sulla mappa Worklimate, in alcuni settori fra cui l'agricolo e florovivaistico e i cantieri edili (per il 2026 l'ordinanza n. Z00001 del 26 maggio 2026, fino al 15 settembre). Gli orari estivi li decide il responsabile.
+- Nel Lazio, d'estate, un'ordinanza regionale può vietare il lavoro prolungato all'aperto dalle 12:30 alle 16:00 nei giorni con rischio «alto» sulla mappa Worklimate, in alcuni settori fra cui l'agricolo e florovivaistico e i cantieri edili (per il 2026 l'ordinanza n. Z00001 del 26 maggio 2026, fino al 15 settembre). Gli orari estivi li decide il responsabile.
 
 ### Altri rischi del verde
 

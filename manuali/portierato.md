@@ -321,7 +321,7 @@ Dopo ogni fatto importante scrivi sul registro: data, ora, che cosa è successo,
 
 ## Fonti
 
-- Ispettorato nazionale del lavoro, [D.Lgs. 9 aprile 2008, n. 81, testo coordinato, edizione gennaio 2025](https://www.ispettorato.gov.it/files/2025/01/TU-81-08-Ed.-Gennaio-2025-1.pdf): art. 18 c. 1 lett. u, 20, 26 c. 8, 36, 43, 44, 45, 46, 113, 173, 175, 176, allegati XX e XXXIV. Verificata il 12/12/2026.
+- Ispettorato nazionale del lavoro, [D.Lgs. 9 aprile 2008, n. 81, testo coordinato, edizione ottobre 2026](https://www.ispettorato.gov.it/files/2026/10/TU-81-08-Ed.-Ottobre-2026.pdf): art. 18 c. 1 lett. u, 20, 26 c. 8, 36, 43, 44, 45, 46, 113, 173, 175, 176, allegati XX e XXXIV. Verificata il 12/12/2026.
 - Ministero dell'interno, [DM 2 settembre 2021, gestione della sicurezza antincendio in esercizio e in emergenza (testo coordinato pubblicato dall'Università di Parma)](https://www.unipr.it/sites/default/files/2023-11/DM_02092021_Decreto_GSA.pdf): art. 2, 4, 5, allegato I punti 1.2 e 1.3, allegato II punti 2.1 e 2.2. Verificata il 12/12/2026.
 - Gazzetta Ufficiale, [n. 230 del 25/09/2021 con il DM 1 settembre 2021, controllo e manutenzione degli impianti antincendio](https://www.gazzettaufficiale.it/eli/gu/2021/09/25/230/sg/pdf): art. 1, definizione di «sorveglianza». Verificata il 12/12/2026.
 - EUR-Lex, [Regolamento (UE) 2016/679, GDPR](https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:32016R0679): art. 5 e 29. Verificata il 12/12/2026.

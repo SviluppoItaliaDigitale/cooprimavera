@@ -334,7 +334,7 @@ Segui il piano di emergenza del luogo e gli addetti del gestore. Aiuta il pubbli
 
 ## Fonti
 
-- Ispettorato nazionale del lavoro, [D.Lgs. 81/2008, testo coordinato, edizione gennaio 2026](https://www.ispettorato.gov.it/files/2026/01/TU-81-08-Ed.-Gennaio-2026.pdf): articoli 18, 20, 26, 36, 37, 75, 78, 107, 111, 113, 167-169; allegato IV (punti 1.3.2, 1.5.2, 1.5.9); allegato XXXIII. Verificata il 12/12/2026.
+- Ispettorato nazionale del lavoro, [D.Lgs. 81/2008, testo coordinato, edizione ottobre 2026](https://www.ispettorato.gov.it/files/2026/10/TU-81-08-Ed.-Ottobre-2026.pdf): articoli 18, 20, 26, 36, 37, 75, 78, 107, 111, 113, 167-169; allegato IV (punti 1.3.2, 1.5.2, 1.5.9); allegato XXXIII. Verificata il 12/12/2026.
 - INAIL, [«Palchi per spettacoli ed eventi similari»](https://suap.regione.fvg.it/portale/export/sites/SUAP/allegati/archivio_file/GuidaINAIL-2017-PalchiPerSpettacoli-ed-eventi-similari.pdf), 2017 (copia sul portale SUAP della Regione Friuli Venezia Giulia): § 1.7, § 1.11, § 2, § 2.3; in appendice il Decreto interministeriale 22 luglio 2014 «palchi e fiere», articoli 1, 3 e 4. Verificata il 12/12/2026.
 - INAIL, [Quaderno tecnico «Scale portatili»](https://www.regione.piemonte.it/web/media/33732/download), collana Cantieri, 2018 (copia sul sito della Regione Piemonte). Verificata il 12/12/2026.
 - INAIL, [Quaderno tecnico «Trabattelli»](https://aslcn2.it/media/2023/12/TRABATTELLI-INAIL.pdf), collana Cantieri, 2022 (copia sul sito dell'ASL CN2): § 8.3. Verificata il 12/12/2026.
