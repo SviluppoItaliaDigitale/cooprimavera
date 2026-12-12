@@ -18,7 +18,7 @@ richieste:
   - voce: "Scuole pulite"
     risposta: "Aule, laboratori, palestre, mense, bagni e aree comuni. Le pulizie straordinarie le facciamo a scuola chiusa, come la pulizia e la lucidatura del parquet della palestra della scuola Francesco De Sanctis a Genzano di Roma, ad agosto 2015."
   - voce: "Ausiliari scolastici"
-    risposta: "**Bidellaggio** in istituti pubblici e privati: apertura e chiusura, sorveglianza dei corridoi, supporto al personale. Su richiesta, accompagnamento dei bambini sugli scuolabus. Nelle mense distribuiamo pasti preparati da altri e facciamo il rigoverno di cucine e stoviglie."
+    risposta: "**Bidellaggio** in istituti pubblici e privati: apertura e chiusura, sorveglianza dei corridoi, supporto al personale. Su richiesta, accompagnamento dei bambini sugli scuolabus. Nelle mense facciamo il rigoverno di cucine e stoviglie; preparazione e distribuzione dei pasti restano all'azienda di ristorazione."
   - voce: "Mercati, fiere e neve"
     risposta: "Pulizia prima, durante e dopo mercati settimanali, fiere, sagre e spettacoli in piazza. Quando serve, **sgombero della neve** da marciapiedi, scale e accessi agli edifici pubblici e spargimento del sale."
   - voce: "Uffici pubblici, sportelli e biblioteche"

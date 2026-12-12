@@ -66,7 +66,7 @@ Pietra, cotto e mosaici rovinati da muffa, calcare o sporco di anni si recuperan
 
 ## Strutture sanitarie, convitti, caserme e beni storici
 
-Puliamo anche **strutture sanitarie e socio-assistenziali**, **convitti**, **caserme** ed edifici e **beni di interesse storico e artistico**, pubblici e privati, con prodotti e metodi adatti a ogni ambiente. Per le attività di supporto (riassetto camere, cucine, ausiliari) vedi i [servizi ausiliari](/servizi/servizi-ausiliari/).
+Puliamo anche **strutture sanitarie e socio-assistenziali**, **convitti**, **caserme** ed edifici e **beni di interesse storico e artistico**, pubblici e privati, con prodotti e metodi adatti a ogni ambiente. Per le attività di supporto (rigoverno delle cucine, ausiliari scolastici) vedi i [servizi ausiliari](/servizi/servizi-ausiliari/).
 
 ## Pulizia palestre
 
