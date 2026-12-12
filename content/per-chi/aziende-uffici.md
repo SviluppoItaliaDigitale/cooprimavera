@@ -25,6 +25,8 @@ richieste:
     risposta: "Portierato e reception, centralino, controllo degli ingressi, gestione di chiavi e badge, di giorno, di notte o solo in alcune fasce. È un servizio **non armato**: per la vigilanza armata serve un istituto autorizzato, con cui su richiesta ci coordiniamo."
   - voce: "Cucine, mense e magazzini alimentari"
     risposta: "Pulizia e sanificazione secondo le **procedure HACCP**. Per la derattizzazione, postazioni numerate in contenitori di sicurezza, con planimetria, verifiche periodiche e reportistica per l'autocontrollo."
+  - voce: "Neve davanti all'ingresso"
+    risposta: "Quando nevica togliamo la neve e spargiamo il sale nei piccoli tratti davanti alle aziende: ingresso, scale e marciapiede antistante. Conviene accordarsi prima dell'inverno."
   - voce: "Il verde intorno alla sede"
     risposta: "Aiuole, siepi e prato delle aree verdi aziendali, anche nello stesso contratto delle pulizie e con lo stesso referente."
 lavori: ["lavori/2020-sanificazione-vapore-ozono", "lavori/2020-nuova-filiale-bcc-colli-albani"]

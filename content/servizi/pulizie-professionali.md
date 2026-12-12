@@ -3,6 +3,7 @@ title: "Pulizie professionali"
 description: "Impresa di pulizie a Roma e Castelli Romani: uffici, condomini, vetrate, post cantiere, palestre, scuole, aziende alimentari e fotovoltaico. Preventivo."
 immagine: "img/pulizie.jpg"
 weight: 10
+aliases: ["/servizi/servizi-ausiliari/"]
 titolo_seo: "Impresa di pulizie a Roma e Castelli Romani | Cooprimavera"
 alt_immagine: "Impresa di pulizie professionali a Roma e Castelli Romani: operatore al lavoro"
 tipo_servizio: "Pulizie professionali"
@@ -66,7 +67,7 @@ Pietra, cotto e mosaici rovinati da muffa, calcare o sporco di anni si recuperan
 
 ## Strutture sanitarie, convitti, caserme e beni storici
 
-Puliamo anche **strutture sanitarie e socio-assistenziali**, **convitti**, **caserme** ed edifici e **beni di interesse storico e artistico**, pubblici e privati, con prodotti e metodi adatti a ogni ambiente. Per le attività di supporto (rigoverno delle cucine, ausiliari scolastici) vedi i [servizi ausiliari](/servizi/servizi-ausiliari/).
+Puliamo anche **strutture sanitarie e socio-assistenziali**, **convitti**, **caserme** ed edifici e **beni di interesse storico e artistico**, pubblici e privati, con prodotti e metodi adatti a ogni ambiente.
 
 ## Pulizia palestre
 

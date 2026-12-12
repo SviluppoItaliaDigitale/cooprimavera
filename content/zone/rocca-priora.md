@@ -1,13 +1,13 @@
 ---
 title: "Rocca Priora"
 titolo_seo: "Impresa di pulizie a Rocca Priora e Colle di Fuori | Cooprimavera"
-description: "Pulizie di condomìni e uffici, giardinaggio, disinfestazioni e sgombero neve per enti a Rocca Priora e Colle di Fuori. Cooprimavera, Castelli Romani."
+description: "Pulizie di condomìni e uffici, giardinaggio, disinfestazioni e servizi per enti a Rocca Priora e Colle di Fuori. Cooprimavera, Castelli Romani."
 sottotitolo: "In alto sui Castelli Romani, con inverni freddi: case, condomìni, giardini ed edifici pubblici."
 distanza: "a circa mezz'ora da Rocca Priora"
 weight: 160
 faq:
   - domanda: "Fate lo sgombero della neve?"
-    risposta: "Sì, per **comuni ed enti**: con i [servizi per i comuni](/servizi/servizi-comuni-enti/) togliamo la neve da marciapiedi, scale e accessi degli edifici pubblici e spargiamo il sale. A Rocca Priora, dove la neve può restare a terra per giorni, conviene accordarsi prima dell'inverno."
+    risposta: "Solo nei **piccoli tratti davanti alle aziende**: ingresso, scale e marciapiede antistante, con lo spargimento del sale. Non facciamo lo sgombero di strade e spazi pubblici. A Rocca Priora, dove la neve può restare a terra per giorni, conviene accordarsi prima dell'inverno."
   - domanda: "Arrivate anche a Colle di Fuori?"
     risposta: "Sì: **Colle di Fuori** è frazione di Rocca Priora e la copriamo come il centro, per pulizie, giardinaggio e disinfestazioni. Per i lavori periodici fissiamo giorni stabiliti, così una sola uscita serve più clienti della zona."
 ---
@@ -21,7 +21,8 @@ faq:
 - **Giardinaggio**: potature d'alto fusto, siepi, prato, raccolta delle foglie in autunno, pulizia di terreni prima della primavera.
 - **Disinfestazioni**: vespe e calabroni nei sottotetti, roditori in cantine e rimesse.
 - **Sanificazioni** di ambulatori, palestre e sale aperte al pubblico.
-- **Per comuni ed enti**: spazzamento e diserbo di strade e piazze, cura di parchi e aiuole, sgombero neve e spargimento del sale.
+- **Per comuni ed enti**: spazzamento e diserbo di strade e piazze, cura di parchi e aiuole.
+- **Per le aziende**: neve e sale nei piccoli tratti davanti all'ingresso.
 
 ## Un calendario per le stagioni
 

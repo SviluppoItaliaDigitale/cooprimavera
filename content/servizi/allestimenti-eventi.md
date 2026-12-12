@@ -6,7 +6,7 @@ weight: 60
 titolo_seo: "Allestimenti per eventi a Roma e Castelli Romani | Cooprimavera"
 alt_immagine: "Allestimento di un palco per eventi con strutture e luci"
 tipo_servizio: "Allestimenti per eventi"
-offerte: ["Montaggio e smontaggio allestimenti", "Palco modulare", "Moquette per eventi", "Noleggio sedie", "Service audio, luci e video", "Direzione tecnica", "Hostess, guardaroba e reception"]
+offerte: ["Montaggio e smontaggio allestimenti", "Palco modulare", "Moquette per eventi", "Noleggio sedie", "Service audio, luci e video", "Hostess, guardaroba e reception"]
 faq:
   - domanda: "Quali eventi allestite?"
     risposta: "**Feste, sagre, manifestazioni di piazza, eventi aziendali, convegni, cerimonie e spettacoli**: forniamo palco modulare, sedie impilabili certificate e moquette su misura, con montaggio, smontaggio e logistica curati dal nostro personale."
@@ -30,7 +30,7 @@ Per spettacoli, concerti e manifestazioni offriamo un **palco modulare componibi
 
 ## Service audio, luci e video
 
-Per spettacoli, concerti e convegni curiamo anche la **parte tecnica**: impianto audio, luci, video e regia, con il nostro personale in sala durante l'evento. Possiamo seguire anche la **direzione tecnica**, cioè coordinare montaggio, prove e tempi con gli artisti e gli altri fornitori.
+Per spettacoli, concerti e convegni curiamo anche la **parte tecnica**: impianto audio, luci, video e regia, con il nostro personale in sala durante l'evento.
 
 L'abbiamo fatto per tournée teatrali di più mesi, per concerti in cortili storici come Palazzo Farnese a Caprarola e per eventi in palazzetti e teatri: li trovi nel [registro dei lavori](/lavori/).
 

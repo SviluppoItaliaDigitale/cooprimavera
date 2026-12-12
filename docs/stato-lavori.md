@@ -131,3 +131,8 @@ Nota di consegna: serve a riprendere il lavoro da una sessione nuova.
 - Foto nuova `assets/img/servizi-ausiliari-aula.jpg`: aula vuota, Pexels 37829288
   di jessica olivella (licenza Pexels, uso libero), ritagliata 3:2; sostituisce la
   foto della donna che rifà il letto.
+- Stesso giorno, checklist punto per punto (`docs/servizi-checklist.md`): niente
+  ausiliari scolastici, rigoverno delle mense né scuolabus, quindi tolta la pagina
+  servizi ausiliari (l'indirizzo rimanda a pulizie professionali) e il post del 07/12
+  dal sito; neve e sale solo nei piccoli tratti davanti alle aziende (post del 30/11 e
+  del 09/12 aggiornati sul sito); niente direzione tecnica negli allestimenti.

@@ -1,12 +1,12 @@
 ---
 title: "Servizi per comuni ed enti"
 titolo_seo: "Decoro urbano e servizi per comuni ai Castelli Romani | Cooprimavera"
-description: "Per comuni ed enti a Roma e Castelli Romani: spazzamento e diserbo di strade e piazze, cura di parchi e spartitraffico, fontane e bagni pubblici, mercati, neve."
+description: "Per comuni ed enti a Roma e Castelli Romani: spazzamento e diserbo di strade e piazze, cura di parchi e spartitraffico, fontane e bagni pubblici, mercati e fiere."
 immagine: "img/decoro-urbano.jpg"
 alt_immagine: "Operatore pulisce dalle foglie un marciapiede in città con il soffiatore"
 weight: 36
 tipo_servizio: "Servizi di decoro urbano per comuni ed enti"
-offerte: ["Spazzamento manuale di strade e piazze", "Diserbo di strade, piazze e marciapiedi", "Pulizia e manutenzione di parchi, aiuole, piazzole e spartitraffico", "Pulizia di fontane e bagni pubblici", "Pulizia e supporto a mercati, fiere e spettacoli", "Rimozione di graffiti e affissione di manifesti", "Sgombero neve e spargimento sale"]
+offerte: ["Spazzamento manuale di strade e piazze", "Diserbo di strade, piazze e marciapiedi", "Pulizia e manutenzione di parchi, aiuole, piazzole e spartitraffico", "Pulizia di fontane e bagni pubblici", "Pulizia e supporto a mercati, fiere e spettacoli", "Rimozione di graffiti e affissione di manifesti"]
 faq:
   - domanda: "Fate anche la raccolta dei rifiuti?"
     risposta: "No: la raccolta e il trasporto dei rifiuti urbani restano al gestore del servizio di igiene urbana del comune. Noi ci occupiamo della **pulizia e del decoro** di strade, piazze e spazi pubblici, e il materiale raccolto segue le regole del servizio comunale."
@@ -37,7 +37,3 @@ Pulizia e servizi di supporto per **mercati settimanali, fiere, sagre e spettaco
 ## Graffiti e manifesti
 
 **Rimozione di scritte e graffiti** da muri e arredi urbani e **affissione dei manifesti** negli spazi comunali.
-
-## Neve e ghiaccio
-
-Quando serve, **sgombero della neve** da marciapiedi, scale e accessi agli edifici pubblici e **spargimento del sale**.
