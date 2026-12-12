@@ -327,7 +327,10 @@ def main():
             try:
                 browser = avvia_browser(pw)
                 contesto = browser.new_context(locale=args.lingua, viewport={"width": 1366, "height": 900})
-            except Exception as e:  # noqa: BLE001 - senza Chromium si legge con Obscura
+            except Exception as e:  # noqa: BLE001 - senza Chromium si legge con Obscura, ma non gli screenshot
+                if args.screenshot:
+                    print(f"ERRORE: Chromium non parte ({e}) e lo screenshot si fa solo con Chromium.", file=sys.stderr)
+                    return 2
                 print(f"Chromium non parte ({e}); leggo con Obscura.", file=sys.stderr)
                 args.motore = "obscura"
         for url in args.url:
@@ -340,17 +343,26 @@ def main():
                 except Bloccata:
                     raise
                 except Exception as primo:  # noqa: BLE001
+                    if args.formato == "risorse":
+                        raise  # il ripiego senza browser non sa elencare le risorse: meglio l'errore di un formato diverso
                     try:
                         titolo, stato, corpo = leggi_semplice(url, args)
                     except Exception:  # noqa: BLE001 - si riporta l'errore del browser, più informativo
                         raise primo from None
-                if args.motore == "obscura" and args.formato != "risorse" and len(corpo.strip()) < 200:
-                    # Pagina d'attesa o che Obscura non regge (EUR-Lex risponde 202 prima del PDF): si rilegge con Chromium.
-                    if contesto is None:
-                        browser = avvia_browser(pw)
-                        contesto = browser.new_context(locale=args.lingua, viewport={"width": 1366, "height": 900})
-                    print(f"{url}: con Obscura la pagina è quasi vuota, la rileggo con Chromium.", file=sys.stderr)
-                    titolo, stato, corpo = leggi(contesto, url, args)
+                if (args.motore == "obscura" and args.formato in ("markdown", "testo", "html") and not args.selettore
+                        and len(corpo.strip()) < 200):
+                    # Pagina d'attesa o che Obscura non regge (EUR-Lex risponde 202 prima del PDF): si prova a rileggerla
+                    # con Chromium; se Chromium non c'è o non riesce, resta il risultato di Obscura.
+                    try:
+                        if contesto is None:
+                            browser = avvia_browser(pw)
+                            contesto = browser.new_context(locale=args.lingua, viewport={"width": 1366, "height": 900})
+                        print(f"{url}: con Obscura la pagina è quasi vuota, la rileggo con Chromium.", file=sys.stderr)
+                        titolo, stato, corpo = leggi(contesto, url, args)
+                    except Bloccata:
+                        raise
+                    except Exception as e:  # noqa: BLE001
+                        print(f"{url}: Chromium non ha riletto la pagina ({e}); tengo il risultato di Obscura.", file=sys.stderr)
                 oggi = datetime.datetime.now().strftime("%d/%m/%Y %H:%M")
                 parti.append(f"<!-- {url} | {titolo} | HTTP {stato} | letta il {oggi} -->\n\n{corpo}\n")
             except Bloccata as e:
