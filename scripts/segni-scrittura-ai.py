@@ -89,8 +89,9 @@ def analizza(testo):
         flag = 0 if num == 20 else re.IGNORECASE
         for m in re.finditer(espr, testo, flag):
             riga = testo.count("\n", 0, m.start()) + 1
+            # Una frase che va a capo nel file resta su una riga (tabelle Markdown e uscita a righe).
             segni.append({"schema": num, "nome": nome, "riga": riga,
-                          "testo": m.group(0).strip()[:80], "debole": debole})
+                          "testo": " ".join(m.group(0).split())[:80], "debole": debole})
     for t in ripetizioni_iniziali(testo):
         segni.append({"schema": 7, "nome": "Frasi che iniziano uguali", "riga": None, "testo": t, "debole": False})
     for t in titolo_ripetuto(testo):
