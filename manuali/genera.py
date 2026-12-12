@@ -91,10 +91,18 @@ display:flex;justify-content:space-between"><span>Cooprimavera Società Cooperat
 
 def controlla(nome, testo):
     """Controlli bloccanti nati dalle revisioni: codice colore dei panni (rosso solo per WC e bidet, INAIL 2023)."""
+    # Per ogni «bidet» vale il colore della sua frase: l'ultimo scritto prima, o se manca il primo dopo.
+    # Un «rosso» detto in un'altra frase per il WC non deve coprire un bidet messo nel giallo
+    # (errore ritrovato il 12/12/2026 nonostante il controllo precedente, che guardava la riga intera).
     for n, riga in enumerate(testo.splitlines(), 1):
-        r = riga.lower()
-        if re.search(r"\b(giallo|blu)\b", r) and re.search(r"\bbidet\b", r) and "rosso" not in r:
-            sys.exit(f"{nome}.md riga {n}: il bidet va con il panno rosso, non giallo o blu")
+        for frase in re.split(r"[;.]|\bpoi\b", riga.lower()):
+            colori = [(m.start(), m.group(1)) for m in re.finditer(r"\b(rosso|giallo|blu|bianco)\b", frase)]
+            for bd in re.finditer(r"\bbidet\b", frase):
+                prima = [c for c in colori if c[0] < bd.start()]
+                dopo = [c for c in colori if c[0] > bd.start()]
+                colore = prima[-1][1] if prima else (dopo[0][1] if dopo else None)
+                if colore in ("giallo", "blu", "bianco"):
+                    sys.exit(f"{nome}.md riga {n}: il bidet va con il panno rosso, non {colore}")
 
 
 def converti(testo):
