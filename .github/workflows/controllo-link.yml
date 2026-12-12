@@ -39,6 +39,12 @@ jobs:
       - name: Compila il sito (come la pubblicazione)
         run: hugo --minify --baseURL "https://www.cooprimavera.com/"
 
+      - name: Nessun link bloccato da Hugo (#ZgotmplZ)
+        # Hugo scrive #ZgotmplZ al posto di un indirizzo che considera non sicuro (successo con il
+        # telefono della pagina Preventivo, 12/12/2026): il link sembra a posto ma non funziona
+        run: |
+          if grep -rl "ZgotmplZ" public; then echo "::error::Link bloccati da Hugo nelle pagine qui sopra"; exit 1; fi
+
       - name: Controlla i link con lychee
         id: lychee
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
