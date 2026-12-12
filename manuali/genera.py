@@ -100,6 +100,11 @@ blockquote.box ul, blockquote.box ol { margin-bottom: 0; }
 .capitolo th { background: var(--c); color: #fff; border-color: var(--c); }
 .capitolo tbody tr:nth-child(even) td { background: #f6f7f2; }
 td.panno { font-weight: 600; text-align: center; }
+/* «### Riepilogo del capitolo»: titolo su fascia nel colore del capitolo, con la tabella subito sotto. */
+h3.riepilogo { background: var(--c); color: #fff; padding: 1.2mm 3mm; margin-bottom: 0; border-radius: 1mm 1mm 0 0;
+               break-before: auto; }
+h3.riepilogo .seg { color: var(--c); }
+h3.riepilogo + table { margin-top: 0; break-inside: avoid; }
 .capitolo tbody tr td.panno-rosso { background: #c62828; color: #fff; }
 .capitolo tbody tr td.panno-giallo { background: #f9d71c; color: #232a1c; }
 .capitolo tbody tr td.panno-blu { background: #1d5fa8; color: #fff; }
@@ -141,7 +146,8 @@ COLORI = ["#627c26", "#1d5fa8", "#c2410c", "#0f766e", "#a3233a", "#8a6d00", "#3f
 
 # Sezioni che si ripetono in ogni capitolo di lavoro: nell'indice generale non si elencano, in «Trova subito» nemmeno.
 RIPETUTE = {"che cosa stai facendo e a che cosa serve", "che cosa ti serve", "come si fa, passo per passo",
-            "come si fa ogni cosa", "errori da non fare", "controllo finale"}
+            "come si fa ogni cosa", "errori da non fare", "controllo finale", "riepilogo del capitolo",
+            "quando e quanto tempo"}
 
 # Microtesto in alto (cornice, regola grafica.md): da lontano è una riga grigia, ingrandendo si legge.
 TESTA = """<div style="width:100%;box-sizing:border-box;padding:0 17mm"><div style="font-family:Arial,sans-serif;font-size:4.5pt;
@@ -191,6 +197,8 @@ def converti(testo):
         sottotitolo, resto = m.group(1), resto[m.end():]
     # «<!-- pagina -->» su una riga: la scheda che segue comincia su una pagina nuova.
     resto = resto.replace("<!-- pagina -->", '<div class="pagina"></div>')
+    # In un riquadro «>», un elenco che segue subito l'etichetta va staccato con una riga «>» vuota, se manca.
+    resto = re.sub(r"(?m)^(>(?!\s*(?:[-*+]|\d+\.)\s)[^\n]*\S[^\n]*\n)(>\s*(?:[-*+]|\d+\.)\s)", r"\1>\n\2", resto)
     corpo = markdown.markdown(resto, extensions=["tables", "sane_lists"], output_format="html")
     # Caselle da spuntare: «- [ ] testo» diventa una casella vuota disegnata.
     corpo = re.sub(r"<li>\s*(?:<p>)?\[ \]\s*", "<li class=\"casella\">", corpo)
@@ -242,7 +250,8 @@ def capitoli(corpo):
             ident = f"s{len(voci) + 1}"
             voci.append((int(liv), ident, pulito(dentro), n))
             num = f'<span class="num">{n}</span>' if liv == "2" else ""
-            return f'<h{liv} id="{ident}">{num}{dentro}<span class="seg">QZ{ident}ZQ</span></h{liv}>'
+            classe = ' class="riepilogo"' if liv == "3" and pulito(dentro).lower().startswith("riepilogo") else ""
+            return f'<h{liv} id="{ident}"{classe}>{num}{dentro}<span class="seg">QZ{ident}ZQ</span></h{liv}>'
 
         pezzo = re.sub(r"<h([234])>(.*?)</h\1>", segna, pezzo, flags=re.S)
         fuori.append(f'<section class="capitolo" style="--c:{colore}">{pezzo}</section>')
