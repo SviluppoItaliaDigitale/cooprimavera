@@ -27,8 +27,10 @@ richieste:
     risposta: "Pulizia e sanificazione secondo le **procedure HACCP**. Per la derattizzazione, postazioni numerate in contenitori di sicurezza, con planimetria, verifiche periodiche e reportistica per l'autocontrollo."
   - voce: "Neve davanti all'ingresso"
     risposta: "Quando nevica togliamo la neve e spargiamo il sale nei [piccoli tratti davanti alla sede](/servizi/pulizie-professionali/#neve-e-sale-davanti-a-case-e-aziende): ingresso, scale e marciapiede antistante. Conviene accordarsi prima dell'inverno."
-  - voce: "Trasferimenti fra sedi"
-    risposta: "Spostiamo **archivi, cancelleria, mobili e attrezzature** fra le filiali della stessa azienda o fra piani e uffici della stessa sede, con l'elenco dei colli firmato alla partenza e all'arrivo. [Come funziona](/servizi/trasferimenti-sedi/)."
+  - voce: "Trasferimenti, consegne e rifornimenti"
+    risposta: "Spostiamo **archivi, mobili e attrezzature** fra le filiali della stessa azienda o fra piani e uffici della stessa sede, con l'elenco dei colli firmato alla partenza e all'arrivo; consegniamo **cancelleria e carta A4** e teniamo riforniti i materiali di consumo. [Come funziona](/servizi/trasferimenti-sedi/)."
+  - voce: "Un solo fornitore per tutta la sede"
+    risposta: "Pulizie, forniture igieniche, portierato, piccole manutenzioni, verde, disinfestazioni, trasferimenti e consegne in un **pacchetto unico**, con un solo contratto e un solo referente."
   - voce: "Il verde intorno alla sede"
     risposta: "Aiuole, siepi e prato delle aree verdi aziendali, anche nello stesso contratto delle pulizie e con lo stesso referente."
 lavori: ["lavori/2020-sanificazione-vapore-ozono", "lavori/2020-nuova-filiale-bcc-colli-albani"]
