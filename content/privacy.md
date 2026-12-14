@@ -19,6 +19,8 @@ Email: [info@cooprimavera.com](mailto:info@cooprimavera.com) — PEC: [cooprimav
 
 **Dati forniti volontariamente.** L'invio di email, messaggi WhatsApp o telefonate ai recapiti indicati sul sito comporta l'acquisizione dei dati necessari a rispondere (recapiti e contenuto del messaggio). Il modulo della pagina "Preventivo e contatti" invia i dati inseriti (nome o azienda, servizio, comune, descrizione della richiesta, telefono e/o email ed eventuali foto o documenti allegati) alla casella info@cooprimavera.com tramite il server di posta del fornitore di hosting; il sito non li conserva in un archivio proprio. Per limitare gli invii automatici, il server conserva per un'ora, in forma pseudonimizzata, l'indirizzo IP e l'ora dell'invio, poi li cancella.
 
+**Candidature.** Il questionario della pagina "Candidatura online" invia le risposte (nome e cognome, lavoro scelto, esperienza, ambienti di lavoro e macchine conosciuti, attestati e corsi, patente, comune di residenza, disponibilità, orario cercato, data di inizio possibile, telefono ed eventualmente email e note) alla casella info@cooprimavera.com tramite il server di posta del fornitore di hosting; il sito non le conserva in un archivio proprio. Le risposte le legge una persona della cooperativa: nessuna decisione viene presa in modo automatico. Anche qui, per limitare gli invii automatici, il server conserva per un'ora, in forma pseudonimizzata, l'indirizzo IP e l'ora dell'invio. Se l'invio non riesce, la pagina propone di mandare le stesse risposte via WhatsApp o email: in quel caso valgono le regole dei messaggi descritte sopra. Chi preferisce può mandare il curriculum per email.
+
 Questo sito **non richiede registrazione** e **non utilizza cookie di profilazione** (vedi [cookie policy](/cookie/)).
 
 ## Finalità e base giuridica
@@ -27,7 +29,7 @@ I dati forniti volontariamente sono trattati per: rispondere a richieste di info
 
 ## Modalità e conservazione
 
-Il trattamento avviene con strumenti informatici e manuali, con misure adeguate di sicurezza e riservatezza. I dati sono conservati per il tempo strettamente necessario alle finalità indicate: le richieste di preventivo per il tempo utile a gestirle e per gli eventuali obblighi contrattuali e fiscali conseguenti; i curricula per il tempo necessario alla selezione.
+Il trattamento avviene con strumenti informatici e manuali, con misure adeguate di sicurezza e riservatezza. I dati sono conservati per il tempo strettamente necessario alle finalità indicate: le richieste di preventivo per il tempo utile a gestirle e per gli eventuali obblighi contrattuali e fiscali conseguenti; le candidature (risposte al questionario e curricula) per il tempo necessario alla selezione.
 
 ## Destinatari
 
@@ -43,4 +45,4 @@ L'interessato ha inoltre il diritto di proporre **reclamo al Garante per la prot
 
 La presente informativa può essere aggiornata: eventuali modifiche sostanziali saranno pubblicate su questa pagina.
 
-*Ultimo aggiornamento: luglio 2026.*
+*Ultimo aggiornamento: dicembre 2026.*
