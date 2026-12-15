@@ -29,7 +29,7 @@ I dati forniti volontariamente sono trattati per: rispondere a richieste di info
 
 ## Modalità e conservazione
 
-Il trattamento avviene con strumenti informatici e manuali, con misure adeguate di sicurezza e riservatezza. I dati sono conservati per il tempo strettamente necessario alle finalità indicate: le richieste di preventivo per il tempo utile a gestirle e per gli eventuali obblighi contrattuali e fiscali conseguenti; le candidature (risposte al questionario e curricula) per il tempo necessario alla selezione.
+Il trattamento avviene con strumenti informatici e manuali, con misure adeguate di sicurezza e riservatezza. I dati sono conservati per il tempo strettamente necessario alle finalità indicate: le richieste di preventivo per il tempo utile a gestirle e per gli eventuali obblighi contrattuali e fiscali conseguenti; le candidature (risposte al questionario e curricula) non si conservano: si cancellano appena finita la valutazione e non restano in archivio per selezioni future.
 
 ## Destinatari
 
