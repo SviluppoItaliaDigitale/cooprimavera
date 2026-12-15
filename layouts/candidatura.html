@@ -77,7 +77,7 @@
   var haP = function (a) { return /Pulizie|Tutte/.test(a.lavoro || ""); };
   var haM = function (a) { return /Manutenzione|Tutte/.test(a.lavoro || ""); };
   var domande = [
-    { k: "privacy", t: "scelta", html: true, q: "Prima di cominciare: i dati che ci dai servono solo per valutare la tua candidatura e li conserviamo per il tempo necessario alla selezione (<a href=\"" + privacy + "\">privacy policy</a>). Le risposte le legge una persona della cooperativa: nessuna decisione viene presa in automatico. Se il profilo è in linea, ti chiamiamo per un colloquio di persona.", o: ["Ho capito, continuo", "Non voglio continuare"] },
+    { k: "privacy", t: "scelta", html: true, q: "Prima di cominciare: i dati che ci dai servono solo per valutare la tua candidatura e li cancelliamo appena finita la valutazione, senza tenerli per selezioni future (<a href=\"" + privacy + "\">privacy policy</a>). Le risposte le legge una persona della cooperativa: nessuna decisione viene presa in automatico. Se il profilo è in linea, ti chiamiamo per un colloquio di persona.", o: ["Ho capito, continuo", "Non voglio continuare"] },
     { k: "nome", t: "testo", max: 120, q: "Come ti chiami? (nome e cognome)" },
     { k: "lavoro", t: "scelta", q: "Per quale lavoro ti candidi?", o: ["Pulizie e sanificazione", "Manutenzione e giardinaggio", "Tutte e due"] },
     { k: "esperienza", t: "scelta", q: "Quanta esperienza hai in questo lavoro?", o: ["Nessuna, voglio imparare", "Meno di 1 anno", "Da 1 a 3 anni", "Più di 3 anni"] },
