@@ -1,0 +1,58 @@
+# Aggiorna le skill per videogiochi (raccolta gamedev-skills, copiata identica in .claude/skills/).
+# Ogni giovedì guarda se la raccolta originale ha un commit nuovo; se sì la scarica, fa i controlli di
+# sicurezza di scripts/aggiorna-gamedev-skills.py e apre una pull request da unire dopo averla letta
+# (regola strumenti.md: niente versioni esterne nuove senza esame). Identico in tutti i repository.
+# Fonte illeggibile o controllo fallito: il run diventa rosso e lo raccoglie la sorveglianza della salute.
+name: "Aggiorna skill per videogiochi"
+
+on:
+  schedule:
+    - cron: '23 5 * * 4'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: aggiorna-gamedev-skills
+  cancel-in-progress: false
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+
+      - name: Copia installata completa
+        run: python3 scripts/aggiorna-gamedev-skills.py --controlla
+
+      - name: Cerca e prepara l'aggiornamento
+        id: agg
+        run: python3 scripts/aggiorna-gamedev-skills.py
+
+      - name: Apri la pull request
+        if: steps.agg.outputs.aggiornato == '1'
+        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
+        with:
+          branch: auto/gamedev-skills-${{ steps.agg.outputs.corto }}
+          base: main
+          delete-branch: true
+          add-paths: |
+            .claude/skills
+            .claude/gamedev-skills
+            .agents/skills
+          commit-message: "Skill per videogiochi: aggiornamento al commit ${{ steps.agg.outputs.corto }} della raccolta gamedev-skills"
+          author: Alessandro Cuollo <65465537+SviluppoItaliaDigitale@users.noreply.github.com>
+          committer: Alessandro Cuollo <65465537+SviluppoItaliaDigitale@users.noreply.github.com>
+          title: "Skill per videogiochi: aggiornamento (${{ steps.agg.outputs.corto }})"
+          labels: automazione
+          body: |
+            Aggiornamento automatico delle skill per videogiochi copiate identiche dalla raccolta gamedev-skills.
+
+            ${{ steps.agg.outputs.riassunto }}
+
+            **Controlli già fatti:** licenza ancora Apache-2.0; nomi delle skill uguali alle cartelle e senza scontri con le nostre; nessun `allowed-tools` né hook; nessun collegamento simbolico, file eseguibile o caratteri invisibili; nessun file oltre 5 MB.
+
+            **Prima di unire:** leggere le parti cambiate (`python3 <skill verifica-skill-esterne>/scripts/esamina_skill.py differenze`), in particolare gli script. La stessa PR arriva in tutti i repository.
