@@ -86,15 +86,15 @@
     </div>
     <div class="fascia-numeri" data-anim="fade-up">
       <div class="voce-numero">
-        <div class="numero"><span data-conta="{{ sub now.Year (int site.Params.anno_fondazione) }}">0</span></div>
+        <div class="numero">{{- $anni := sub now.Year (int site.Params.anno_fondazione) }}<span data-conta="{{ $anni }}">{{ $anni }}</span></div>
         <div class="etichetta">anni di esperienza</div>
       </div>
       <div class="voce-numero">
-        <div class="numero"><span data-conta="{{ len $servizi }}">0</span></div>
+        <div class="numero"><span data-conta="{{ len $servizi }}">{{ len $servizi }}</span></div>
         <div class="etichetta">servizi a catalogo</div>
       </div>
       <div class="voce-numero">
-        <div class="numero"><span data-conta="{{ len $zone }}">0</span></div>
+        <div class="numero"><span data-conta="{{ len $zone }}">{{ len $zone }}</span></div>
         <div class="etichetta">comuni serviti</div>
       </div>
     </div>
