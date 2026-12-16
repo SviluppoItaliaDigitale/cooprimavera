@@ -11,7 +11,7 @@ Origine: scritta il 16/12/2026 su richiesta di Alessandro («crea la skill consi
 ## Le tre file del tavolo
 
 1. **Tecnici**: gli agenti dell'ufficio (`.claude/agents/`), che portano fatti, norme e numeri con le fonti. Sono loro, e solo loro, a dire che cosa è vero.
-2. **Saggi**: pensatori del passato che ragionano con il metodo che hanno lasciato scritto (catalogo in `references/saggi.md`). Non portano fatti nuovi: guardano la decisione da un'angolatura. Solo persone non più in vita e solo idee pubblicate: nessuna frase inventata messa in bocca a qualcuno.
+2. **Saggi**: 41 pensatori e personaggi del passato che ragionano con il metodo che hanno lasciato scritto (catalogo in `references/saggi.md`). Non portano fatti nuovi: guardano la decisione da un'angolatura. Solo persone non più in vita e solo idee pubblicate: nessuna frase inventata messa in bocca a qualcuno.
 3. **Voci**: le persone che la decisione tocca, impersonate con onestà (cittadino anziano, volontario appena arrivato, genitore, socio della cooperativa, chi riceve il servizio, critico in buona fede). Dicono che cosa capiscono e che cosa temono.
 
 Sempre presente: l'**avvocato del diavolo**, che cerca il modo in cui la scelta raccomandata può andare male. Fuori dal dibattito: il **presidente**, che scrive il verdetto (la sessione principale, o il `coordinatore` per i consigli grandi).
