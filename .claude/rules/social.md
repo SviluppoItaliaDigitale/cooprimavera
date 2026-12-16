@@ -21,8 +21,16 @@ Indicazioni di Alessandro (presidente) per post, grafiche e pagine.
   illustrazione: mai presentarle come lavoro nostro.
 - **Sedi**: la cooperativa è a **Genzano di Roma** (sede legale) e ad **Ariccia**
   (ufficio e magazzino, via Giuseppe Lugli 2/4). Citarle entrambe.
-- **Approvazione**: ogni grafica e testo si fa vedere ad Alessandro prima di
-  programmare o pubblicare. Ogni PR si unisce solo dopo il suo «approvo».
+- **Pubblicazione automatica** (Alessandro, 16/12/2026: «Fa in modo che vai live
+  in automatico quando fai le cose corrette», al posto della vecchia regola
+  dell'«approvo»): una PR fatta bene si unisce da sola, senza aspettare
+  Alessandro, quando i controlli del repository sono verdi, la revisione
+  automatica è finita senza rilievi aperti e ogni grafica, testo o pagina è
+  stato guardato davvero (render aperto, controlli di `qualita.md` e di questa
+  regola). Dopo l'unione si verifica che il deploy finisca e che la pagina sia
+  online. Si chiede ad Alessandro solo nei dubbi che cambiano l'esito
+  (`autonomia.md`): un fatto o un dato non verificabile, una promessa della
+  cooperativa (tempi, prezzi), una spesa.
 - **Articolo sul sito = post sui social** (Alessandro, 14/11/2026: «Ogni
   articolo che fai sul sito deve essere corredato dai post sui social, salvo mie
   diverse disposizioni»). Ogni articolo pubblicato in `notizie/` esce anche su

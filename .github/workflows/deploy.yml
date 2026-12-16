@@ -51,6 +51,20 @@ jobs:
         run: |
           if grep -rl "ZgotmplZ" public; then echo "::error::Link bloccati da Hugo nelle pagine qui sopra"; exit 1; fi
 
+      - name: Contatori della home con il numero vero nell'HTML
+        # Senza JavaScript i contatori mostravano «0» (16/12/2026): il numero scritto nella pagina
+        # deve essere quello finale di data-conta, l'animazione parte solo con lo script
+        run: |
+          python3 - <<'PY'
+          import re, sys
+          t = open("public/index.html", encoding="utf-8").read()
+          c = re.findall(r'data-conta="?(\d+)"?>([^<]*)<', t)
+          male = [x for x in c if x[0] != x[1].strip()]
+          if not c or male:
+              print("::error::Contatori assenti o con un numero diverso nell'HTML:", c); sys.exit(1)
+          print("Contatori ok:", c)
+          PY
+
       - name: Pubblica via FTPS su Aruba
         uses: SamKirkland/FTP-Deploy-Action@8e83cea8672e3fbcbb9fdafff34debf6ae4c5f65 # v4.3.5
         with:
