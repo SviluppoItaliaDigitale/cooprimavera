@@ -36,17 +36,29 @@ def ultimo_commit():
 
 
 def skill_della_sorgente(src: Path):
+    """Elenco (nome, cartella) di tutte le skill trovate, doppioni compresi: li scarta controlli()."""
     cartelle = [src / "router"] + sorted(p.parent for p in (src / "skills").rglob("SKILL.md"))
-    return {c.name: c for c in cartelle if (c / "SKILL.md").is_file()}
+    return [(c.name, c) for c in cartelle if (c / "SKILL.md").is_file()]
 
 
-def controlli(src: Path, nuove: dict, installate: list):
+def controlli(src: Path, trovate: list, installate: list):
     errori = []
-    lic = (src / "LICENSE").read_text(encoding="utf-8", errors="replace")
+    lic_file = src / "LICENSE"
+    lic = lic_file.read_text(encoding="utf-8", errors="replace") if lic_file.is_file() else ""
     if "Apache License" not in lic or "Version 2.0" not in lic:
         errori.append("la licenza non è più Apache-2.0")
-    if len(set(nuove)) != len(nuove):
-        errori.append("due skill con lo stesso nome")
+    # Struttura della fonte: se non è quella attesa non si tocca nulla (regola guasti, punto 2).
+    if not (src / "router" / "SKILL.md").is_file() or not (src / "skills").is_dir():
+        errori.append("struttura della raccolta non riconosciuta (mancano router/SKILL.md o skills/)")
+    nomi = [n for n, _ in trovate]
+    doppi = sorted({n for n in nomi if nomi.count(n) > 1})
+    if doppi:
+        errori.append("skill con lo stesso nome in cartelle diverse: " + ", ".join(doppi))
+    nuove = dict(trovate)
+    tolte = set(installate) - set(nuove)
+    if len(nuove) < 10 or len(tolte) > max(5, len(installate) // 4):
+        errori.append(f"trovate {len(nuove)} skill e ne sparirebbero {len(tolte)} su {len(installate)}: "
+                      "troppe per un aggiornamento normale, la raccolta va riletta a mano")
     for nome, cartella in nuove.items():
         if (SKILLS / nome).exists() and nome not in installate:
             errori.append(f"{nome}: esiste già una nostra skill con questo nome")
@@ -78,6 +90,9 @@ def uguali(a: Path, b: Path):
 
 def controlla_installata():
     v = leggi_versione()
+    if len(v["skill"]) < 10 or "router" not in v["skill"]:
+        print(f"versione.json elenca {len(v['skill'])} skill senza il router: copia non valida")
+        return 2
     mancanti = [n for n in v["skill"] if not (SKILLS / n / "SKILL.md").is_file()]
     rotti = [n for n in v["skill"] if AGENTI.is_dir() and not AGENTI.is_symlink() and not (AGENTI / n / "SKILL.md").exists()]
     for n in mancanti:
@@ -90,13 +105,14 @@ def controlla_installata():
 
 def aggiorna(src: Path, commit: str):
     v = leggi_versione()
-    nuove = skill_della_sorgente(src)
-    errori = controlli(src, nuove, v["skill"])
+    trovate = skill_della_sorgente(src)
+    errori = controlli(src, trovate, v["skill"])
     if errori:
         print("CONTROLLI FALLITI, nessuna copia:")
         for e in errori:
             print(" -", e)
         return 2
+    nuove = dict(trovate)
     vecchie = set(v["skill"])
     aggiunte = sorted(set(nuove) - vecchie)
     tolte = sorted(vecchie - set(nuove))
