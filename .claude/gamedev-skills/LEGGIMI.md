@@ -1,0 +1,9 @@
+# Skill per creare videogiochi (gamedev-skills)
+
+Raccolta esterna installata identica il 16/12/2026 su richiesta di Alessandro («Installa la skill o falla identica», poi «Installa in tutti i repository»).
+
+- **Origine:** https://github.com/gamedev-skills/awesome-gamedev-agent-skills, commit `70affc740b0922045f13f673e582c9605b3e7069` (16/12/2026). Autore: Abhishek Barali e contributori. Licenza Apache-2.0: `LICENSE` e `NOTICE` in questa cartella (`.claude/gamedev-skills/`).
+- **Che cosa c'è:** 83 skill (il `router`, che sceglie la skill giusta, più 82 su 12 motori di gioco: Godot, Unity, Unreal, Ebitengine, Bevy, Phaser, PixiJS, three.js, Defold, LÖVE, pygame, Roblox; tecniche, generi, pubblicazione su Steam e itch.io; `game-loop` costruisce e prova un gioco intero). Stanno in `.claude/skills/<nome>/`, identiche all'originale; Codex le trova in `.agents/skills/`, che punta a `.claude/skills/`. Copia di riferimento: `assistente-personale/strumenti/gamedev-skills/`.
+- **Esame (skill `verifica-skill-esterne`):** nessuno script contatta la rete; nessun hook, nessun `allowed-tools`, nessuna chiave letta; un solo comando esterno (`lipo`, solo per i pacchetti macOS). I segnali «alti» dello scanner erano la parola «silently» nella descrizione di bug dei motori. Validatore ufficiale del progetto: «Validated 83 skill file(s) … All checks passed».
+- **Aggiornamento:** a mano, mai da soli. Si scarica il nuovo commit in una cartella di prova, `esamina_skill.py differenze` sulle parti nuove, si ricopiano le cartelle e si cambia qui il commit, in tutti i repository.
+- **Regole che restano:** niente giochi che rifanno un gioco esistente (nome, personaggi, grafica, musica, livelli); le regole dei repository (firma, grafica, qualità) prevalgono sulle skill. Il router stesso vieta di installare plugin o server MCP senza chiederlo.
