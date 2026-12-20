@@ -91,6 +91,20 @@ Nota di consegna: serve a riprendere il lavoro da una sessione nuova.
   (13/5), scuole chiuse (14/6), giardino in ferie (1/7), uffici ad agosto (26/7). Foto
   Pexels con licenza verificata; nessuna foto adatta nell'archivio (`archivio-social`).
   La Giornata dell'ambiente (5/6/2027) cade di sabato: nessun post.
+- **Agosto, settembre e ottobre 2027 (preparati il 20/12/2026)**: n. 109-130, tre post di
+  servizio, «Lavora con noi» e l'anniversario, lunedì e giovedì alle 9 (il 5 ottobre, martedì,
+  «Ventun anni oggi»: la cooperativa è nata il 5/10/2006 a Lanuvio). Consigli: fragole dagli
+  stoloni, talee semilegnose, iris, spinaci, acqua piovana, bulbi di primavera, alghe e muschio sui
+  vialetti, aglio, piante d'appartamento che rientrano, gerani d'inverno, pacciamatura, arbusti da
+  spostare, terriccio di foglie, peonie, fave (RHS); pulci e tarme (UFAM), acari (UFSP); pidocchi
+  e monossido di carbonio (ISS EpiCentro); cimice asiatica (Servizio fitosanitario della Regione
+  Campania); date e orari del riscaldamento (DPR 74/2013, artt. 3-5, testo della Gazzetta
+  Ufficiale). Caldaie, stufe e canne fumarie solo come «impresa abilitata». Servizio: forniture
+  igieniche alla riapertura (2/9), trasferimenti fra sedi (20/9, foto del nostro furgone),
+  case in vendita (14/10). «Lavora con noi» (9/9) senza promettere assunzioni, con le parole
+  della pagina. Ferragosto cade di domenica: nessun post. Foto Pexels con autore e licenza letti
+  sulla pagina di ogni foto; dall'archivio il furgone (2022) e il Palazzo dello Sport di Genzano
+  (2026).
 - Sostituisce la rubrica «Il consiglio del martedì» (PR #40, chiusa).
 
 ## Cornice di microtesto e testo alternativo (dal 21/10/2026)

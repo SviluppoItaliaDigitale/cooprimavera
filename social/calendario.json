@@ -1,5 +1,5 @@
 {
- "_nota": "Calendario social Cooprimavera ottobre 2026-luglio 2027. Ore in ora italiana. Le grafiche si rigenerano con social/grafiche/genera.js e finiscono in static/social/ (online su cooprimavera.com/social/). Con \"video\" il post esce come Reel su Instagram (e video su Facebook se non già programmato): i video si generano con social/video/genera.js. Stato del lavoro: docs/stato-lavori.md.",
+ "_nota": "Calendario social Cooprimavera ottobre 2026-ottobre 2027. Ore in ora italiana. Le grafiche si rigenerano con social/grafiche/genera.js e finiscono in static/social/ (online su cooprimavera.com/social/). Con \"video\" il post esce come Reel su Instagram (e video su Facebook se non già programmato): i video si generano con social/video/genera.js. Stato del lavoro: docs/stato-lavori.md.",
  "post": [
   {
    "data": "2026-10-05",
@@ -3878,6 +3878,774 @@
    "fb": "Consigli da professionisti n. 108: dopo le vacanze l'acqua è rimasta ferma nei tubi: al rientro, per prevenire la legionella, conviene farla scorrere.\n\n1. Dopo un'assenza fino a 3 giorni basta far scorrere un po' d'acqua.\n2. Dopo un'assenza fino a 7 giorni, lasciala scorrere finché la temperatura resta costante.\n3. Dopo assenze più lunghe apri del tutto i rubinetti dell'acqua fredda fino a temperatura costante; poi quelli dell'acqua calda, con un getto ridotto, sempre fino a temperatura costante.\n4. Mentre l'acqua scorre evita di respirare spruzzi e nebbiolina, o usa una mascherina FFP2.\n\nRompigetto e soffioni della doccia vanno smontati, puliti e decalcificati con regolarità. Lo stesso vale per uffici e scuole dopo le ferie. Per interventi sull'impianto idraulico rivolgiti a un'impresa abilitata.\n\nUffici e bagni da pulire al rientro dalle ferie? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-uffici\n\nFonti: UFSP e USAV (Svizzera), «Raccomandazioni sulle legionelle e sulla legionellosi», Modulo 11 «Impianti domestici» (2026).",
    "ig": "Consigli da professionisti n. 108: dopo le vacanze l'acqua è rimasta ferma nei tubi: al rientro, per prevenire la legionella, conviene farla scorrere.\n\n1. Dopo un'assenza fino a 3 giorni basta far scorrere un po' d'acqua.\n2. Dopo un'assenza fino a 7 giorni, lasciala scorrere finché la temperatura resta costante.\n3. Dopo assenze più lunghe apri del tutto i rubinetti dell'acqua fredda fino a temperatura costante; poi quelli dell'acqua calda, con un getto ridotto, sempre fino a temperatura costante.\n4. Mentre l'acqua scorre evita di respirare spruzzi e nebbiolina, o usa una mascherina FFP2.\n\nRompigetto e soffioni della doccia vanno smontati, puliti e decalcificati con regolarità. Lo stesso vale per uffici e scuole dopo le ferie. Per interventi sull'impianto idraulico rivolgiti a un'impresa abilitata.\n\nUffici e bagni da pulire al rientro dalle ferie? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: UFSP e USAV (Svizzera), «Raccomandazioni sulle legionelle e sulla legionellosi», Modulo 11 «Impianti domestici» (2026).\n\n#legionella #acqua #rientro #salute #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
    "articolo": "Durante le vacanze l'acqua resta ferma nei tubi di case e uffici. L'acqua stagnante può favorire la crescita della **legionella**. Le raccomandazioni svizzere sulle legionelle (**UFSP e USAV**, Modulo 11 «Impianti domestici», versione del 30 giugno 2026) spiegano che cosa fare al rientro.\n\n## Quanto far scorrere l'acqua\n\n- Assenza **fino a 3 giorni**: basta far scorrere **un po' d'acqua**.\n- Assenza **fino a 7 giorni**: si lascia scorrere l'acqua **finché la temperatura resta costante**.\n- Assenze **più lunghe**: si aprono **del tutto** i rubinetti dell'**acqua fredda** fino a temperatura costante, poi quelli dell'**acqua calda** con un **getto ridotto**, sempre fino a temperatura costante.\n\n## Attenzione agli spruzzi\n\nMentre l'acqua scorre si evita di **respirare spruzzi e nebbiolina**, oppure si indossa una **mascherina FFP2**.\n\n## Rompigetto e soffioni\n\nI **rompigetto** dei rubinetti e i **soffioni** della doccia vanno **smontati, puliti e decalcificati** con regolarità. Un punto acqua che non si usa **per più di 3 giorni** va fatto scorrere prima dell'uso: vale anche per **uffici e scuole** dopo la chiusura estiva.\n\n## L'impianto\n\nPer interventi sull'**impianto idraulico** serve un'**impresa abilitata**.\n\n## Ci pensiamo noi\n\nLe [pulizie degli uffici](/servizi/pulizie-uffici/) e le [sanificazioni](/servizi/sanificazioni/) di Cooprimavera riportano in ordine bagni e ambienti di lavoro dopo le ferie, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo e [preventivo gratuiti](/preventivo/): telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- UFSP e USAV, [Raccomandazioni sulle legionelle e sulla legionellosi, Modulo 11 «Impianti domestici»](https://www.blv.admin.ch/dam/it/sd-web/C3T7bsOJlNIL/Modulo%2011%20Impianti%20domestici.pdf), tabella 3 e capitolo 6.\n"
+  },
+  {
+   "data": "2027-08-02",
+   "ora": "09:00",
+   "titolo": "Fragole: nuove piante dagli stoloni",
+   "titolo_seo": "Fragole: come fare nuove piante dagli stoloni a fine estate | Cooprimavera",
+   "descrizione": "A fine estate gli stoloni delle fragole danno piante nuove: come radicarli in vaso, quando staccarli e ogni quanto rinnovare l'aiuola. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-08-02-fragole-nuove-piante-dagli-stoloni.jpg",
+   "file": "2027-08-02-fragole-nuove-piante-dagli-stoloni.jpg",
+   "alt": "Foto: piante di fragola in un orto, con foglie verdi, steli rossi e fragole mature e acerbe vicino alla terra. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 109. Titolo: «Fragole: nuove piante dagli stoloni». Quattro punti numerati: 1. Vaso accanto alla pianta madre. 2. Stolone fermato col ferretto. 3. Radicato? Si taglia. 4. Aiuola nuova ogni 3-4 anni. In fondo «Orti da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "109",
+    "titolo": "Fragole: nuove piante dagli stoloni",
+    "righe": [
+     "Vaso accanto alla pianta madre",
+     "Stolone fermato col ferretto",
+     "Radicato? Si taglia",
+     "Aiuola nuova ogni 3-4 anni"
+    ],
+    "chiusa": "Orti da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-32845569-fragole.jpg",
+    "fuoco": "center 60%",
+    "fonte_foto": "Pexels, foto 32845569 di Raj Singh Thakur (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 109: a fine estate le fragole fanno gli stoloni, i lunghi fusti che portano le piantine nuove. È il momento giusto per moltiplicarle.\n\n1. Metti un vaso di terriccio accanto alla pianta madre e appoggiaci sopra la piantina dello stolone.\n2. Fermala con un ferretto piegato a U, lungo circa 15 cm, e tieni il terriccio appena umido.\n3. Quando la piantina ha fatto radici, taglia lo stolone che la lega alla madre.\n4. Un'aiuola di fragole produce bene per circa quattro anni: rinnovala ogni tre o quattro anni per evitare le malattie.\n\nDopo la raccolta, nelle fragole che fruttificano una volta sola si tagliano le foglie vecchie a circa 10 cm dal colletto: ne spuntano di nuove.\n\nOrti e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Strawberries».",
+   "ig": "Consigli da professionisti n. 109: a fine estate le fragole fanno gli stoloni, i lunghi fusti che portano le piantine nuove. È il momento giusto per moltiplicarle.\n\n1. Metti un vaso di terriccio accanto alla pianta madre e appoggiaci sopra la piantina dello stolone.\n2. Fermala con un ferretto piegato a U, lungo circa 15 cm, e tieni il terriccio appena umido.\n3. Quando la piantina ha fatto radici, taglia lo stolone che la lega alla madre.\n4. Un'aiuola di fragole produce bene per circa quattro anni: rinnovala ogni tre o quattro anni per evitare le malattie.\n\nDopo la raccolta, nelle fragole che fruttificano una volta sola si tagliano le foglie vecchie a circa 10 cm dal colletto: ne spuntano di nuove.\n\nOrti e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Strawberries».\n\n#fragole #orto #giardino #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Le fragole si moltiplicano da sole: a fine estate allungano gli **stoloni**, fusti sottili che portano piantine nuove. Le indicazioni per farle radicare sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Come si fa\n\n- Il periodo ideale è la **fine dell'estate**.\n- Riempi alcuni **vasi di terriccio** e mettili accanto alle piante madri.\n- Appoggia su ogni vaso la piantina di uno stolone e **fermala con un ferretto piegato a U**, lungo circa **15 cm**.\n- Tieni il terriccio **appena umido**, così le radici crescono.\n- Quando la piantina ha **radicato**, taglia lo stolone che la lega alla madre.\n\n## Quando rinnovare l'aiuola\n\nUn'aiuola di fragole in terreno fertile e ben drenato resta sana e produce bene **per circa quattro anni**. Per evitare l'accumulo di malattie si **ripianta ogni tre o quattro anni**. Le piante nuove si mettono a dimora in primavera, a fine estate o a inizio autunno.\n\n## Dopo la raccolta\n\nNelle varietà che fruttificano una volta l'anno si tagliano le **foglie vecchie a circa 10 cm dal colletto**: spuntano foglie nuove. In quelle rifiorenti basta togliere le foglie secche, rovinate o malate a fine stagione.\n\n## Ci pensiamo noi\n\nOrti, aiuole e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Strawberries](https://www.rhs.org.uk/fruit/strawberries/grow-your-own).\n"
+  },
+  {
+   "data": "2027-08-05",
+   "ora": "09:00",
+   "titolo": "Talee d'estate: arbusti gratis",
+   "titolo_seo": "Talee semilegnose d'estate: come moltiplicare arbusti e aromatiche | Cooprimavera",
+   "descrizione": "Da luglio a settembre si fanno le talee semilegnose di arbusti sempreverdi, aromatiche e piante da siepe: lunghezza, foglie da togliere, terriccio. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-08-05-talee-d-estate-arbusti-gratis.jpg",
+   "file": "2027-08-05-talee-d-estate-arbusti-gratis.jpg",
+   "alt": "Foto: una mano tiene un rametto verde con poche foglie tonde; intorno altre piante verdi. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 110. Titolo: «Talee d'estate: arbusti gratis». Quattro punti numerati: 1. Rami dell'anno, 10-15 cm. 2. Restano circa 4 foglie. 3. Metà terriccio, metà sabbia. 4. Sacchetto, luce, niente sole. In fondo «Siepi da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "110",
+    "titolo": "Talee d'estate: arbusti gratis",
+    "righe": [
+     "Rami dell'anno, 10-15 cm",
+     "Restano circa 4 foglie",
+     "Metà terriccio, metà sabbia",
+     "Sacchetto, luce, niente sole"
+    ],
+    "chiusa": "Siepi da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-6640488-talea.jpg",
+    "fuoco": "center 45%",
+    "fonte_foto": "Pexels, foto 6640488 di Kaboompics (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 110: da luglio a settembre si fanno le talee semilegnose: così da un arbusto del giardino nascono piante nuove.\n\n1. Scegli rami sani dell'anno, di arbusti sempreverdi, aromatiche o piante da siepe, e accorciali a 10-15 cm, appena sotto un nodo.\n2. Togli le foglie in basso e la punta tenera: lasciane circa quattro. Le foglie grandi tagliale a metà, perdono meno acqua.\n3. Interrale in un vaso con metà terriccio senza torba e metà sabbia grossa, poi annaffia e fai scolare.\n4. Copri il vaso con un sacchetto di plastica e tienilo al chiaro, lontano dal sole diretto.\n\nPrima di invasarle, le talee radicate vanno abituate all'aperto per due o tre settimane.\n\nSiepi e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Semi-ripe cuttings».",
+   "ig": "Consigli da professionisti n. 110: da luglio a settembre si fanno le talee semilegnose: così da un arbusto del giardino nascono piante nuove.\n\n1. Scegli rami sani dell'anno, di arbusti sempreverdi, aromatiche o piante da siepe, e accorciali a 10-15 cm, appena sotto un nodo.\n2. Togli le foglie in basso e la punta tenera: lasciane circa quattro. Le foglie grandi tagliale a metà, perdono meno acqua.\n3. Interrale in un vaso con metà terriccio senza torba e metà sabbia grossa, poi annaffia e fai scolare.\n4. Copri il vaso con un sacchetto di plastica e tienilo al chiaro, lontano dal sole diretto.\n\nPrima di invasarle, le talee radicate vanno abituate all'aperto per due o tre settimane.\n\nSiepi e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Semi-ripe cuttings».\n\n#talee #arbusti #giardino #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Molti arbusti si moltiplicano con le **talee semilegnose**, rametti dell'anno che alla base cominciano a indurirsi. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Quando e da quali piante\n\nDa **luglio a settembre**, da **rampicanti, aromatiche, arbusti sempreverdi, conifere e piante da siepe**. Si scelgono rami **sani, cresciuti quest'anno**.\n\n## Come si preparano\n\n- Accorcia ogni rametto a **10-15 cm**, con il taglio **appena sotto un nodo**, dove spuntano le foglie.\n- Togli le **foglie più in basso** e la **punta tenera**: ne restano circa **quattro**.\n- Negli arbusti a foglia grande taglia ogni foglia **a metà**, per ridurre la perdita d'acqua.\n- Se non le pianti subito, tienile in un sacchetto **all'ombra** o, con il caldo, **in frigorifero**.\n\n## In vaso\n\n- Usa un miscuglio di **50% terriccio senza torba e 50% sabbia grossa**.\n- Annaffia bene e lascia scolare.\n- Copri il vaso con un **sacchetto di plastica** e tienilo **al caldo e alla luce**, **lontano dal sole diretto**.\n\nLe talee estive radicano in fretta. Prima di invasarle o metterle a dimora si abituano all'aperto per **due o tre settimane**.\n\n## Ci pensiamo noi\n\nSiepi, aiuole e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Semi-ripe cuttings](https://www.rhs.org.uk/propagation/semi-ripe-cuttings).\n"
+  },
+  {
+   "data": "2027-08-09",
+   "ora": "09:00",
+   "titolo": "Iris: si dividono in estate",
+   "titolo_seo": "Iris barbati: quando e come dividere i rizomi | Cooprimavera",
+   "descrizione": "Gli iris barbati si dividono ogni tre-cinque anni, circa sei settimane dopo la fioritura: quali rizomi tenere, come accorciare le foglie, a che profondità ripiantarli. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-08-09-iris-si-dividono-in-estate.jpg",
+   "file": "2027-08-09-iris-si-dividono-in-estate.jpg",
+   "alt": "Foto: un iris barbato viola in fiore, con le barbe gialle, su uno sfondo verde sfocato. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 111. Titolo: «Iris: si dividono in estate». Quattro punti numerati: 1. Ogni 3-5 anni. 2. Tieni i ventagli più grandi. 3. Foglie corte, a 15 cm. 4. Rizoma a filo del terreno. In fondo «Aiuole da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "111",
+    "titolo": "Iris: si dividono in estate",
+    "righe": [
+     "Ogni 3-5 anni",
+     "Tieni i ventagli più grandi",
+     "Foglie corte, a 15 cm",
+     "Rizoma a filo del terreno"
+    ],
+    "chiusa": "Aiuole da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-22857340-iris.jpg",
+    "fuoco": "center 30%",
+    "fonte_foto": "Pexels, foto 22857340 di Siegfried Poepperl (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 111: gli iris barbati, dopo qualche anno, fioriscono meno: è il momento di dividerli.\n\n1. Si dividono ogni tre-cinque anni, circa sei settimane dopo la fioritura.\n2. Separa con un coltello affilato i ventagli di foglie: tieni quelli più grandi, con il rizoma più sano.\n3. Butta i ventagli piccoli e i rizomi vecchi e raggrinziti, poi accorcia le foglie a circa 15 cm dal rizoma.\n4. Ripianta il rizoma a filo del terreno se la terra è pesante, appena sotto se è sabbiosa, a 30 cm l'uno dall'altro.\n\nNei periodi secchi, dopo la divisione, gli iris si annaffiano ogni cinque giorni.\n\nAiuole e bordure da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Irises: dividing».",
+   "ig": "Consigli da professionisti n. 111: gli iris barbati, dopo qualche anno, fioriscono meno: è il momento di dividerli.\n\n1. Si dividono ogni tre-cinque anni, circa sei settimane dopo la fioritura.\n2. Separa con un coltello affilato i ventagli di foglie: tieni quelli più grandi, con il rizoma più sano.\n3. Butta i ventagli piccoli e i rizomi vecchi e raggrinziti, poi accorcia le foglie a circa 15 cm dal rizoma.\n4. Ripianta il rizoma a filo del terreno se la terra è pesante, appena sotto se è sabbiosa, a 30 cm l'uno dall'altro.\n\nNei periodi secchi, dopo la divisione, gli iris si annaffiano ogni cinque giorni.\n\nAiuole e bordure da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Irises: dividing».\n\n#iris #aiuole #giardino #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Gli **iris barbati** formano cespi sempre più fitti e con gli anni fioriscono meno. Si rinnovano dividendo i rizomi. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Quando\n\nOgni **tre-cinque anni**, idealmente **circa sei settimane dopo la fioritura**, così le piante ricrescono prima del riposo invernale.\n\n## Come\n\n- Solleva il cespo e separa con un **coltello affilato** ogni ventaglio di foglie.\n- Tieni i **ventagli più grandi**, con i **rizomi più sani**.\n- Butta i **ventagli piccoli** e i **rizomi vecchi e raggrinziti**.\n- Accorcia le foglie a circa **15 cm dal rizoma**.\n\n## Come ripiantarli\n\n- Sui terreni **pesanti** il rizoma va **a filo del terreno**; su quelli **sabbiosi** un po' **sotto la superficie**.\n- Ripianta a gruppi, a **30 cm** l'uno dall'altro per le piante grandi e a **15 cm** per quelle nane.\n- Nei periodi secchi, dopo la piantagione, annaffia **ogni cinque giorni**.\n\n## Ci pensiamo noi\n\nAiuole, bordure e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Irises: dividing](https://www.rhs.org.uk/plants/iris/dividing).\n"
+  },
+  {
+   "data": "2027-08-12",
+   "ora": "09:00",
+   "titolo": "Pulci: cucce pulite ogni giorno",
+   "titolo_seo": "Pulci di cani e gatti: come pulire cucce e coperte | Cooprimavera",
+   "descrizione": "Pulci in casa: trattamento dell'animale dal veterinario, cucce aspirate ogni giorno, coperte lavate a 60 °C. Le indicazioni dell'Ufficio federale dell'ambiente svizzero.",
+   "pagina_sito": "/servizi/disinfestazioni/",
+   "immagine": "https://www.cooprimavera.com/social/2027-08-12-pulci-cucce-pulite-ogni-giorno.jpg",
+   "file": "2027-08-12-pulci-cucce-pulite-ogni-giorno.jpg",
+   "alt": "Foto: un cane marrone e nero sdraiato in una cuccia imbottita grigia, sul pavimento di legno di una casa. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 112. Titolo: «Pulci: cucce pulite ogni giorno». Quattro punti numerati: 1. Animale dal veterinario. 2. Cucce aspirate ogni giorno. 3. Coperte lavate a 60 °C. 4. Pelo controllato spesso. In fondo «Insetti in casa? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "112",
+    "titolo": "Pulci: cucce pulite ogni giorno",
+    "righe": [
+     "Animale dal veterinario",
+     "Cucce aspirate ogni giorno",
+     "Coperte lavate a 60 °C",
+     "Pelo controllato spesso"
+    ],
+    "chiusa": "Insetti in casa? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-2248516-cuccia.jpg",
+    "fuoco": "center 72%",
+    "fonte_foto": "Pexels, foto 2248516 di Andrew Neel (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 112: d'estate cani e gatti possono portare in casa le pulci. Ecco come tenerle lontane.\n\n1. L'animale va trattato contro i parassiti: chiedi al veterinario.\n2. Aspira a fondo ogni giorno cucce e lettini.\n3. Lava coperte e tappetini a 60 °C, se il tessuto lo permette.\n4. Controlla spesso il pelo dell'animale e pulisci con cura cucce e giacigli.\n\nLe gabbie degli animali vanno pulite a fondo, oppure messe in congelatore a -18 °C per tre giorni.\n\nPulci, zecche o altri insetti in casa? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/disinfestazioni\n\nFonti: Ufficio federale dell'ambiente svizzero (UFAM), «Altri artropodi ematofagi».",
+   "ig": "Consigli da professionisti n. 112: d'estate cani e gatti possono portare in casa le pulci. Ecco come tenerle lontane.\n\n1. L'animale va trattato contro i parassiti: chiedi al veterinario.\n2. Aspira a fondo ogni giorno cucce e lettini.\n3. Lava coperte e tappetini a 60 °C, se il tessuto lo permette.\n4. Controlla spesso il pelo dell'animale e pulisci con cura cucce e giacigli.\n\nLe gabbie degli animali vanno pulite a fondo, oppure messe in congelatore a -18 °C per tre giorni.\n\nPulci o altri insetti in casa? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Ufficio federale dell'ambiente svizzero (UFAM), «Altri artropodi ematofagi».\n\n#pulci #cani #gatti #casa #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Le pulci arrivano in casa soprattutto con cani e gatti. Le indicazioni per tenerle sotto controllo sono dell'**Ufficio federale dell'ambiente svizzero** (UFAM): una fonte estera, ma pratica e chiara.\n\n## L'animale\n\n- Contatta il **veterinario** per trattare l'animale contro i parassiti.\n- **Controlla spesso il pelo** dell'animale.\n\n## Cucce e coperte\n\n- **Aspira a fondo ogni giorno** cucce e lettini.\n- **Lava coperte e tappetini** lavabili, se possibile **a 60 °C**.\n- Pulisci a fondo le **gabbie**, oppure mettile in congelatore a **-18 °C per tre giorni**.\n\n## Ci pensiamo noi\n\nLe [disinfestazioni](/servizi/disinfestazioni/) di Cooprimavera trattano anche pulci, zecche e acari in case, condomini e uffici, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo gratuito: telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- UFAM, [Altri artropodi ematofagi](https://www.bafu.admin.ch/it/altri-artropodi-ematofagi).\n"
+  },
+  {
+   "data": "2027-08-16",
+   "ora": "09:00",
+   "titolo": "Spinaci: si seminano ora",
+   "titolo_seo": "Spinaci: la semina di fine estate per raccogliere in autunno | Cooprimavera",
+   "descrizione": "Gli spinaci per l'autunno e la primavera si seminano a fine estate: profondità, distanze, diradamento e acqua. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-08-16-spinaci-si-seminano-ora.jpg",
+   "file": "2027-08-16-spinaci-si-seminano-ora.jpg",
+   "alt": "Foto: file ordinate di piantine di spinaci in un orto, al sole, con la terra scura tra le file. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 113. Titolo: «Spinaci: si seminano ora». Quattro punti numerati: 1. Varietà resistenti al freddo. 2. Solco di 2,5 cm. 3. Piantine a 7,5 cm. 4. Acqua quando è secco. In fondo «Orti da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "113",
+    "titolo": "Spinaci: si seminano ora",
+    "righe": [
+     "Varietà resistenti al freddo",
+     "Solco di 2,5 cm",
+     "Piantine a 7,5 cm",
+     "Acqua quando è secco"
+    ],
+    "chiusa": "Orti da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-35252799-spinaci.jpg",
+    "fuoco": "center 55%",
+    "fonte_foto": "Pexels, foto 35252799 di Sayeed Chowdhury (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 113: a fine estate si seminano gli spinaci da raccogliere in autunno o a inizio primavera.\n\n1. Scegli varietà resistenti al freddo e semina tra la fine dell'estate e l'inizio dell'autunno.\n2. Semi radi in un solco profondo 2,5 cm, con le file a 20 cm l'una dall'altra.\n3. Quando le piantine si possono prendere in mano, diradale a 7,5 cm e togli le più deboli.\n4. Annaffia quando è secco, di primo mattino: con il caldo e la sete gli spinaci vanno presto a fiore.\n\nDa ottobre, se l'inverno non è mite, proteggi le piante con un telo di tessuto non tessuto.\n\nOrti e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Spinach».",
+   "ig": "Consigli da professionisti n. 113: a fine estate si seminano gli spinaci da raccogliere in autunno o a inizio primavera.\n\n1. Scegli varietà resistenti al freddo e semina tra la fine dell'estate e l'inizio dell'autunno.\n2. Semi radi in un solco profondo 2,5 cm, con le file a 20 cm l'una dall'altra.\n3. Quando le piantine si possono prendere in mano, diradale a 7,5 cm e togli le più deboli.\n4. Annaffia quando è secco, di primo mattino: con il caldo e la sete gli spinaci vanno presto a fiore.\n\nDa ottobre, se l'inverno non è mite, proteggi le piante con un telo di tessuto non tessuto.\n\nOrti e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Spinach».\n\n#spinaci #orto #semina #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Per raccogliere spinaci in autunno o all'inizio della primavera si semina **a fine estate**. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Quando\n\nTra la **fine dell'estate** e l'**inizio dell'autunno**, con **varietà resistenti al freddo**, lasciando alle piante il tempo di crescere prima dell'inverno.\n\n## Come\n\n- Spargi i semi radi in un **solco profondo 2,5 cm**.\n- Le file stanno a **20 cm** l'una dall'altra.\n- Quando le piantine si possono prendere in mano, **diradale a 7,5 cm** e togli le più piccole e deboli.\n\n## Acqua\n\nGli spinaci hanno **bisogno d'acqua**: si annaffiano nei periodi secchi, **di primo mattino**. Il **caldo secco** e la **mancanza d'acqua** li fanno andare presto a fiore.\n\n## D'inverno\n\nDove l'inverno non è particolarmente mite, **da ottobre** si coprono con campane o con un **telo di tessuto non tessuto**.\n\n## Ci pensiamo noi\n\nOrti e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Spinach](https://www.rhs.org.uk/vegetables/spinach/grow-your-own).\n"
+  },
+  {
+   "data": "2027-08-19",
+   "ora": "09:00",
+   "titolo": "Acqua piovana per il giardino",
+   "titolo_seo": "Raccogliere l'acqua piovana per annaffiare: i consigli della RHS | Cooprimavera",
+   "descrizione": "L'acqua piovana è la migliore per annaffiare: cisterna su un rialzo, coperchio, pulizia una volta l'anno, grondaie libere. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-08-19-acqua-piovana-per-il-giardino.jpg",
+   "file": "2027-08-19-acqua-piovana-per-il-giardino.jpg",
+   "alt": "Foto: due annaffiatoi di plastica azzurri in un orto, davanti a una cisterna blu per l'acqua e a piante verdi. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 114. Titolo: «Acqua piovana per il giardino». Quattro punti numerati: 1. La migliore per annaffiare. 2. Cisterna su un rialzo. 3. Coperchio e pulizia annuale. 4. Grondaie pulite. In fondo «Giardini da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "114",
+    "titolo": "Acqua piovana per il giardino",
+    "righe": [
+     "La migliore per annaffiare",
+     "Cisterna su un rialzo",
+     "Coperchio e pulizia annuale",
+     "Grondaie pulite"
+    ],
+    "chiusa": "Giardini da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-38644963-annaffiatoi.jpg",
+    "fuoco": "center 62%",
+    "fonte_foto": "Pexels, foto 38644963 di Ann Hannes (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 114: prima delle piogge d'autunno conviene preparare un contenitore per l'acqua piovana: per annaffiare è la migliore.\n\n1. L'acqua piovana è dolce e povera di minerali: va bene per quasi tutte le piante.\n2. Metti la cisterna su un supporto stabile e in piano, o su dei mattoni, così l'annaffiatoio entra sotto il rubinetto.\n3. Chiudila con un coperchio che aderisca bene e puliscila una volta l'anno con acqua tiepida e poco detersivo per piatti.\n4. Tieni pulite le grondaie, perché foglie e detriti non finiscano nell'acqua.\n\nL'acqua raccolta non va usata sulle piantine appena nate: può portare malattie.\n\nGiardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Collecting, storing and reusing water».",
+   "ig": "Consigli da professionisti n. 114: prima delle piogge d'autunno conviene preparare un contenitore per l'acqua piovana: per annaffiare è la migliore.\n\n1. L'acqua piovana è dolce e povera di minerali: va bene per quasi tutte le piante.\n2. Metti la cisterna su un supporto stabile e in piano, o su dei mattoni, così l'annaffiatoio entra sotto il rubinetto.\n3. Chiudila con un coperchio che aderisca bene e puliscila una volta l'anno con acqua tiepida e poco detersivo per piatti.\n4. Tieni pulite le grondaie, perché foglie e detriti non finiscano nell'acqua.\n\nL'acqua raccolta non va usata sulle piantine appena nate: può portare malattie.\n\nGiardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Collecting, storing and reusing water».\n\n#acquapiovana #giardino #risparmio #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Per il giardino l'acqua migliore è quella che cade dal cielo. Le indicazioni per raccoglierla e conservarla sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Perché\n\nL'**acqua piovana** è la migliore per annaffiare: è **dolce e povera di minerali** e va bene per quasi tutte le piante, anche per quelle che amano i terreni acidi.\n\n## Come\n\n- Metti la cisterna su un **supporto stabile e in piano**, o su dei **mattoni**, così l'annaffiatoio entra sotto il rubinetto.\n- Chiudila con un **coperchio che aderisca bene**: tiene fuori le spore delle malattie e limita le alghe.\n- **Puliscila una volta l'anno** con **acqua tiepida e un po' di detersivo per piatti**.\n- Tieni **pulite le grondaie**, perché foglie e detriti non finiscano nell'acqua.\n\n## Attenzione\n\nL'acqua conservata **non va usata sulle piantine appena nate**: può contenere i funghi che le fanno marcire.\n\n## Ci pensiamo noi\n\nGiardini e aree verdi li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Collecting, storing and reusing water](https://www.rhs.org.uk/garden-jobs/water-collecting-storing-and-using).\n"
+  },
+  {
+   "data": "2027-08-23",
+   "ora": "09:00",
+   "titolo": "Bulbi di primavera: si piantano ora",
+   "titolo_seo": "Narcisi e bulbi da fiore: quando e come piantarli | Cooprimavera",
+   "descrizione": "I bulbi che fioriscono in primavera si piantano a fine estate: narcisi entro settembre, tulipani a novembre, a due o tre volte la loro altezza. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-08-23-bulbi-di-primavera-si-piantano-ora.jpg",
+   "file": "2027-08-23-bulbi-di-primavera-si-piantano-ora.jpg",
+   "alt": "Foto: bulbi di narciso nella terra scura del giardino, con i germogli verdi già spuntati. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 115. Titolo: «Bulbi di primavera: si piantano ora». Quattro punti numerati: 1. Narcisi entro settembre. 2. Buca: 2-3 volte il bulbo. 3. Distanza: 2 volte la larghezza. 4. Germoglio verso l'alto. In fondo «Aiuole da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "115",
+    "titolo": "Bulbi di primavera: si piantano ora",
+    "righe": [
+     "Narcisi entro settembre",
+     "Buca: 2-3 volte il bulbo",
+     "Distanza: 2 volte la larghezza",
+     "Germoglio verso l'alto"
+    ],
+    "chiusa": "Aiuole da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-36537474-bulbi-narciso.jpg",
+    "fuoco": "center 62%",
+    "fonte_foto": "Pexels, foto 36537474 di Irene Ästhetik (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 115: i fiori di marzo si preparano adesso: è il momento di piantare i bulbi a fioritura primaverile.\n\n1. I narcisi e gli altri bulbi di primavera si piantano possibilmente entro la fine di settembre; i tulipani a novembre.\n2. La buca è profonda due o tre volte l'altezza del bulbo.\n3. Tra un bulbo e l'altro lascia almeno il doppio della sua larghezza.\n4. Il germoglio guarda in alto. Scegli un posto soleggiato, con un terreno che fa scolare bene l'acqua.\n\nDopo la fioritura le foglie restano finché ingialliscono: ne abbiamo parlato ad aprile.\n\nAiuole e fioriture da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Bulbs: planting».",
+   "ig": "Consigli da professionisti n. 115: i fiori di marzo si preparano adesso: è il momento di piantare i bulbi a fioritura primaverile.\n\n1. I narcisi e gli altri bulbi di primavera si piantano possibilmente entro la fine di settembre; i tulipani a novembre.\n2. La buca è profonda due o tre volte l'altezza del bulbo.\n3. Tra un bulbo e l'altro lascia almeno il doppio della sua larghezza.\n4. Il germoglio guarda in alto. Scegli un posto soleggiato, con un terreno che fa scolare bene l'acqua.\n\nDopo la fioritura le foglie restano finché ingialliscono: ne abbiamo parlato ad aprile.\n\nAiuole e fioriture da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Bulbs: planting».\n\n#bulbi #narcisi #giardino #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Narcisi, giacinti, crochi e tulipani fioriscono in primavera, ma si piantano mesi prima. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Quando\n\n- **Narcisi** e altri bulbi a fioritura primaverile: **possibilmente entro la fine di settembre**.\n- **Tulipani**: a **novembre**.\n\n## Come\n\n- Pianta la maggior parte dei bulbi a una profondità di **due o tre volte la loro altezza**.\n- Lascia tra un bulbo e l'altro **almeno il doppio della sua larghezza**.\n- Metti il bulbo con il **germoglio rivolto verso l'alto**.\n- Quasi tutti i bulbi rustici vogliono un posto **caldo e soleggiato**, con un terreno che **fa scolare bene l'acqua**.\n\n## Dopo la fioritura\n\nLe foglie restano al loro posto finché ingialliscono: nutrono il bulbo per l'anno dopo. Lo abbiamo spiegato nel [consiglio n. 83](/notizie/2027-04-15-narcisi-e-tulipani-le-foglie-restano/).\n\n## Ci pensiamo noi\n\nAiuole, bordure e fioriture di stagione le curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Bulbs: planting](https://www.rhs.org.uk/plants/types/bulbs/planting).\n"
+  },
+  {
+   "data": "2027-08-26",
+   "ora": "09:00",
+   "titolo": "Acari: aria e lenzuola a 60 °C",
+   "titolo_seo": "Acari della polvere: le misure per chi è allergico | Cooprimavera",
+   "descrizione": "Gli acari amano il caldo e l'umidità sopra il 50%: aerare spesso, spolverare e lavare a 60 °C piumoni, lenzuola e cuscini. Le indicazioni dell'Ufficio federale della sanità pubblica svizzero.",
+   "pagina_sito": "/servizi/pulizie-professionali/",
+   "immagine": "https://www.cooprimavera.com/social/2027-08-26-acari-aria-e-lenzuola-a-60-c.jpg",
+   "file": "2027-08-26-acari-aria-e-lenzuola-a-60-c.jpg",
+   "alt": "Foto: un letto con cuscini bianchi e lenzuola chiare in una camera luminosa, con un comodino scuro e una piantina. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 116. Titolo: «Acari: aria e lenzuola a 60 °C». Quattro punti numerati: 1. Umidità sopra il 50%: attenzione. 2. Aria tre volte al giorno. 3. Lenzuola e cuscini a 60 °C. 4. Se sei allergico, senti il medico. In fondo «Pulizie di fondo? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "116",
+    "titolo": "Acari: aria e lenzuola a 60 °C",
+    "righe": [
+     "Umidità sopra il 50%: attenzione",
+     "Aria tre volte al giorno",
+     "Lenzuola e cuscini a 60 °C",
+     "Se sei allergico, senti il medico"
+    ],
+    "chiusa": "Pulizie di fondo? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-3682238-letto.jpg",
+    "fuoco": "center 55%",
+    "fonte_foto": "Pexels, foto 3682238 di Castorly Stock (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 116: chi è allergico agli acari della polvere può ridurli con poche abitudini.\n\n1. Gli acari stanno bene al caldo, con l'umidità dell'aria sopra il 50%.\n2. Arieggia a fondo e spesso, anche tre volte al giorno facendo corrente, e spolvera con regolarità.\n3. Lava spesso a 60 °C piumoni, lenzuola e cuscini.\n4. Queste misure servono a chi è allergico, insieme a quelle indicate dal medico: chi è sano non corre rischi.\n\nIn casa l'UFSP non raccomanda, in linea di principio, i prodotti contro gli acari.\n\nPulizie di fondo in casa o in ufficio? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-professionali\n\nFonti: Ufficio federale della sanità pubblica svizzero (UFSP), «Acari della polvere domestica: è necessario proteggersi?».",
+   "ig": "Consigli da professionisti n. 116: chi è allergico agli acari della polvere può ridurli con poche abitudini.\n\n1. Gli acari stanno bene al caldo, con l'umidità dell'aria sopra il 50%.\n2. Arieggia a fondo e spesso, anche tre volte al giorno facendo corrente, e spolvera con regolarità.\n3. Lava spesso a 60 °C piumoni, lenzuola e cuscini.\n4. Queste misure servono a chi è allergico, insieme a quelle indicate dal medico: chi è sano non corre rischi.\n\nIn casa l'UFSP non raccomanda, in linea di principio, i prodotti contro gli acari.\n\nPulizie di fondo in casa o in ufficio? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Ufficio federale della sanità pubblica svizzero (UFSP), «Acari della polvere domestica: è necessario proteggersi?».\n\n#acari #allergie #casa #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Contro gli **acari della polvere** chi è allergico può fare molto. Le indicazioni per chi è allergico sono dell'**Ufficio federale della sanità pubblica svizzero** (UFSP): una fonte estera, scelta perché spiega con chiarezza che cosa serve davvero.\n\n## Dove stanno bene\n\nGli acari si trovano a loro agio **al caldo**, con l'**umidità relativa dell'aria sopra il 50%**.\n\n## Che cosa fare\n\n- **Arieggia a fondo e con regolarità**, per abbassare l'umidità: anche **tre volte al giorno**, facendo corrente.\n- **Spolvera** con regolarità.\n- **Lava spesso a 60 °C** piumoni, lenzuola e cuscini.\n- Chi è allergico può usare **materassi antiacaro**.\n\n## Chi deve farlo\n\nLe misure servono alle **persone allergiche**, insieme a quelle consigliate dal **medico**. Le persone sane **non corrono rischi** e non devono adottare misure particolari. In linea di principio l'UFSP **non raccomanda** i prodotti contro gli acari nelle abitazioni.\n\n## Ci pensiamo noi\n\nLe [pulizie professionali](/servizi/pulizie-professionali/) di Cooprimavera tolgono polvere da superfici, tessuti e angoli difficili in case, uffici e condomini, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- UFSP, [Acari della polvere domestica: è necessario proteggersi?](https://www.bag.admin.ch/it/acari-della-polvere-domestica-e-necessario-proteggersi).\n"
+  },
+  {
+   "data": "2027-08-30",
+   "ora": "09:00",
+   "titolo": "Pidocchi: la casa non va disinfestata",
+   "titolo_seo": "Pidocchi a scuola: che cosa serve e che cosa è inutile | Cooprimavera",
+   "descrizione": "Con la scuola tornano i pidocchi: si passano per contatto diretto, lontano dalla testa non vivono a lungo, disinfestare gli ambienti è inutile. Le indicazioni dell'Istituto Superiore di Sanità.",
+   "pagina_sito": "/servizi/pulizie-professionali/",
+   "immagine": "https://www.cooprimavera.com/social/2027-08-30-pidocchi-la-casa-non-va-disinfestata.jpg",
+   "file": "2027-08-30-pidocchi-la-casa-non-va-disinfestata.jpg",
+   "alt": "Foto: un pettine di plastica nero su un fondo bianco. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 117. Titolo: «Pidocchi: la casa non va disinfestata». Quattro punti numerati: 1. Si passano da testa a testa. 2. Fuori dal corpo vivono poco. 3. Disinfestare casa: inutile. 4. Controlla spesso la testa. In fondo «Aule da pulire? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "117",
+    "titolo": "Pidocchi: la casa non va disinfestata",
+    "righe": [
+     "Si passano da testa a testa",
+     "Fuori dal corpo vivono poco",
+     "Disinfestare casa: inutile",
+     "Controlla spesso la testa"
+    ],
+    "chiusa": "Aule da pulire? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-8468152-pettine.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 8468152 di Nataliya Vaitkevich (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 117: con la scuola tornano anche i pidocchi. Ecco che cosa serve e che cosa no.\n\n1. I pidocchi si passano soprattutto per contatto diretto con una persona che li ha.\n2. Lontano dal corpo non sopravvivono a lungo.\n3. Disinfestare casa, aule o altri ambienti è inutile, dice l'Istituto Superiore di Sanità.\n4. Anche i prodotti usati prima di averli sono inutili: controlla spesso la testa dei bambini, basta un esame accurato.\n\nPer togliere uova e pidocchi morti si usa un pettine a denti fitti.\n\nAule e spazi comuni da pulire a fondo? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-professionali\n\nFonti: Istituto Superiore di Sanità (ISS), EpiCentro, «Pediculosi».",
+   "ig": "Consigli da professionisti n. 117: con la scuola tornano anche i pidocchi. Ecco che cosa serve e che cosa no.\n\n1. I pidocchi si passano soprattutto per contatto diretto con una persona che li ha.\n2. Lontano dal corpo non sopravvivono a lungo.\n3. Disinfestare casa, aule o altri ambienti è inutile, dice l'Istituto Superiore di Sanità.\n4. Anche i prodotti usati prima di averli sono inutili: controlla spesso la testa dei bambini, basta un esame accurato.\n\nPer togliere uova e pidocchi morti si usa un pettine a denti fitti.\n\nAule da pulire a fondo? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Istituto Superiore di Sanità (ISS), EpiCentro, «Pediculosi».\n\n#pidocchi #scuola #bambini #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Con il ritorno a scuola tornano anche i pidocchi. Le indicazioni sono dell'**Istituto Superiore di Sanità** (ISS), sul portale EpiCentro.\n\n## Come si passano\n\nLa trasmissione avviene per **contatto diretto** con persone che hanno già i pidocchi. Il passaggio attraverso oggetti usati in comune è **di scarsa importanza**.\n\n## Fuori dalla testa\n\nI pidocchi, **al di fuori del corpo umano, non possono vivere a lungo**. Per questo l'ISS considera **inutile ogni disinfestazione degli ambienti**: casa, aule, palestre.\n\n## Prevenzione\n\n- Non esistono prodotti, a parte gli insetticidi, che impediscano ai pidocchi di attaccarsi: è **inutile usarli prima** di averli.\n- Basta un'**accurata ispezione del cuoio capelluto** per scoprirli. Nei bambini, dove si passano facilmente, conviene **controllare spesso**.\n- Per togliere uova e pidocchi morti si usa un **pettine a denti fitti**.\n\n## Ci pensiamo noi\n\nPer scuole, palestre ed enti facciamo le [pulizie professionali](/servizi/pulizie-professionali/) di aule, bagni e spazi comuni, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo e preventivo gratuiti: telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- ISS, EpiCentro, [Pediculosi](https://www.epicentro.iss.it/pediculosi/).\n"
+  },
+  {
+   "data": "2027-09-02",
+   "ora": "09:00",
+   "titolo": "Si riapre: bagni sempre riforniti",
+   "descrizione": "Carta mani, carta igienica e sapone in formati professionali per dispenser, con rifornimenti programmati, per scuole, uffici, aziende ed enti a Roma e nei Castelli Romani.",
+   "pagina_sito": "/servizi/forniture-igieniche/",
+   "immagine": "https://www.cooprimavera.com/social/2027-09-02-si-riapre-bagni-sempre-riforniti.jpg",
+   "file": "2027-09-02-si-riapre-bagni-sempre-riforniti.jpg",
+   "alt": "Foto: un bagno pubblico pulito e vuoto, con piastrelle chiare, un lavabo, lo specchio e un distributore nero di carta mani alla parete. In alto «Forniture igieniche». Su una fascia scura il titolo «Si riapre: bagni sempre riforniti» e sotto «Carta e sapone per i dispenser». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "foto",
+    "tema": "Forniture igieniche",
+    "titolo": "Si riapre: bagni sempre riforniti",
+    "sotto": "Carta e sapone per i dispenser",
+    "foto": "social/grafiche/foto/pexels-20846593-bagno.jpg",
+    "fonte_foto": "Pexels, foto 20846593 di Tom Asito (licenza Pexels)"
+   },
+   "fb": "A settembre riaprono scuole e uffici, e i bagni tornano a lavorare a pieno ritmo. Forniamo carta mani, carta igienica e sapone in formati professionali per i dispenser, pensati per gli ambienti dove passano tante persone.\n\nLa fornitura può andare insieme al contratto di pulizia, così a ogni passaggio controlliamo i livelli, oppure da sola, con rifornimenti programmati. Su richiesta forniamo e installiamo anche i dispenser. Lavoriamo per uffici, aziende, scuole ed enti a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/forniture-igieniche",
+   "ig": "Scuole e uffici riaprono: carta mani, carta igienica e sapone per i dispenser, con rifornimenti programmati. Telefono e WhatsApp 06 63 46 70, link in bio.\n\n#forniture #bagni #uffici #scuole #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani"
+  },
+  {
+   "data": "2027-09-06",
+   "ora": "09:00",
+   "titolo": "Stufe e caldaie: controllo annuale",
+   "titolo_seo": "Monossido di carbonio: come prevenire l'intossicazione in casa | Cooprimavera",
+   "descrizione": "Prima dell'autunno caldaie, stufe e camini vanno controllati, puliti e regolati; prese d'aria libere, niente bracieri in casa e i sintomi da riconoscere. Le indicazioni dell'Istituto Superiore di Sanità.",
+   "pagina_sito": "/servizi/pulizie-professionali/",
+   "immagine": "https://www.cooprimavera.com/social/2027-09-06-stufe-e-caldaie-controllo-annuale.jpg",
+   "file": "2027-09-06-stufe-e-caldaie-controllo-annuale.jpg",
+   "alt": "Foto: una stufa a legna di metallo scuro con la canna fumaria, davanti a una parete di mattoni, accanto a una panca di legno. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 118. Titolo: «Stufe e caldaie: controllo annuale». Quattro punti numerati: 1. Controllo annuale, impresa abilitata. 2. Prese d'aria libere. 3. Niente bracieri in casa. 4. Malessere? Pronto soccorso. In fondo «Pulizie di casa? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "118",
+    "titolo": "Stufe e caldaie: controllo annuale",
+    "righe": [
+     "Controllo annuale, impresa abilitata",
+     "Prese d'aria libere",
+     "Niente bracieri in casa",
+     "Malessere? Pronto soccorso"
+    ],
+    "chiusa": "Pulizie di casa? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-8951846-stufa.jpg",
+    "fuoco": "center 45%",
+    "fonte_foto": "Pexels, foto 8951846 di Jonathan Cooper (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 118: prima di riaccendere caldaie, stufe e camini, quattro regole contro il monossido di carbonio.\n\n1. Ogni anno, prima dell'autunno, caldaie, stufe, camini e canne fumarie vanno controllati, puliti e regolati: rivolgiti a un'impresa abilitata.\n2. Non chiudere le prese e le griglie d'aria delle stanze, e tienile pulite.\n3. Mai usare in casa barbecue, griglie a carbone o fornelli da campeggio; mai generatori in cantine, garage o altri locali chiusi.\n4. Mal di testa, vertigini, debolezza, nausea, vomito, dolore al petto o confusione possono essere i segnali: chi sospetta un'intossicazione deve andare subito al pronto soccorso.\n\nIl monossido di carbonio non ha colore né odore: per questo la prevenzione conta.\n\nPer caldaie, stufe e canne fumarie serve un'impresa abilitata. Pulizie di casa, ufficio e condominio? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-professionali\n\nFonti: Istituto Superiore di Sanità (ISS), EpiCentro, «Monossido di carbonio».",
+   "ig": "Consigli da professionisti n. 118: prima di riaccendere caldaie, stufe e camini, quattro regole contro il monossido di carbonio.\n\n1. Ogni anno, prima dell'autunno, caldaie, stufe, camini e canne fumarie vanno controllati, puliti e regolati: rivolgiti a un'impresa abilitata.\n2. Non chiudere le prese e le griglie d'aria delle stanze, e tienile pulite.\n3. Mai usare in casa barbecue, griglie a carbone o fornelli da campeggio; mai generatori in cantine, garage o altri locali chiusi.\n4. Mal di testa, vertigini, debolezza, nausea, vomito, dolore al petto o confusione possono essere i segnali: chi sospetta un'intossicazione deve andare subito al pronto soccorso.\n\nIl monossido di carbonio non ha colore né odore: per questo la prevenzione conta.\n\nPulizie di casa, ufficio e condominio? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Istituto Superiore di Sanità (ISS), EpiCentro, «Monossido di carbonio».\n\n#monossido #sicurezza #casa #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Con l'autunno si riaccendono caldaie, stufe e camini. Un apparecchio sporco o mal regolato, una canna fumaria ostruita o una stanza senza ricambio d'aria possono produrre **monossido di carbonio**, un gas che non si vede e non ha odore. Le indicazioni sono dell'**Istituto Superiore di Sanità** (ISS), sul portale EpiCentro (pagina aggiornata il 26 febbraio 2026).\n\n## Prima dell'autunno\n\n- **Ogni anno**, prima dell'autunno e dell'inverno, gli apparecchi e la canna fumaria vanno **controllati, puliti e messi a punto**. Per caldaie, stufe e canne fumarie rivolgiti a un'**impresa abilitata**.\n- **Non ostruire** prese e griglie d'aria delle stanze, e **tienile pulite**.\n\n## Che cosa non fare mai\n\n- Usare **dentro casa** griglie a carbone, barbecue, lanterne o fornelli da campeggio.\n- Usare **generatori** in cantine, garage o altri locali chiusi.\n\n## I segnali\n\nI sintomi più comuni sono **mal di testa, vertigini, debolezza, nausea, vomito, dolori al petto e stato confusionale**. Chi sospetta un avvelenamento da monossido deve **rivolgersi subito a un pronto soccorso**.\n\n## Ci pensiamo noi\n\nCooprimavera non lavora sugli impianti. Ci occupiamo delle [pulizie professionali](/servizi/pulizie-professionali/) di case, uffici e condomini, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- ISS, EpiCentro, [Monossido di carbonio](https://www.epicentro.iss.it/ambiente/monossido-carbonio).\n"
+  },
+  {
+   "data": "2027-09-09",
+   "ora": "09:00",
+   "titolo": "Candidature aperte",
+   "descrizione": "Cooprimavera raccoglie candidature per addette e addetti alle pulizie e per giardinieri, per i lavori a Roma e nei Castelli Romani: candidatura online in pochi minuti.",
+   "pagina_sito": "/lavora-con-noi/",
+   "immagine": "https://www.cooprimavera.com/social/2027-09-09-candidature-aperte.jpg",
+   "file": "2027-09-09-candidature-aperte.jpg",
+   "alt": "Su fondo chiaro, in alto «Lavora con noi». Titolo: «Candidature aperte». Elenco: Addette e addetti alle pulizie; Giardinieri; Patente B; Roma e Castelli Romani. Sotto, l'indirizzo cooprimavera.com/lavora-con-noi/. In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "testo",
+    "tema": "Lavora con noi",
+    "titolo": "Candidature aperte",
+    "righe": [
+     "Addette e addetti alle pulizie",
+     "Giardinieri",
+     "Patente B",
+     "Roma e Castelli Romani"
+    ],
+    "foto": null,
+    "fonte_foto": null
+   },
+   "fb": "Raccogliamo sempre candidature per addette e addetti alle pulizie e per giardinieri, per i lavori presso i nostri clienti a Roma e nei Castelli Romani.\n\nPer le pulizie serve la patente B, l'auto e la disponibilità a spostarsi da un lavoro all'altro; l'esperienza è gradita ma non indispensabile, perché la formazione la facciamo noi. Per i giardinieri chiediamo esperienza, la patente B e, se li hai, i patentini.\n\nCi si candida online, in circa cinque minuti. Le candidature le legge una persona: se il profilo è in linea con le ricerche in corso, ti chiamiamo per un colloquio. cooprimavera.com/lavora-con-noi",
+   "ig": "Candidature aperte per addette e addetti alle pulizie e per giardinieri, a Roma e nei Castelli Romani. Patente B. Ci si candida online in circa cinque minuti: link in bio.\n\n#lavoro #offertedilavoro #pulizie #giardinieri #CastelliRomani"
+  },
+  {
+   "data": "2027-09-13",
+   "ora": "09:00",
+   "titolo": "Vialetti scivolosi: via alghe e muschio",
+   "titolo_seo": "Muschio e alghe su vialetti e terrazzi: come evitare di scivolare | Cooprimavera",
+   "descrizione": "Alghe e muschio non rovinano vialetti e terrazzi ma li rendono scivolosi: spazzola, scolo dell'acqua, idropulitrice con gli occhiali, niente prodotti chimici. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/piccole-manutenzioni/",
+   "immagine": "https://www.cooprimavera.com/social/2027-09-13-vialetti-scivolosi-via-alghe-e-muschio.jpg",
+   "file": "2027-09-13-vialetti-scivolosi-via-alghe-e-muschio.jpg",
+   "alt": "Foto: un vialetto di pietre grigie con il muschio verde cresciuto nelle fughe, illuminato dal sole. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 119. Titolo: «Vialetti scivolosi: via alghe e muschio». Quattro punti numerati: 1. Fanno scivolare: via. 2. Scopa dura, spesso. 3. Acqua che scola, tombini liberi. 4. Idropulitrice? Con gli occhiali. In fondo «Vialetti scivolosi? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "119",
+    "titolo": "Vialetti scivolosi: via alghe e muschio",
+    "righe": [
+     "Fanno scivolare: via",
+     "Scopa dura, spesso",
+     "Acqua che scola, tombini liberi",
+     "Idropulitrice? Con gli occhiali"
+    ],
+    "chiusa": "Vialetti scivolosi? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-35894344-muschio.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 35894344 di Przemek Leśniewski (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 119: con le prime piogge alghe e muschio tornano su vialetti, scale esterne e terrazzi, che diventano scivolosi.\n\n1. Non rovinano la pavimentazione, ma dove si cammina vanno tolti: fanno scivolare.\n2. Spazzola con una scopa dura o una spazzola metallica; spazzolando spesso non si riformano.\n3. Fai scolare l'acqua: migliora il drenaggio intorno e tieni i tombini liberi da foglie e detriti.\n4. L'idropulitrice toglie tutto in fretta, ma usala con cautela dove l'acqua scola male, e sempre con gli occhiali protettivi.\n\nCon questi metodi non servono antimuschio né detergenti chimici. Sulle passerelle di legno una rete metallica fissata bene riduce le scivolate.\n\nVialetti, cortili e terrazzi da sistemare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/piccole-manutenzioni\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Algae, lichens, liverworts and mosses on hard surfaces».",
+   "ig": "Consigli da professionisti n. 119: con le prime piogge alghe e muschio tornano su vialetti, scale esterne e terrazzi, che diventano scivolosi.\n\n1. Non rovinano la pavimentazione, ma dove si cammina vanno tolti: fanno scivolare.\n2. Spazzola con una scopa dura o una spazzola metallica; spazzolando spesso non si riformano.\n3. Fai scolare l'acqua: migliora il drenaggio intorno e tieni i tombini liberi da foglie e detriti.\n4. L'idropulitrice toglie tutto in fretta, ma usala con cautela dove l'acqua scola male, e sempre con gli occhiali protettivi.\n\nCon questi metodi non servono antimuschio né detergenti chimici. Sulle passerelle di legno una rete metallica fissata bene riduce le scivolate.\n\nVialetti e terrazzi da sistemare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Algae, lichens, liverworts and mosses on hard surfaces».\n\n#vialetti #terrazzo #sicurezza #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Su vialetti, scale esterne, cortili e terrazzi crescono **alghe, licheni e muschio**, soprattutto all'ombra e dove l'acqua scola male. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Il problema\n\nQueste crescite **non danneggiano** le superfici su cui vivono, ma le rendono **scivolose**: dove si cammina vanno tenute sotto controllo.\n\n## Che cosa fare\n\n- **Spazzola** con una scopa dura o una spazzola metallica. Spazzolare **con regolarità** impedisce che si riformino.\n- **Migliora il drenaggio** intorno alla pavimentazione.\n- Tieni **tombini e scarichi liberi** da foglie e detriti, perché l'acqua piovana vada via in fretta.\n- L'**idropulitrice** toglie le crescite velocemente, ma va usata **con cautela dove il drenaggio è scarso**. Indossa **sempre gli occhiali protettivi**.\n- Sulle superfici di **legno** una **rete metallica** fissata bene le rende meno scivolose.\n\nCon questi metodi, dice la RHS, **non servono antimuschio né detergenti chimici**.\n\n## Ci pensiamo noi\n\nVialetti, cortili, scale esterne e terrazzi li sistemiamo con le [piccole manutenzioni](/servizi/piccole-manutenzioni/) e le [pulizie professionali](/servizi/pulizie-professionali/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Algae, lichens, liverworts and mosses on hard surfaces](https://www.rhs.org.uk/biodiversity/algae-lichens-liverworts-moss-hard-surfaces).\n"
+  },
+  {
+   "data": "2027-09-16",
+   "ora": "09:00",
+   "titolo": "Tarme: vestiti puliti nell'armadio",
+   "titolo_seo": "Tarme dei vestiti: come prevenirle al cambio di stagione | Cooprimavera",
+   "descrizione": "Al cambio di stagione: vestiti puliti prima di riporli, lana in sacchetti chiusi, lavaggio a 60 °C o congelatore per i capi infestati. Le indicazioni dell'Ufficio federale dell'ambiente svizzero.",
+   "pagina_sito": "/servizi/disinfestazioni/",
+   "immagine": "https://www.cooprimavera.com/social/2027-09-16-tarme-vestiti-puliti-nell-armadio.jpg",
+   "file": "2027-09-16-tarme-vestiti-puliti-nell-armadio.jpg",
+   "alt": "Foto: una pila di maglioni di lana piegati, grigio chiaro, marrone e grigio scuro, su un fondo chiaro. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 120. Titolo: «Tarme: vestiti puliti nell'armadio». Quattro punti numerati: 1. Mai riporre capi indossati. 2. Lana in sacchetti chiusi. 3. 60 °C o congelatore. 4. Tappeti aspirati e al sole. In fondo «Tarme in casa? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "120",
+    "titolo": "Tarme: vestiti puliti nell'armadio",
+    "righe": [
+     "Mai riporre capi indossati",
+     "Lana in sacchetti chiusi",
+     "60 °C o congelatore",
+     "Tappeti aspirati e al sole"
+    ],
+    "chiusa": "Tarme in casa? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-5710046-maglioni.jpg",
+    "fuoco": "center 55%",
+    "fonte_foto": "Pexels, foto 5710046 di Arina Krasnikova (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 120: al cambio di stagione si ripongono i vestiti estivi e tornano fuori quelli di lana: è il momento di pensare alle tarme.\n\n1. Non riporre i capi già indossati: odore e sudore attirano le tarme. Pulisci spesso armadi e cassetti.\n2. Lana, pellicce e piume vanno chiuse in sacchetti ermetici, in un posto fresco e asciutto.\n3. I capi con le tarme si lavano a 60 °C, se possibile, oppure si lasciano in congelatore a -18 °C per almeno quattro giorni.\n4. Tappeti e imbottiti si aspirano bene, anche sotto, e si arieggiano al sole.\n\nSacchetti di lavanda e trappole possono aiutare, ma non bastano: se le tarme sono tante o tornano, serve un'impresa di disinfestazione.\n\nTarme o altri insetti in casa? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/disinfestazioni\n\nFonti: Ufficio federale dell'ambiente svizzero (UFAM), «Parassiti dei tessuti».",
+   "ig": "Consigli da professionisti n. 120: al cambio di stagione si ripongono i vestiti estivi e tornano fuori quelli di lana: è il momento di pensare alle tarme.\n\n1. Non riporre i capi già indossati: odore e sudore attirano le tarme. Pulisci spesso armadi e cassetti.\n2. Lana, pellicce e piume vanno chiuse in sacchetti ermetici, in un posto fresco e asciutto.\n3. I capi con le tarme si lavano a 60 °C, se possibile, oppure si lasciano in congelatore a -18 °C per almeno quattro giorni.\n4. Tappeti e imbottiti si aspirano bene, anche sotto, e si arieggiano al sole.\n\nSacchetti di lavanda e trappole possono aiutare, ma non bastano: se le tarme sono tante o tornano, serve un'impresa di disinfestazione.\n\nTarme o altri insetti in casa? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Ufficio federale dell'ambiente svizzero (UFAM), «Parassiti dei tessuti».\n\n#tarme #armadio #cambiodistagione #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Le **tarme dei vestiti** e altri piccoli insetti si nutrono di lana, pellicce, piume e tessuti. Le indicazioni per prevenirle sono dell'**Ufficio federale dell'ambiente svizzero** (UFAM): una fonte estera, scelta perché completa e pratica.\n\n## Prevenire\n\n- **Pulisci con regolarità** armadi e cassetti e **non riporre capi già indossati**: odore e sudore attirano questi insetti.\n- Lana, pellicce e piume vanno in **imballaggi chiusi ermeticamente**, meglio se in un posto **fresco e asciutto**.\n- Controlla i **tessuti e i mobili di seconda mano** prima di portarli in casa.\n- I **sacchetti di lavanda** aiutano a tenere lontani gli insetti, anche se l'efficacia dei repellenti non è dimostrata scientificamente.\n\n## Se ci sono già\n\n- **Lava i capi a 60 °C**, se possibile.\n- Oppure mettili **in congelatore a -18 °C per almeno quattro giorni**.\n- Butta i capi molto rovinati nel bidone fuori casa.\n- **Aspira** tappeti e imbottiti, **anche sotto**, e **arieggiali al sole**.\n- Le **trappole** attirano i maschi delle tarme: una sola tarma catturata non vuol dire infestazione.\n\nSe l'infestazione è **estesa** o difficile da controllare, serve un'**impresa di disinfestazione**.\n\n## Ci pensiamo noi\n\nLe [disinfestazioni](/servizi/disinfestazioni/) di Cooprimavera trattano gli insetti di case, uffici e magazzini, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo gratuito: telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- UFAM, [Parassiti dei tessuti](https://www.bafu.admin.ch/it/parassiti-dei-tessuti).\n"
+  },
+  {
+   "data": "2027-09-20",
+   "ora": "09:00",
+   "titolo": "Cambio sede? Spostiamo noi",
+   "descrizione": "Trasferimenti di archivi, mobili e attrezzature fra le sedi della stessa azienda, consegna di cancelleria e rifornimento dei consumabili, a Roma e nei Castelli Romani.",
+   "pagina_sito": "/servizi/trasferimenti-sedi/",
+   "immagine": "https://www.cooprimavera.com/social/2027-09-20-cambio-sede-spostiamo-noi.jpg",
+   "file": "2027-09-20-cambio-sede-spostiamo-noi.jpg",
+   "alt": "Foto: un furgone bianco di Cooprimavera, con il logo sulla fiancata, parcheggiato in un piazzale vicino al porto, all'alba. In alto «Trasferimenti». Su una fascia scura il titolo «Cambio sede? Spostiamo noi» e sotto «Archivi, mobili e consumabili». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "foto",
+    "tema": "Trasferimenti",
+    "titolo": "Cambio sede? Spostiamo noi",
+    "sotto": "Archivi, mobili e consumabili",
+    "foto": "assets/img/lavori/2022-furgoni.jpg",
+    "fonte_foto": "archivio"
+   },
+   "fb": "Settembre è il mese in cui molte aziende riorganizzano gli uffici: una filiale che apre, due sedi che si uniscono, un piano da liberare.\n\nSpostiamo faldoni, archivi, scrivanie, armadi e attrezzature fra le sedi della stessa azienda o dentro la stessa sede. I documenti viaggiano in contenitori chiusi ed etichettati, con un elenco dei colli firmato alla partenza e all'arrivo. Consegniamo anche cancelleria e carta A4 e teniamo riforniti i materiali di consumo.\n\nSopralluogo gratuito nelle due sedi e piano dello spostamento concordato, anche fuori dall'orario d'ufficio, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/trasferimenti-sedi",
+   "ig": "Cambio sede o uffici da riorganizzare? Spostiamo archivi, mobili e attrezzature fra le vostre sedi e consegniamo cancelleria e consumabili. Telefono e WhatsApp 06 63 46 70, link in bio.\n\n#aziende #uffici #trasferimenti #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani"
+  },
+  {
+   "data": "2027-09-23",
+   "ora": "09:00",
+   "titolo": "Aglio: si pianta in autunno",
+   "titolo_seo": "Aglio: quando e come piantare gli spicchi | Cooprimavera",
+   "descrizione": "L'aglio si pianta in autunno perché ha bisogno del freddo: distanze, profondità, verso dello spicchio, terreno e raccolta. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-09-23-aglio-si-pianta-in-autunno.jpg",
+   "file": "2027-09-23-aglio-si-pianta-in-autunno.jpg",
+   "alt": "Foto: una testa d'aglio e alcuni spicchi su un telo di juta, contro una parete azzurra. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 121. Titolo: «Aglio: si pianta in autunno». Quattro punti numerati: 1. Ha bisogno del freddo. 2. Spicchi a 15 cm. 3. Punta in alto, 2,5 cm sotto. 4. Sole e terreno che scola. In fondo «Orti da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "121",
+    "titolo": "Aglio: si pianta in autunno",
+    "righe": [
+     "Ha bisogno del freddo",
+     "Spicchi a 15 cm",
+     "Punta in alto, 2,5 cm sotto",
+     "Sole e terreno che scola"
+    ],
+    "chiusa": "Orti da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-8185493-aglio.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 8185493 di Jievani (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 121: l'aglio si pianta in autunno: per formare una bella testa ha bisogno di un periodo di freddo.\n\n1. La maggior parte delle varietà ha bisogno di uno o due mesi a temperature fra 0 e 10 gradi.\n2. Metti gli spicchi a 15 cm l'uno dall'altro, con la punta 2,5 cm sotto terra, in file distanti 30 cm.\n3. Il lato piatto va in basso, la punta in alto.\n4. Scegli un posto al sole, con un terreno che fa scolare bene l'acqua: nella terra bagnata l'aglio si ammala.\n\nL'aglio piantato in autunno si raccoglie fra la tarda primavera e l'inizio dell'estate, quando le foglie ingialliscono.\n\nOrti e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Garlic».",
+   "ig": "Consigli da professionisti n. 121: l'aglio si pianta in autunno: per formare una bella testa ha bisogno di un periodo di freddo.\n\n1. La maggior parte delle varietà ha bisogno di uno o due mesi a temperature fra 0 e 10 gradi.\n2. Metti gli spicchi a 15 cm l'uno dall'altro, con la punta 2,5 cm sotto terra, in file distanti 30 cm.\n3. Il lato piatto va in basso, la punta in alto.\n4. Scegli un posto al sole, con un terreno che fa scolare bene l'acqua: nella terra bagnata l'aglio si ammala.\n\nL'aglio piantato in autunno si raccoglie fra la tarda primavera e l'inizio dell'estate, quando le foglie ingialliscono.\n\nOrti e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Garlic».\n\n#aglio #orto #autunno #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "L'aglio è uno degli ortaggi più semplici, ma va piantato nel momento giusto. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Quando\n\nDi solito **in autunno**, perché per formare una bella testa ha bisogno di un **periodo di freddo**: la maggior parte delle varietà vuole **uno o due mesi fra 0 e 10 °C**.\n\n## Come\n\n- Metti gli spicchi a **15 cm** l'uno dall'altro, con la **punta 2,5 cm sotto la superficie**.\n- Le file stanno a circa **30 cm**.\n- Pianta lo spicchio **nel verso giusto**: **lato piatto in basso, punta in alto**.\n- Scegli un posto **soleggiato**, con un terreno che **fa scolare bene l'acqua**: nella terra bagnata le malattie sono più probabili, soprattutto con la piantagione d'autunno.\n\n## Acqua e raccolta\n\nPer avere teste più grosse si annaffia nei periodi secchi **in primavera e a inizio estate**, poi si smette quando le teste sono formate. L'aglio piantato in autunno si raccoglie fra la **tarda primavera e l'inizio dell'estate**, quando le **foglie ingialliscono**.\n\n## Ci pensiamo noi\n\nOrti e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Garlic](https://www.rhs.org.uk/vegetables/garlic/grow-your-own).\n"
+  },
+  {
+   "data": "2027-09-27",
+   "ora": "09:00",
+   "titolo": "Cimice asiatica: tienila fuori casa",
+   "titolo_seo": "Cimice asiatica in casa in autunno: che cosa fare | Cooprimavera",
+   "descrizione": "In autunno la cimice asiatica cerca riparo nelle case: zanzariere e fessure chiuse, raccolta con scopa o aspirapolvere, acqua e sapone, niente insetticidi. Le indicazioni del Servizio fitosanitario della Regione Campania.",
+   "pagina_sito": "/servizi/disinfestazioni/",
+   "immagine": "https://www.cooprimavera.com/social/2027-09-27-cimice-asiatica-tienila-fuori-casa.jpg",
+   "file": "2027-09-27-cimice-asiatica-tienila-fuori-casa.jpg",
+   "alt": "Foto: una cimice asiatica marrone, vista da vicino, su una superficie di legno scuro. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 122. Titolo: «Cimice asiatica: tienila fuori casa». Quattro punti numerati: 1. Zanzariere e fessure chiuse. 2. Scopa o aspirapolvere. 3. Acqua e sapone, mai libere. 4. Niente insetticidi in casa. In fondo «Insetti in casa? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "122",
+    "titolo": "Cimice asiatica: tienila fuori casa",
+    "righe": [
+     "Zanzariere e fessure chiuse",
+     "Scopa o aspirapolvere",
+     "Acqua e sapone, mai libere",
+     "Niente insetticidi in casa"
+    ],
+    "chiusa": "Insetti in casa? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-34297634-cimice-asiatica.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 34297634 di Nikola Tomašić (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 122: con i primi freddi la cimice asiatica cerca un riparo per l'inverno, spesso dentro casa.\n\n1. Ostacola l'ingresso con le zanzariere e chiudi le fessure da cui passa.\n2. Raccoglile con scopa e paletta o con l'aspirapolvere, poi togli subito il sacchetto.\n3. Mettile in un contenitore di acqua e sapone per qualche ora; quelle raccolte vive non vanno liberate.\n4. Non usare insetticidi per la casa negli ambienti dove vivi o dove ci sono alimenti.\n\nLa cimice asiatica non punge e non trasmette malattie, ma se la schiacci o la disturbi emette un odore sgradevole.\n\nInsetti in casa, in ufficio o in magazzino? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/disinfestazioni\n\nFonti: Servizio fitosanitario della Regione Campania, «Cimice asiatica Halyomorpha halys».",
+   "ig": "Consigli da professionisti n. 122: con i primi freddi la cimice asiatica cerca un riparo per l'inverno, spesso dentro casa.\n\n1. Ostacola l'ingresso con le zanzariere e chiudi le fessure da cui passa.\n2. Raccoglile con scopa e paletta o con l'aspirapolvere, poi togli subito il sacchetto.\n3. Mettile in un contenitore di acqua e sapone per qualche ora; quelle raccolte vive non vanno liberate.\n4. Non usare insetticidi per la casa negli ambienti dove vivi o dove ci sono alimenti.\n\nLa cimice asiatica non punge e non trasmette malattie, ma se la schiacci o la disturbi emette un odore sgradevole.\n\nInsetti in casa o in ufficio? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Servizio fitosanitario della Regione Campania, «Cimice asiatica Halyomorpha halys».\n\n#cimiceasiatica #insetti #casa #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "La **cimice asiatica** (*Halyomorpha halys*) è in Italia dal 2012. In autunno, con i primi freddi, gli adulti si riuniscono in gruppi anche di centinaia per passare l'inverno al riparo, anche **dentro case, magazzini e garage**. Le indicazioni sono del **Servizio fitosanitario della Regione Campania**.\n\n## Tenerla fuori\n\nOstacola l'ingresso con le **zanzariere** e **chiudi le fessure** da cui entra.\n\n## Se è già dentro\n\n- Raccogli le cimici con **scopa e paletta** o con l'**aspirapolvere**: il sacchetto va **tolto subito**.\n- Mettile in un contenitore di **acqua e sapone** per qualche ora. Si possono anche lasciare in **congelatore per 24 ore**. Poi vanno nel rifiuto organico.\n- Le cimici raccolte vive **non devono essere liberate**.\n- Gli apparecchi a **vapore** per la pulizia di casa servono a stanare i gruppi nascosti in cassonetti e infissi.\n- **Non usare insetticidi per uso domestico** nelle abitazioni e nei locali con alimenti.\n\n## Da sapere\n\nLa cimice asiatica **non punge e non trasmette malattie**, ma se schiacciata o disturbata **emette un odore sgradevole**. Nelle persone sensibili può dare lievi allergie. Il fenomeno è **stagionale** e finisce con l'arrivo del freddo.\n\n## Ci pensiamo noi\n\nLe [disinfestazioni](/servizi/disinfestazioni/) di Cooprimavera trattano gli insetti di case, uffici e magazzini, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo gratuito: telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- Servizio fitosanitario della Regione Campania, [Cimice asiatica Halyomorpha halys](https://agricoltura.regione.campania.it/difesa/files/depliant_cimice_asiatica.pdf) (pieghevole).\n"
+  },
+  {
+   "data": "2027-09-30",
+   "ora": "09:00",
+   "titolo": "Piante del balcone: si rientra",
+   "titolo_seo": "Piante d'appartamento: quando riportarle in casa dopo l'estate | Cooprimavera",
+   "descrizione": "Le piante d'appartamento tenute fuori d'estate tornano dentro quando di notte si scende sotto i 10 gradi, prima in una stanza fresca per due o tre settimane. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-09-30-piante-del-balcone-si-rientra.jpg",
+   "file": "2027-09-30-piante-del-balcone-si-rientra.jpg",
+   "alt": "Foto: vasi di sansevieria e altre piante verdi in fila su un balcone piastrellato, al sole. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 123. Titolo: «Piante del balcone: si rientra». Quattro punti numerati: 1. Dentro sotto i 10 gradi. 2. Prima in una stanza fresca. 3. Per 2 o 3 settimane. 4. Attenti all'aria secca. In fondo «Balconi da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "123",
+    "titolo": "Piante del balcone: si rientra",
+    "righe": [
+     "Dentro sotto i 10 gradi",
+     "Prima in una stanza fresca",
+     "Per 2 o 3 settimane",
+     "Attenti all'aria secca"
+    ],
+    "chiusa": "Balconi da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-13699242-piante-in-vaso.jpg",
+    "fuoco": "center 55%",
+    "fonte_foto": "Pexels, foto 13699242 di Mạnh Hùng (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 123: le piante d'appartamento che hanno passato l'estate sul balcone tornano in casa con le prime notti fresche.\n\n1. Riportale dentro quando le previsioni danno di notte meno di 10 gradi.\n2. Mettile prima in una stanza fresca.\n3. Lasciale lì per due o tre settimane, finché si abituano di nuovo all'interno.\n4. L'aria delle stanze riscaldate è molto più secca: il cambio brusco fa cadere o seccare le foglie.\n\nLe piante più delicate le tieni d'occhio dalle previsioni di inizio autunno, pronto a portarle dentro.\n\nBalconi, terrazzi e piante da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Moving houseplants outdoors».",
+   "ig": "Consigli da professionisti n. 123: le piante d'appartamento che hanno passato l'estate sul balcone tornano in casa con le prime notti fresche.\n\n1. Riportale dentro quando le previsioni danno di notte meno di 10 gradi.\n2. Mettile prima in una stanza fresca.\n3. Lasciale lì per due o tre settimane, finché si abituano di nuovo all'interno.\n4. L'aria delle stanze riscaldate è molto più secca: il cambio brusco fa cadere o seccare le foglie.\n\nLe piante più delicate le tieni d'occhio dalle previsioni di inizio autunno, pronto a portarle dentro.\n\nBalconi e terrazzi da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Moving houseplants outdoors».\n\n#piante #balcone #autunno #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Molte piante d'appartamento passano volentieri l'estate fuori, sul balcone o in terrazzo. Il rientro va fatto per gradi. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Quando\n\nLe piante d'appartamento tornano dentro quando le previsioni danno **temperature notturne sotto i 10 °C**.\n\n## Come\n\n- Se puoi, mettile prima in una **stanza fresca**.\n- Lasciale lì finché si sono **riabituate all'interno**, di solito **due o tre settimane**.\n\n## Perché\n\nNelle stanze riscaldate l'aria è **molto più secca** che all'aperto. Il **cambio brusco** può far soffrire la pianta per mancanza d'acqua: le foglie **cadono o diventano marroni**.\n\n## Ci pensiamo noi\n\nBalconi, terrazzi e fioriere di case e condomini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Moving houseplants outdoors](https://www.rhs.org.uk/plants/types/houseplants/moving-houseplants-outdoors).\n"
+  },
+  {
+   "data": "2027-10-04",
+   "ora": "09:00",
+   "titolo": "Gerani: al riparo per l'inverno",
+   "titolo_seo": "Gerani d'inverno: come conservarli fino alla primavera | Cooprimavera",
+   "descrizione": "I gerani non sopportano il gelo: al riparo prima delle prime gelate, in un posto luminoso, potati a 10 cm se manca spazio, con pochissima acqua. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-10-04-gerani-al-riparo-per-l-inverno.jpg",
+   "file": "2027-10-04-gerani-al-riparo-per-l-inverno.jpg",
+   "alt": "Foto: gerani con fiori rosa e rossi in vasi di plastica marrone e grigia. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 124. Titolo: «Gerani: al riparo per l'inverno». Quattro punti numerati: 1. Al coperto prima del gelo. 2. Luce e niente gelo. 3. Poco spazio? Potali a 10 cm. 4. Pochissima acqua. In fondo «Balconi da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "124",
+    "titolo": "Gerani: al riparo per l'inverno",
+    "righe": [
+     "Al coperto prima del gelo",
+     "Luce e niente gelo",
+     "Poco spazio? Potali a 10 cm",
+     "Pochissima acqua"
+    ],
+    "chiusa": "Balconi da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-35633535-gerani.jpg",
+    "fuoco": "center 55%",
+    "fonte_foto": "Pexels, foto 35633535 di George (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 124: i gerani non sopportano il gelo: prima dei primi freddi vanno messi al riparo.\n\n1. Prima delle prime gelate porta al coperto i vasi e metti in vaso quelli piantati in terra.\n2. Tienili in un posto luminoso e arieggiato, dove non gela.\n3. Se manca lo spazio, accorciali a 10 cm.\n4. D'inverno annaffia poco e lascia asciugare il terriccio fra un'annaffiatura e l'altra; quelli potati non vogliono quasi acqua fino alla primavera.\n\nAd aprile abbiamo visto come rimetterli fuori, quando le gelate sono finite.\n\nBalconi, terrazzi e fioriere da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «How to grow pelargoniums».",
+   "ig": "Consigli da professionisti n. 124: i gerani non sopportano il gelo: prima dei primi freddi vanno messi al riparo.\n\n1. Prima delle prime gelate porta al coperto i vasi e metti in vaso quelli piantati in terra.\n2. Tienili in un posto luminoso e arieggiato, dove non gela.\n3. Se manca lo spazio, accorciali a 10 cm.\n4. D'inverno annaffia poco e lascia asciugare il terriccio fra un'annaffiatura e l'altra; quelli potati non vogliono quasi acqua fino alla primavera.\n\nAd aprile abbiamo visto come rimetterli fuori, quando le gelate sono finite.\n\nBalconi e fioriere da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «How to grow pelargoniums».\n\n#gerani #balcone #inverno #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "I **gerani** (pelargoni) vengono da climi caldi e **non sopportano il gelo**. Le indicazioni per farli arrivare alla primavera sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Quando\n\n**Prima delle prime gelate d'autunno**: si portano **al coperto** i vasi e si mettono **in vaso** i gerani piantati in terra.\n\n## Dove\n\nIn un posto **luminoso, arieggiato e al riparo dal gelo**, lasciandoli nei loro vasi.\n\n## Potatura e acqua\n\n- Se manca lo spazio per tenerli interi, **accorciali a 10 cm**.\n- D'inverno annaffia **poco**, lasciando **asciugare il terriccio** fra un'annaffiatura e l'altra.\n- Le piante potate non vogliono **quasi acqua** fino a quando, in primavera, ricominciano a crescere.\n\nCome rimetterli fuori lo abbiamo spiegato nel [consiglio n. 84](/notizie/2027-04-19-gerani-tanto-sole-poca-acqua/).\n\n## Ci pensiamo noi\n\nBalconi, terrazzi e fioriere di case e condomini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [How to grow pelargoniums](https://www.rhs.org.uk/plants/pelargonium/growing-guide).\n"
+  },
+  {
+   "data": "2027-10-05",
+   "ora": "09:00",
+   "titolo": "Ventun anni oggi",
+   "titolo_seo": "Cooprimavera compie ventun anni (2006-2027) | Cooprimavera",
+   "descrizione": "Il 5 ottobre 2006 nasceva a Lanuvio la cooperativa che oggi si chiama Cooprimavera: ventun anni di pulizie, verde, manutenzioni ed eventi da Genzano di Roma e Ariccia.",
+   "pagina_sito": "/chi-siamo/vent-anni/",
+   "immagine": "https://www.cooprimavera.com/social/2027-10-05-ventun-anni-oggi.jpg",
+   "file": "2027-10-05-ventun-anni-oggi.jpg",
+   "alt": "In alto a destra, come una stampa fotografica appoggiata di traverso con la scritta 2026, il Palazzo dello Sport di Genzano visto dalla tribuna: moquette blu su tutto il campo, file di sedie nere e in fondo il palco. In alto a sinistra «Anniversario». Al centro, a grandi cifre verdi in contorno, «2006–2027». Titolo: «Ventun anni oggi». Sotto: «Cooprimavera Soc. Coop. · Genzano di Roma e Ariccia». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "anno",
+    "tema": "Anniversario",
+    "titolo": "Ventun anni oggi",
+    "sotto": "Cooprimavera Soc. Coop. · Genzano di Roma e Ariccia",
+    "anno": "2006–2027",
+    "anno_stampa": "2026",
+    "foto": "assets/img/lavori/2026-palasport-genzano-bcc-1.jpg",
+    "fonte_foto": "archivio"
+   },
+   "fb": "Il 5 ottobre 2006, a Lanuvio, nasceva la cooperativa che oggi si chiama Cooprimavera. Oggi compiamo ventun anni.\n\nGrazie a chi lavora con noi ogni giorno e a chi ci affida uffici, condomini, scuole, giardini ed eventi. Le squadre partono ogni mattina da Genzano di Roma e Ariccia per Roma e i Castelli Romani.\n\nNella foto, il Palazzo dello Sport di Genzano allestito per la BCC Colli Albani nel 2026: moquette, sedie e sala.\n\nLa nostra storia, anno per anno: cooprimavera.com/chi-siamo/vent-anni",
+   "ig": "Il 5 ottobre 2006 nasceva la cooperativa che oggi si chiama Cooprimavera. Oggi compiamo ventun anni.\n\nGrazie a chi lavora con noi e a chi ci dà fiducia, da Genzano di Roma e Ariccia a Roma e ai Castelli Romani.\n\nNella foto, il Palazzo dello Sport di Genzano allestito nel 2026. La storia completa è sul sito, link in bio.\n\n#Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani"
+  },
+  {
+   "data": "2027-10-07",
+   "ora": "09:00",
+   "titolo": "Pacciamatura d'autunno",
+   "titolo_seo": "Pacciamatura in autunno: quando, quanto spessa, con che cosa | Cooprimavera",
+   "descrizione": "In autunno, quando le piante vanno a riposo, la pacciamatura protegge le aiuole: 5-7,5 cm su terreno umido e pulito, mai a contatto con i fusti. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-10-07-pacciamatura-d-autunno.jpg",
+   "file": "2027-10-07-pacciamatura-d-autunno.jpg",
+   "alt": "Foto: corteccia sminuzzata stesa sul terreno, vista da vicino, con foglie verdi ai lati. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 125. Titolo: «Pacciamatura d'autunno». Quattro punti numerati: 1. In autunno o in primavera. 2. Strato di 5-7,5 cm. 3. Su terra umida e pulita. 4. Lontano dai fusti. In fondo «Aiuole da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "125",
+    "titolo": "Pacciamatura d'autunno",
+    "righe": [
+     "In autunno o in primavera",
+     "Strato di 5-7,5 cm",
+     "Su terra umida e pulita",
+     "Lontano dai fusti"
+    ],
+    "chiusa": "Aiuole da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-12029150-pacciamatura.jpg",
+    "fuoco": "center 70%",
+    "fonte_foto": "Pexels, foto 12029150 di Egor Komarov (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 125: in autunno, quando le piante vanno a riposo, è uno dei due momenti buoni per pacciamare le aiuole.\n\n1. La pacciamatura si stende in autunno, quando le piante si seccano, oppure fra metà e fine primavera.\n2. Lo strato è di almeno 5 cm, meglio 7,5 cm.\n3. Stendila su terreno umido, dopo aver tolto le erbacce, e mai quando è gelato.\n4. Non ammucchiarla contro i fusti di alberi e arbusti: li ammorbidisce e li espone alle malattie.\n\nVanno bene compost, cippato, corteccia di conifera, terriccio di foglie e letame ben maturo.\n\nAiuole e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Mulch».",
+   "ig": "Consigli da professionisti n. 125: in autunno, quando le piante vanno a riposo, è uno dei due momenti buoni per pacciamare le aiuole.\n\n1. La pacciamatura si stende in autunno, quando le piante si seccano, oppure fra metà e fine primavera.\n2. Lo strato è di almeno 5 cm, meglio 7,5 cm.\n3. Stendila su terreno umido, dopo aver tolto le erbacce, e mai quando è gelato.\n4. Non ammucchiarla contro i fusti di alberi e arbusti: li ammorbidisce e li espone alle malattie.\n\nVanno bene compost, cippato, corteccia di conifera, terriccio di foglie e letame ben maturo.\n\nAiuole e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Mulch».\n\n#pacciamatura #giardino #autunno #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "La **pacciamatura** è uno strato di materiale steso sul terreno delle aiuole. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Quando\n\nFra **metà e fine primavera** e **in autunno**, quando le piante **vanno a riposo**.\n\n## Quanto spessa\n\nLe pacciamature biodegradabili devono essere spesse **almeno 5 cm**, meglio **7,5 cm**.\n\n## Come\n\n- Stendila su **terreno umido**, dopo aver **tolto le erbacce**, e **mai sul terreno gelato**.\n- **Non ammucchiarla contro i fusti** di alberi e arbusti: a contatto li ammorbidisce e li rende più esposti alle malattie.\n\n## Con che cosa\n\nFra i materiali migliori: **compost del giardino, cippato, corteccia di conifera, terriccio di foglie**, letame ben maturo e paglia. Ghiaia, ciottoli e scaglie di pietra si usano come pacciamatura decorativa.\n\n## Ci pensiamo noi\n\nAiuole, bordure e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Mulch](https://www.rhs.org.uk/soil-composts-mulches/mulch).\n"
+  },
+  {
+   "data": "2027-10-11",
+   "ora": "09:00",
+   "titolo": "Spostare un arbusto senza perderlo",
+   "titolo_seo": "Trapiantare alberi e arbusti: quando e come | Cooprimavera",
+   "descrizione": "Arbusti e piccoli alberi si spostano a riposo: le sempreverdi a ottobre o a fine marzo, le caduche da fine ottobre a metà marzo, con tutta la zolla e molta acqua. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-10-11-spostare-un-arbusto-senza-perderlo.jpg",
+   "file": "2027-10-11-spostare-un-arbusto-senza-perderlo.jpg",
+   "alt": "Foto: una vanga appoggiata a una grande roccia in un angolo di giardino con l'erba. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 126. Titolo: «Spostare un arbusto senza perderlo». Quattro punti numerati: 1. Sempreverdi: ottobre o marzo. 2. Acqua il giorno prima. 3. Tutta la zolla, stessa altezza. 4. Acqua dopo e tutore. In fondo «Giardini da sistemare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "126",
+    "titolo": "Spostare un arbusto senza perderlo",
+    "righe": [
+     "Sempreverdi: ottobre o marzo",
+     "Acqua il giorno prima",
+     "Tutta la zolla, stessa altezza",
+     "Acqua dopo e tutore"
+    ],
+    "chiusa": "Giardini da sistemare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-12112365-vanga.jpg",
+    "fuoco": "center 60%",
+    "fonte_foto": "Pexels, foto 12112365 di Alexey Demidov (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 126: un arbusto nel posto sbagliato si può spostare, se si sceglie il momento giusto.\n\n1. Le sempreverdi si spostano a ottobre o a fine marzo; le piante a foglia caduca quando sono a riposo, da fine ottobre a metà marzo.\n2. Il giorno prima annaffia bene il terreno.\n3. Solleva la pianta con più zolla possibile e ripiantala alla stessa profondità di prima: lo dice il segno della terra sul fusto.\n4. Dopo, annaffia a fondo e ancora nei periodi secchi; le piante grandi o al vento vanno legate a un tutore per un anno o due.\n\nLe piante che stanno nello stesso posto da più di cinque anni attecchiscono molto meno: si spostano solo se serve.\n\nGiardini da sistemare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Trees and shrubs: moving plants».",
+   "ig": "Consigli da professionisti n. 126: un arbusto nel posto sbagliato si può spostare, se si sceglie il momento giusto.\n\n1. Le sempreverdi si spostano a ottobre o a fine marzo; le piante a foglia caduca quando sono a riposo, da fine ottobre a metà marzo.\n2. Il giorno prima annaffia bene il terreno.\n3. Solleva la pianta con più zolla possibile e ripiantala alla stessa profondità di prima: lo dice il segno della terra sul fusto.\n4. Dopo, annaffia a fondo e ancora nei periodi secchi; le piante grandi o al vento vanno legate a un tutore per un anno o due.\n\nLe piante che stanno nello stesso posto da più di cinque anni attecchiscono molto meno: si spostano solo se serve.\n\nGiardini da sistemare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Trees and shrubs: moving plants».\n\n#arbusti #trapianto #giardino #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Un arbusto cresciuto troppo, in ombra o nel posto sbagliato si può spostare, ma con attenzione. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Quando\n\n- **Sempreverdi**: a **ottobre** o a **fine marzo**, quando il terreno comincia a scaldarsi.\n- **A foglia caduca**: in qualsiasi momento del **riposo vegetativo**, da **fine ottobre a metà marzo**.\n\n## Prima\n\n- Le piante che stanno nello stesso posto da **più di cinque anni** sopravvivono molto meno al trapianto: si spostano solo se serve.\n- **Annaffia bene il terreno il giorno prima**.\n\n## Come\n\n- Solleva la pianta con **più zolla possibile**: le radici che nutrono la pianta si allargano di solito quanto i rami.\n- Ripiantala **alla stessa profondità**: guida il **segno lasciato dalla terra sul fusto**.\n\n## Dopo\n\n- **Annaffia a fondo** subito e poi **nei periodi secchi**. Le sempreverdi appena piantate possono avere bisogno d'acqua anche d'inverno, ma non quando gela.\n- Le piante **grandi** o in posti **ventosi** vanno legate a un **tutore per un anno o due**.\n\n## Ci pensiamo noi\n\nTrapianti, potature e sistemazione di giardini li facciamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Trees and shrubs: moving plants](https://www.rhs.org.uk/plants/types/trees/moving-trees-shrubs).\n"
+  },
+  {
+   "data": "2027-10-14",
+   "ora": "09:00",
+   "titolo": "Casa in vendita: pronta per le visite",
+   "descrizione": "Prepariamo case e immobili per la vendita o l'affitto a Roma e nei Castelli Romani: pulizia di fondo degli interni e giardino in ordine, per agenzie, custodi giudiziari e privati.",
+   "pagina_sito": "/servizi/valorizzazione-immobili/",
+   "immagine": "https://www.cooprimavera.com/social/2027-10-14-casa-in-vendita-pronta-per-le-visite.jpg",
+   "file": "2027-10-14-casa-in-vendita-pronta-per-le-visite.jpg",
+   "alt": "Foto: una stanza vuota e luminosa con le pareti grigie, il pavimento di legno chiaro e una porta-finestra sul fondo. In alto «Immobili». Su una fascia scura il titolo «Casa in vendita: pronta per le visite» e sotto «Pulizia di fondo e giardino in ordine». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "foto",
+    "tema": "Immobili",
+    "titolo": "Casa in vendita: pronta per le visite",
+    "sotto": "Pulizia di fondo e giardino in ordine",
+    "foto": "social/grafiche/foto/pexels-8146330-stanza-vuota.jpg",
+    "fonte_foto": "Pexels, foto 8146330 di Max Vakhtbovych (licenza Pexels)"
+   },
+   "fb": "Una casa pulita, luminosa e con il giardino in ordine fa una prima impressione migliore, nelle foto dell'annuncio e alle visite.\n\nPrepariamo gli immobili da vendere o da affittare: pavimenti, bagni, cucina, vetri, infissi e tapparelle, polvere e ragnatele delle case rimaste chiuse a lungo. Fuori sfalcio, potature, erbacce e pulizia di terrazzi e cortili. Non facciamo ristrutturazioni: rendiamo al meglio quello che c'è.\n\nLavoriamo per agenzie immobiliari, custodi giudiziari, costruttori e privati a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo gratuito e preventivo a corpo, con una data in linea con visite e servizio fotografico. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/valorizzazione-immobili",
+   "ig": "Casa da vendere o da affittare? Pulizia di fondo degli interni e giardino in ordine, prima delle foto e delle visite. Sopralluogo gratuito: telefono e WhatsApp 06 63 46 70, link in bio.\n\n#immobili #casainvendita #pulizie #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani"
+  },
+  {
+   "data": "2027-10-18",
+   "ora": "09:00",
+   "titolo": "Foglie secche: diventano terriccio",
+   "titolo_seo": "Terriccio di foglie: come farlo con le foglie d'autunno | Cooprimavera",
+   "descrizione": "Le foglie d'autunno diventano terriccio: sacchi forati o recinto di rete, foglie umide, circa due anni; sempreverdi nel compost, aghi di pino a parte. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-10-18-foglie-secche-diventano-terriccio.jpg",
+   "file": "2027-10-18-foglie-secche-diventano-terriccio.jpg",
+   "alt": "Foto: un mucchio di foglie secche marroni e dorate sul terreno. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 127. Titolo: «Foglie secche: diventano terriccio». Quattro punti numerati: 1. Sacchi forati e foglie umide. 2. Mucchio grande, prima pronto. 3. Circa due anni. 4. Pacciamatura o terriccio. In fondo «Foglie da raccogliere? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "127",
+    "titolo": "Foglie secche: diventano terriccio",
+    "righe": [
+     "Sacchi forati e foglie umide",
+     "Mucchio grande, prima pronto",
+     "Circa due anni",
+     "Pacciamatura o terriccio"
+    ],
+    "chiusa": "Foglie da raccogliere? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-10559048-foglie-secche.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 10559048 di Yelena Odintsova (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 127: le foglie raccolte in autunno non sono un rifiuto: in due anni diventano un ottimo terriccio.\n\n1. Metti le foglie in sacchi della spazzatura, bagnale se sono secche e fai dei buchi nei sacchi con un coltello o una forca.\n2. Oppure fai un recinto di rete metallica: più il mucchio è grande, prima si decompone. Bagnalo quando si secca.\n3. Quasi tutte le foglie impiegano circa due anni. Le sempreverdi, come agrifoglio e lauroceraso, vanno sminuzzate nel compost; gli aghi di pino in un mucchio a parte.\n4. Il terriccio di meno di due anni si usa come pacciamatura; quello più vecchio per le semine e, mescolato, per i vasi.\n\nCon il terriccio di foglie si fa anche la pacciamatura di cui abbiamo parlato il 7 ottobre.\n\nFoglie e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Leaf mould».",
+   "ig": "Consigli da professionisti n. 127: le foglie raccolte in autunno non sono un rifiuto: in due anni diventano un ottimo terriccio.\n\n1. Metti le foglie in sacchi della spazzatura, bagnale se sono secche e fai dei buchi nei sacchi con un coltello o una forca.\n2. Oppure fai un recinto di rete metallica: più il mucchio è grande, prima si decompone. Bagnalo quando si secca.\n3. Quasi tutte le foglie impiegano circa due anni. Le sempreverdi, come agrifoglio e lauroceraso, vanno sminuzzate nel compost; gli aghi di pino in un mucchio a parte.\n4. Il terriccio di meno di due anni si usa come pacciamatura; quello più vecchio per le semine e, mescolato, per i vasi.\n\nCon il terriccio di foglie si fa anche la pacciamatura di cui abbiamo parlato il 7 ottobre.\n\nFoglie e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Leaf mould».\n\n#foglie #compost #giardino #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Le foglie che cadono in autunno si possono trasformare in **terriccio di foglie**, ottimo per il giardino. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Nei sacchi\n\n- Metti le foglie in **sacchi della spazzatura** e **bagnale** se sono secche.\n- **Fora i sacchi** con un coltello o una forca.\n- Impila i sacchi in un angolo nascosto, **fino a due anni**.\n\n## Nel recinto\n\n- Costruisci un recinto quadrato o tondo di **rete metallica**.\n- Fai il **mucchio più grande possibile**: si decompone prima.\n- **Bagnalo** di tanto in tanto quando si secca.\n\n## Quali foglie\n\n- Quasi tutte le foglie impiegano **circa due anni** a decomporsi.\n- Le **sempreverdi**, come agrifoglio, aucuba e lauroceraso, è meglio **sminuzzarle e metterle nel compost**.\n- Gli **aghi di pino** vanno in un **mucchio a parte**.\n\n## Come si usa\n\n- Il terriccio di foglie di **meno di due anni**, o di qualità scarsa, si usa come **pacciamatura**.\n- Quello di **più di due anni** va bene per le **semine** o, mescolato con sabbia, compost e buona terra, come **terriccio per i vasi**.\n\n## Ci pensiamo noi\n\nRaccolta delle foglie e cura di giardini e cortili condominiali con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Leaf mould](https://www.rhs.org.uk/soil-composts-mulches/leaf-mould).\n"
+  },
+  {
+   "data": "2027-10-21",
+   "ora": "09:00",
+   "titolo": "Peonie: non piantarle troppo fonde",
+   "titolo_seo": "Peonie erbacee: quando e come piantarle | Cooprimavera",
+   "descrizione": "Le peonie erbacee a radice nuda si piantano a fine autunno, con le gemme sotto non più di 2,5 cm di terra: piantate fonde fioriscono meno. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-10-21-peonie-non-piantarle-troppo-fonde.jpg",
+   "file": "2027-10-21-peonie-non-piantarle-troppo-fonde.jpg",
+   "alt": "Foto: un cespuglio di peonie con grandi fiori rosa e boccioli, in un giardino al sole. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 128. Titolo: «Peonie: non piantarle troppo fonde». Quattro punti numerati: 1. Radice nuda: fine autunno. 2. Gemme sotto 2,5 cm al massimo. 3. Sole e terreno fertile. 4. Foglie tagliate in autunno. In fondo «Aiuole da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "128",
+    "titolo": "Peonie: non piantarle troppo fonde",
+    "righe": [
+     "Radice nuda: fine autunno",
+     "Gemme sotto 2,5 cm al massimo",
+     "Sole e terreno fertile",
+     "Foglie tagliate in autunno"
+    ],
+    "chiusa": "Aiuole da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-9031135-peonie.jpg",
+    "fuoco": "center 45%",
+    "fonte_foto": "Pexels, foto 9031135 di Oks Malkova (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 128: le peonie erbacee si piantano e si dividono a fine autunno. Il segreto è non metterle troppo in profondità.\n\n1. Le divisioni a radice nuda si piantano a fine autunno; quelle in vaso meglio a fine primavera.\n2. Le gemme rosse vanno coperte da non più di 2,5 cm di terra: piantate fonde fioriscono meno.\n3. Vogliono pieno sole e terreno fertile, a circa un metro l'una dall'altra.\n4. In autunno taglia le foglie a livello del terreno: riduci il rischio di malattie.\n\nSe una peonia fiorisce poco, la si solleva e la si divide a fine autunno. Dopo uno spostamento può impiegare un anno o due a rifiorire.\n\nAiuole e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «How to grow herbaceous and intersectional peonies».",
+   "ig": "Consigli da professionisti n. 128: le peonie erbacee si piantano e si dividono a fine autunno. Il segreto è non metterle troppo in profondità.\n\n1. Le divisioni a radice nuda si piantano a fine autunno; quelle in vaso meglio a fine primavera.\n2. Le gemme rosse vanno coperte da non più di 2,5 cm di terra: piantate fonde fioriscono meno.\n3. Vogliono pieno sole e terreno fertile, a circa un metro l'una dall'altra.\n4. In autunno taglia le foglie a livello del terreno: riduci il rischio di malattie.\n\nSe una peonia fiorisce poco, la si solleva e la si divide a fine autunno. Dopo uno spostamento può impiegare un anno o due a rifiorire.\n\nAiuole e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «How to grow herbaceous and intersectional peonies».\n\n#peonie #giardino #autunno #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Le **peonie erbacee** vivono a lungo, ma soffrono se piantate male. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Quando\n\n- Le **divisioni a radice nuda** si piantano a **fine autunno**.\n- Le piante **in vaso** si piantano meglio a **fine primavera**.\n\n## Come\n\n- Le **gemme rosse** vanno coperte da **non più di 2,5 cm di terra**: piantate in profondità **fioriscono meno**.\n- Scegli **pieno sole** e un terreno **fertile**, migliorato con compost.\n- Lascia circa **un metro** fra una pianta e l'altra.\n- I fiori sono grandi: conviene sostenere gli steli con dei **tutori**.\n\n## In autunno\n\nTaglia le **foglie a livello del terreno**, per ridurre il rischio della malattia che le fa appassire.\n\n## Se fiorisce poco\n\nSi **solleva e si divide** a fine autunno, oppure la si sposta in un posto migliore o più in superficie. Dopo lo spostamento può impiegare **un anno o due** a rifiorire.\n\n## Ci pensiamo noi\n\nAiuole, bordure e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [How to grow herbaceous and intersectional peonies](https://www.rhs.org.uk/plants/peony/herbaceous/growing-guide).\n"
+  },
+  {
+   "data": "2027-10-25",
+   "ora": "09:00",
+   "titolo": "Fave: la semina d'autunno",
+   "titolo_seo": "Fave: la semina di fine autunno nelle zone miti | Cooprimavera",
+   "descrizione": "Nelle zone a clima mite le fave si seminano a fine autunno con varietà resistenti al freddo: profondità, distanze, protezione, cimatura contro gli afidi. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-10-25-fave-la-semina-d-autunno.jpg",
+   "file": "2027-10-25-fave-la-semina-d-autunno.jpg",
+   "alt": "Foto: una pianta di fave con foglie grigio-verdi e fiori bianchi macchiati di nero, nell'orto. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 129. Titolo: «Fave: la semina d'autunno». Quattro punti numerati: 1. Varietà resistente al freddo. 2. Semi a 5-7,5 cm. 3. Telo nei giorni freddi. 4. Punte cimate in primavera. In fondo «Orti da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "129",
+    "titolo": "Fave: la semina d'autunno",
+    "righe": [
+     "Varietà resistente al freddo",
+     "Semi a 5-7,5 cm",
+     "Telo nei giorni freddi",
+     "Punte cimate in primavera"
+    ],
+    "chiusa": "Orti da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-15437896-fave.jpg",
+    "fuoco": "center 40%",
+    "fonte_foto": "Pexels, foto 15437896 di Gilmer Diaz Estela (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 129: nelle zone a clima mite le fave si seminano a fine autunno e danno il raccolto già a maggio.\n\n1. Scegli una varietà resistente al freddo, come Aquadulce Claudia, e un posto caldo, al sole, riparato, con un terreno che scola bene.\n2. Semina a 5-7,5 cm di profondità, con la cicatrice del seme verso il basso, a 15-23 cm l'una dall'altra.\n3. Le file singole stanno a 45 cm; nei periodi di freddo proteggi le piantine con un telo di tessuto non tessuto.\n4. In primavera, quando si formano i primi baccelli, cima le punte: gli afidi neri preferiscono i germogli teneri.\n\nQuasi tutte le fave vanno sostenute con paletti e spago.\n\nOrti e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Broad beans».",
+   "ig": "Consigli da professionisti n. 129: nelle zone a clima mite le fave si seminano a fine autunno e danno il raccolto già a maggio.\n\n1. Scegli una varietà resistente al freddo, come Aquadulce Claudia, e un posto caldo, al sole, riparato, con un terreno che scola bene.\n2. Semina a 5-7,5 cm di profondità, con la cicatrice del seme verso il basso, a 15-23 cm l'una dall'altra.\n3. Le file singole stanno a 45 cm; nei periodi di freddo proteggi le piantine con un telo di tessuto non tessuto.\n4. In primavera, quando si formano i primi baccelli, cima le punte: gli afidi neri preferiscono i germogli teneri.\n\nQuasi tutte le fave vanno sostenute con paletti e spago.\n\nOrti e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Broad beans».\n\n#fave #orto #semina #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Le fave si possono seminare in primavera ma, **nelle zone miti o nei posti caldi e riparati**, anche **a fine autunno**, per raccogliere già a **maggio**. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Varietà e posto\n\n- Scegli una **varietà resistente al freddo**: la RHS indica **Aquadulce Claudia** per la semina d'autunno.\n- Il posto è **caldo, soleggiato e riparato**, con un terreno che **scola bene l'acqua**.\n\n## Semina\n\n- Semina con la **cicatrice del seme verso il basso**, a **5-7,5 cm di profondità**.\n- Lascia **15-23 cm** fra un seme e l'altro, secondo la varietà.\n- Le file singole stanno a **45 cm**; le file doppie a 23 cm, con 60 cm fra una coppia e l'altra.\n- Nei periodi freddi proteggi le piantine con campane o un **telo di tessuto non tessuto**.\n\n## In primavera\n\n- Quando il primo palco di fiori ha fatto i **baccelli**, **cima le punte** delle piante: gli **afidi neri** colonizzano i germogli teneri.\n- Quasi tutte le fave vanno **sostenute**: paletti alle estremità delle file e **ogni 1,2 m**, con lo spago teso ogni 30 cm.\n\n## Ci pensiamo noi\n\nOrti e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Broad beans](https://www.rhs.org.uk/vegetables/broad-beans/grow-your-own).\n"
+  },
+  {
+   "data": "2027-10-28",
+   "ora": "09:00",
+   "titolo": "Riscaldamento: date e orari",
+   "titolo_seo": "Accensione del riscaldamento: date, ore e temperature per legge | Cooprimavera",
+   "descrizione": "Quando si accende il riscaldamento: nella zona D dal 1° novembre al 15 aprile, al massimo 12 ore fra le 5 e le 23, 20 °C più 2 di tolleranza; il sindaco può cambiare date e orari. DPR 74/2013.",
+   "pagina_sito": "/servizi/pulizie-professionali/",
+   "immagine": "https://www.cooprimavera.com/social/2027-10-28-riscaldamento-date-e-orari.jpg",
+   "file": "2027-10-28-riscaldamento-date-e-orari.jpg",
+   "alt": "Foto: una mano gira la valvola termostatica bianca di un termosifone. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 130. Titolo: «Riscaldamento: date e orari». Quattro punti numerati: 1. Zona D: dal 1° novembre. 2. Al massimo 12 ore al giorno. 3. Fra le 5 e le 23. 4. 20 gradi, più 2 di tolleranza. In fondo «Termosifoni da pulire? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "130",
+    "titolo": "Riscaldamento: date e orari",
+    "righe": [
+     "Zona D: dal 1° novembre",
+     "Al massimo 12 ore al giorno",
+     "Fra le 5 e le 23",
+     "20 gradi, più 2 di tolleranza"
+    ],
+    "chiusa": "Termosifoni da pulire? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-12644994-termosifone.jpg",
+    "fuoco": "center 45%",
+    "fonte_foto": "Pexels, foto 12644994 di BOOM Photography (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 130: il riscaldamento non si accende quando si vuole: periodo e ore dipendono dalla zona climatica del Comune.\n\n1. Nella zona climatica D si accende dal 1° novembre al 15 aprile, per non più di 12 ore al giorno; nella zona E dal 15 ottobre al 15 aprile, per 14 ore.\n2. Le ore si possono dividere in più parti, ma sempre fra le 5 e le 23.\n3. Fuori dal periodo si accende solo se il clima lo giustifica, e per non più di metà delle ore.\n4. In casa e in ufficio la temperatura non supera 20 gradi, più 2 di tolleranza.\n\nIl sindaco, con un'ordinanza, può allargare o ridurre periodo e ore: controlla sul sito del tuo Comune. Per controllo e manutenzione della caldaia rivolgiti a un'impresa abilitata.\n\nTermosifoni e ambienti da pulire prima dell'inverno? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-professionali\n\nFonti: DPR 16 aprile 2013, n. 74, articoli 3, 4 e 5.",
+   "ig": "Consigli da professionisti n. 130: il riscaldamento non si accende quando si vuole: periodo e ore dipendono dalla zona climatica del Comune.\n\n1. Nella zona climatica D si accende dal 1° novembre al 15 aprile, per non più di 12 ore al giorno; nella zona E dal 15 ottobre al 15 aprile, per 14 ore.\n2. Le ore si possono dividere in più parti, ma sempre fra le 5 e le 23.\n3. Fuori dal periodo si accende solo se il clima lo giustifica, e per non più di metà delle ore.\n4. In casa e in ufficio la temperatura non supera 20 gradi, più 2 di tolleranza.\n\nIl sindaco, con un'ordinanza, può allargare o ridurre periodo e ore: controlla sul sito del tuo Comune. Per controllo e manutenzione della caldaia rivolgiti a un'impresa abilitata.\n\nTermosifoni e ambienti da pulire? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: DPR 16 aprile 2013, n. 74, articoli 3, 4 e 5.\n\n#riscaldamento #termosifoni #casa #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Per accendere il riscaldamento contano la **zona climatica** del Comune e le regole del **DPR 16 aprile 2013, n. 74**. Il testo è quello pubblicato nella Gazzetta Ufficiale n. 149 del 27 giugno 2013.\n\n## Periodo e ore (articolo 4)\n\n| Zona | Periodo | Ore al giorno |\n|---|---|---|\n| A | 1° dicembre - 15 marzo | 6 |\n| B | 1° dicembre - 31 marzo | 8 |\n| C | 15 novembre - 31 marzo | 10 |\n| D | 1° novembre - 15 aprile | 12 |\n| E | 15 ottobre - 15 aprile | 14 |\n| F | nessun limite | |\n\n- Le ore si possono dividere **in due o più parti**, ma **fra le 5 e le 23** (zona F esclusa).\n- **Fuori dal periodo** gli impianti si accendono solo se **il clima lo giustifica**, e per **non più di metà** delle ore ordinarie.\n- Ci sono **eccezioni**, per esempio ospedali, case di cura, asili nido e scuole materne, e alcuni impianti con termoregolazione.\n\n## Il Comune (articolo 5)\n\nIl **sindaco**, con un'**ordinanza**, può **allargare o ridurre** il periodo e le ore, e ridurre la temperatura massima. Prima di accendere, controlla gli avvisi sul sito del tuo Comune.\n\n## La temperatura (articolo 3)\n\nIn case, uffici e negozi la media delle temperature delle stanze riscaldate non deve superare **20 °C più 2 di tolleranza**; negli edifici industriali e artigianali **18 °C più 2**.\n\n## La caldaia\n\nControllo e manutenzione dell'impianto vanno affidati a un'**impresa abilitata**: Cooprimavera non lavora sugli impianti.\n\n## Ci pensiamo noi\n\nPrima dell'inverno puliamo termosifoni, vetri e ambienti di case, uffici e condomini con le [pulizie professionali](/servizi/pulizie-professionali/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- [DPR 16 aprile 2013, n. 74](https://www.gazzettaufficiale.it/eli/id/2013/06/27/13G00114/sg), articoli 3, 4 e 5.\n"
   }
  ]
 }
