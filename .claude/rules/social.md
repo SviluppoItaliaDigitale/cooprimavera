@@ -50,6 +50,10 @@ Indicazioni di Alessandro (presidente) per post, grafiche e pagine.
   soci, cifre di bilancio.
 - **Consigli («Consigli da professionisti», dal 16/10/2026)**: solo cose vere e
   verificabili, con la fonte citata nel post e linkata nell'articolo del sito.
+  Prima le fonti italiane (enti pubblici, ISS, Ministeri, INAIL, ENEA, Regioni,
+  Normattiva); una fonte estera (RHS, UFAM, UFSP, manuali) solo se manca
+  quella italiana, dichiarandola nel post (Alessandro, 20/12/2026: «va bene,
+  ma dai priorità alle fonti italiane»).
   Niente argomenti sul mescolare i prodotti (candeggina e ammoniaca: «non
   idoneo», Alessandro). Si seguono i protocolli standard riconosciuti
   (indicazione di Alessandro del 16/10): codice colore dei panni dell'INAIL
