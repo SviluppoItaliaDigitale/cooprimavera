@@ -1,4 +1,4 @@
-# Stato dei lavori (aggiornato al 14 novembre 2026)
+# Stato dei lavori (aggiornato al 20 dicembre 2026)
 
 Nota di consegna: serve a riprendere il lavoro da una sessione nuova.
 
@@ -105,6 +105,20 @@ Nota di consegna: serve a riprendere il lavoro da una sessione nuova.
   della pagina. Ferragosto cade di domenica: nessun post. Foto Pexels con autore e licenza letti
   sulla pagina di ogni foto; dall'archivio il furgone (2022) e il Palazzo dello Sport di Genzano
   (2026).
+- **Novembre e dicembre 2027 (preparati il 20/12/2026)**: n. 131-144, tre post di servizio,
+  «Lavora con noi nel 2028» e due auguri, lunedì e giovedì alle 9. Consigli: rose a radice nuda,
+  attrezzi da giardino puliti, meli e peri da potare, ellebori, stella di Natale, albero di Natale
+  vero, vite, neve sui rami, amaryllis (RHS); mangiatoie per gli uccelli (LIPU); umidificatori
+  (UFSP, scheda «Umidificatori dell'aria», fonte estera); filtro della lavastoviglie (pagine di
+  assistenza Bosch); avanzi delle feste (decalogo IZSVe del 24/12/2024); carta e cartone delle feste
+  (Comieco). Servizio: portierato (8/11), pulizie prima delle feste (2/12), sanificazione durante la
+  chiusura delle feste (27/12, foto del nostro intervento del 2020). «Lavora con noi» (9/12) con le
+  parole della pagina, senza promettere assunzioni. Natale cade di sabato e il 31/12 di venerdì: gli
+  auguri escono venerdì 24/12 (stessa data degli auguri del 2026, niente post nel fine settimana, come
+  per Ferragosto e la Giornata dell'ambiente) e venerdì 31/12 («Grazie, e buon 2028», foto del
+  Palazzo dello Sport di Genzano dall'archivio, `anno_stampa` vuoto). Foto Pexels con autore e
+  licenza letti sulla pagina di ogni foto; il presepe è ritagliato perché il Bambino resti sopra la
+  fascia. Con questo blocco il calendario 2027 è completo.
 - Sostituisce la rubrica «Il consiglio del martedì» (PR #40, chiusa).
 
 ## Cornice di microtesto e testo alternativo (dal 21/10/2026)

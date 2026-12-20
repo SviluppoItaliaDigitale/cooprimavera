@@ -1,5 +1,5 @@
 {
- "_nota": "Calendario social Cooprimavera ottobre 2026-ottobre 2027. Ore in ora italiana. Le grafiche si rigenerano con social/grafiche/genera.js e finiscono in static/social/ (online su cooprimavera.com/social/). Con \"video\" il post esce come Reel su Instagram (e video su Facebook se non già programmato): i video si generano con social/video/genera.js. Stato del lavoro: docs/stato-lavori.md.",
+ "_nota": "Calendario social Cooprimavera ottobre 2026-dicembre 2027. Ore in ora italiana. Le grafiche si rigenerano con social/grafiche/genera.js e finiscono in static/social/ (online su cooprimavera.com/social/). Con \"video\" il post esce come Reel su Instagram (e video su Facebook se non già programmato): i video si generano con social/video/genera.js. Stato del lavoro: docs/stato-lavori.md.",
  "post": [
   {
    "data": "2026-10-05",
@@ -4646,6 +4646,553 @@
    "fb": "Consigli da professionisti n. 130: il riscaldamento non si accende quando si vuole: periodo e ore dipendono dalla zona climatica del Comune.\n\n1. Nella zona climatica D si accende dal 1° novembre al 15 aprile, per non più di 12 ore al giorno; nella zona E dal 15 ottobre al 15 aprile, per 14 ore.\n2. Le ore si possono dividere in più parti, ma sempre fra le 5 e le 23.\n3. Fuori dal periodo si accende solo se il clima lo giustifica, e per non più di metà delle ore.\n4. In casa e in ufficio la temperatura non supera 20 gradi, più 2 di tolleranza.\n\nIl sindaco, con un'ordinanza, può allargare o ridurre periodo e ore: controlla sul sito del tuo Comune. Per controllo e manutenzione della caldaia rivolgiti a un'impresa abilitata.\n\nTermosifoni e ambienti da pulire prima dell'inverno? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-professionali\n\nFonti: DPR 16 aprile 2013, n. 74, articoli 3, 4 e 5.",
    "ig": "Consigli da professionisti n. 130: il riscaldamento non si accende quando si vuole: periodo e ore dipendono dalla zona climatica del Comune.\n\n1. Nella zona climatica D si accende dal 1° novembre al 15 aprile, per non più di 12 ore al giorno; nella zona E dal 15 ottobre al 15 aprile, per 14 ore.\n2. Le ore si possono dividere in più parti, ma sempre fra le 5 e le 23.\n3. Fuori dal periodo si accende solo se il clima lo giustifica, e per non più di metà delle ore.\n4. In casa e in ufficio la temperatura non supera 20 gradi, più 2 di tolleranza.\n\nIl sindaco, con un'ordinanza, può allargare o ridurre periodo e ore: controlla sul sito del tuo Comune. Per controllo e manutenzione della caldaia rivolgiti a un'impresa abilitata.\n\nTermosifoni e ambienti da pulire? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: DPR 16 aprile 2013, n. 74, articoli 3, 4 e 5.\n\n#riscaldamento #termosifoni #casa #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
    "articolo": "Per accendere il riscaldamento contano la **zona climatica** del Comune e le regole del **DPR 16 aprile 2013, n. 74**. Il testo è quello pubblicato nella Gazzetta Ufficiale n. 149 del 27 giugno 2013.\n\n## Periodo e ore (articolo 4)\n\n| Zona | Periodo | Ore al giorno |\n|---|---|---|\n| A | 1° dicembre - 15 marzo | 6 |\n| B | 1° dicembre - 31 marzo | 8 |\n| C | 15 novembre - 31 marzo | 10 |\n| D | 1° novembre - 15 aprile | 12 |\n| E | 15 ottobre - 15 aprile | 14 |\n| F | nessun limite | |\n\n- Le ore si possono dividere **in due o più parti**, ma **fra le 5 e le 23** (zona F esclusa).\n- **Fuori dal periodo** gli impianti si accendono solo se **il clima lo giustifica**, e per **non più di metà** delle ore ordinarie.\n- Ci sono **eccezioni**, per esempio ospedali, case di cura, asili nido e scuole materne, e alcuni impianti con termoregolazione.\n\n## Il Comune (articolo 5)\n\nIl **sindaco**, con un'**ordinanza**, può **allargare o ridurre** il periodo e le ore, e ridurre la temperatura massima. Prima di accendere, controlla gli avvisi sul sito del tuo Comune.\n\n## La temperatura (articolo 3)\n\nIn case, uffici e negozi la media delle temperature delle stanze riscaldate non deve superare **20 °C più 2 di tolleranza**; negli edifici industriali e artigianali **18 °C più 2**.\n\n## La caldaia\n\nControllo e manutenzione dell'impianto vanno affidati a un'**impresa abilitata**: Cooprimavera non lavora sugli impianti.\n\n## Ci pensiamo noi\n\nPrima dell'inverno puliamo termosifoni, vetri e ambienti di case, uffici e condomini con le [pulizie professionali](/servizi/pulizie-professionali/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- [DPR 16 aprile 2013, n. 74](https://www.gazzettaufficiale.it/eli/id/2013/06/27/13G00114/sg), articoli 3, 4 e 5.\n"
+  },
+  {
+   "data": "2027-11-01",
+   "ora": "09:00",
+   "titolo": "Rose a radice nuda: piantale ora",
+   "titolo_seo": "Rose a radice nuda: quando e come piantarle | Cooprimavera",
+   "descrizione": "Le rose a radice nuda si piantano a fine autunno o a fine inverno, mai col terreno gelato, con l'innesto a livello del suolo. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-11-01-rose-a-radice-nuda-piantale-ora.jpg",
+   "file": "2027-11-01-rose-a-radice-nuda-piantale-ora.jpg",
+   "alt": "Foto: un grande cespuglio di rose rosa in piena fioritura, con le foglie verdi. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 131. Titolo: «Rose a radice nuda: piantale ora». Quattro punti numerati: 1. Fine autunno o fine inverno. 2. Mai col terreno gelato. 3. Innesto a livello del suolo. 4. Dove c'erano rose, terra nuova. In fondo «Aiuole da rifare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "131",
+    "titolo": "Rose a radice nuda: piantale ora",
+    "righe": [
+     "Fine autunno o fine inverno",
+     "Mai col terreno gelato",
+     "Innesto a livello del suolo",
+     "Dove c'erano rose, terra nuova"
+    ],
+    "chiusa": "Aiuole da rifare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-37454702-rose.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 37454702 di Michaela St (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 131: le rose a radice nuda, vendute senza vaso, si piantano quando la pianta riposa.\n\n1. Il periodo giusto è la fine dell'autunno, quando cadono le foglie, oppure la fine dell'inverno, prima che riprenda a crescere.\n2. Non piantarle col terreno gelato: nell'attesa tienile in un vaso con terriccio appena umido.\n3. La buca è larga circa il doppio delle radici e profonda quanto la lama di una vanga. Il punto dell'innesto, il nodo alla base dei rami, resta a livello del terreno, non sotto.\n4. Dove c'erano altre rose, togli la terra per circa 45 cm e mettine di nuova presa da un'altra parte del giardino: le rose soffrono la «stanchezza del terreno».\n\nNelle prime due estati, quando non piove, annaffia a fondo.\n\nRose, aiuole e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Roses: planting».",
+   "ig": "Consigli da professionisti n. 131: le rose a radice nuda, vendute senza vaso, si piantano quando la pianta riposa.\n\n1. Il periodo giusto è la fine dell'autunno, quando cadono le foglie, oppure la fine dell'inverno, prima che riprenda a crescere.\n2. Non piantarle col terreno gelato: nell'attesa tienile in un vaso con terriccio appena umido.\n3. La buca è larga circa il doppio delle radici e profonda quanto la lama di una vanga. Il punto dell'innesto, il nodo alla base dei rami, resta a livello del terreno, non sotto.\n4. Dove c'erano altre rose, togli la terra per circa 45 cm e mettine di nuova presa da un'altra parte del giardino: le rose soffrono la «stanchezza del terreno».\n\nNelle prime due estati, quando non piove, annaffia a fondo.\n\nRose e aiuole da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Roses: planting».\n\n#rose #giardino #autunno #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Le **rose a radice nuda** arrivano senza vaso e senza terra: si piantano quando la pianta è a riposo. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Quando\n\n- A **fine autunno**, quando cadono le foglie.\n- Oppure a **fine inverno**, prima che la pianta riprenda a crescere.\n- **Mai col terreno gelato**: se non si può piantare subito, la rosa aspetta in un vaso con terriccio appena umido.\n\n## Come\n\n- La buca è larga circa **il doppio delle radici** e profonda quanto **la lama di una vanga**.\n- Il **punto dell'innesto**, il nodo alla base dei rami, resta **a livello del terreno**: più in basso, riporta la RHS, aumenta il rischio di disseccamento.\n- Si riempie con delicatezza con la terra scavata e un po' di sostanza organica.\n\n## Dove c'erano altre rose\n\nLe rose soffrono la **stanchezza del terreno**: se ne sostituisci una vecchia, togli la terra per circa **45 cm** di profondità e di larghezza e mettine di nuova, presa da un'altra parte del giardino.\n\n## Dopo\n\nNelle **prime due estati**, nei periodi asciutti, annaffia a fondo.\n\n## Ci pensiamo noi\n\nAiuole, rose e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Roses: planting](https://www.rhs.org.uk/plants/roses/planting).\n"
+  },
+  {
+   "data": "2027-11-04",
+   "ora": "09:00",
+   "titolo": "Attrezzi da giardino: puliti e oliati",
+   "titolo_seo": "Attrezzi da giardino: come pulirli e conservarli d'inverno | Cooprimavera",
+   "descrizione": "Cesoie, vanghe e seghetti durano di più se si puliscono, si asciugano, si oliano e si riparano all'asciutto. Le indicazioni della RHS sugli attrezzi a mano.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-11-04-attrezzi-da-giardino-puliti-e-oliati.jpg",
+   "file": "2027-11-04-attrezzi-da-giardino-puliti-e-oliati.jpg",
+   "alt": "Foto: alcune cesoie da potatura con i manici rossi e altri attrezzi da giardino appoggiati su un fondo di cemento. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 132. Titolo: «Attrezzi da giardino: puliti e oliati». Quattro punti numerati: 1. Via terra e linfa. 2. Lame disinfettate. 3. Asciutti e oliati. 4. Al riparo dall'umidità. In fondo «Giardino da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "132",
+    "titolo": "Attrezzi da giardino: puliti e oliati",
+    "righe": [
+     "Via terra e linfa",
+     "Lame disinfettate",
+     "Asciutti e oliati",
+     "Al riparo dall'umidità"
+    ],
+    "chiusa": "Giardino da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-18566999-cesoie.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 18566999 di Ejov Igor (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 132: prima dell'inverno conviene sistemare gli attrezzi da giardino: puliti e asciutti durano di più e tagliano meglio.\n\n1. Togli la terra con una spazzola dura; se sono molto infangati, sciacquali prima con il tubo. La linfa secca sulle lame si toglie con una paglietta.\n2. Sulle lame usate per potare passa un disinfettante, lascialo agire 15-20 minuti e poi asciuga.\n3. Asciuga tutto con un panno: il legno dei manici non si gonfia e il metallo non arrugginisce. Poi un velo di olio sulle parti in metallo.\n4. Riponi gli attrezzi in un posto pulito e asciutto.\n\nPer l'olio e la paglietta metti i guanti: possono irritare la pelle. La RHS consiglia di pulire gli attrezzi, se si può, dopo ogni uso.\n\nGiardini e aree verdi da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Cleaning hand tools».",
+   "ig": "Consigli da professionisti n. 132: prima dell'inverno conviene sistemare gli attrezzi da giardino: puliti e asciutti durano di più e tagliano meglio.\n\n1. Togli la terra con una spazzola dura; se sono molto infangati, sciacquali prima con il tubo. La linfa secca sulle lame si toglie con una paglietta.\n2. Sulle lame usate per potare passa un disinfettante, lascialo agire 15-20 minuti e poi asciuga.\n3. Asciuga tutto con un panno: il legno dei manici non si gonfia e il metallo non arrugginisce. Poi un velo di olio sulle parti in metallo.\n4. Riponi gli attrezzi in un posto pulito e asciutto.\n\nPer l'olio e la paglietta metti i guanti: possono irritare la pelle. La RHS consiglia di pulire gli attrezzi, se si può, dopo ogni uso.\n\nGiardini e aree verdi da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Cleaning hand tools».\n\n#giardinaggio #attrezzi #inverno #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Cesoie, vanghe, rastrelli e seghetti puliti **durano di più** e lavorano meglio. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura, nella scheda sulla pulizia degli attrezzi a mano.\n\n## Pulire\n\n- Togli la terra con una **spazzola dura**; se gli attrezzi sono molto infangati, sciacquali prima con il tubo.\n- La **linfa secca** sulle lame si toglie con una **paglietta** di nylon o di lana d'acciaio.\n- La RHS consiglia di pulire gli attrezzi, se si può, **dopo ogni uso**.\n\n## Disinfettare le lame\n\nSulle lame usate per potare passa un **disinfettante**, lascialo agire **15-20 minuti** e poi asciuga: si riduce il rischio di portare malattie da una pianta all'altra.\n\n## Asciugare e oliare\n\n- **Asciuga** con un panno: il legno dei manici non assorbe acqua e non si gonfia, il metallo non arrugginisce.\n- Passa un **velo di olio** sulle parti in metallo. Anche l'acciaio inox ogni tanto ne ha bisogno.\n- Per l'olio e la paglietta metti i **guanti**: possono irritare la pelle.\n\n## Riporre\n\nIn un posto **pulito e asciutto**, con una spazzola e un panno a portata di mano.\n\n## Ci pensiamo noi\n\nGiardini, siepi e aree verdi li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), con attrezzature nostre, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Cleaning hand tools](https://www.rhs.org.uk/garden-jobs/cleaning-tools).\n"
+  },
+  {
+   "data": "2027-11-08",
+   "ora": "09:00",
+   "titolo": "Portierato: una persona all'ingresso",
+   "descrizione": "Portierato non armato per condomini, uffici ed enti a Roma e nei Castelli Romani: accoglienza, posta, controllo accessi, centralino e chiavi, per fasce orarie.",
+   "pagina_sito": "/servizi/portierato/",
+   "immagine": "https://www.cooprimavera.com/social/2027-11-08-portierato-una-persona-all-ingresso.jpg",
+   "file": "2027-11-08-portierato-una-persona-all-ingresso.jpg",
+   "alt": "Foto: il bancone di una reception in legno chiaro davanti a una parete di armadietti bianchi, nell'ingresso vuoto di un ufficio moderno. In alto «Portierato». Su una fascia scura il titolo «Portierato: una persona all'ingresso» e sotto «Condomini, uffici ed enti». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "foto",
+    "tema": "Portierato",
+    "titolo": "Portierato: una persona all'ingresso",
+    "sotto": "Condomini, uffici ed enti",
+    "foto": "social/grafiche/foto/pexels-36631639-reception.jpg",
+    "fonte_foto": "Pexels, foto 36631639 di DOAN THANH BINH (licenza Pexels)"
+   },
+   "fb": "All'ingresso di un condominio, di un ufficio o di un ente serve qualcuno che accolga, risponda e sappia chi entra.\n\nIl nostro servizio di portierato comprende accoglienza e informazioni, posta e consegne, controllo degli accessi con pass e badge, centralino, custodia delle chiavi, monitoraggio delle telecamere e, su richiesta, ronde. È un presidio non armato: per la vigilanza armata serve un istituto autorizzato, con cui possiamo lavorare in coordinamento.\n\nIl servizio si organizza per fasce orarie, giorni e stagioni, di giorno e di notte, con le sostituzioni a carico della cooperativa. Lavoriamo a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/portierato",
+   "ig": "Portierato per condomini, uffici ed enti: accoglienza, posta, controllo accessi, centralino e chiavi, di giorno e di notte. Telefono e WhatsApp 06 63 46 70, link in bio.\n\n#portierato #condominio #uffici #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani"
+  },
+  {
+   "data": "2027-11-11",
+   "ora": "09:00",
+   "titolo": "Meli e peri: potali d'inverno",
+   "titolo_seo": "Potatura invernale di meli e peri: quando e quanto tagliare | Cooprimavera",
+   "descrizione": "Meli e peri si potano da novembre a inizio marzo, a foglie cadute: prima i rami secchi, malati e incrociati, poi al massimo il 10-20% della chioma. Indicazioni RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-11-11-meli-e-peri-potali-d-inverno.jpg",
+   "file": "2027-11-11-meli-e-peri-potali-d-inverno.jpg",
+   "alt": "Foto: il ramo spoglio di un melo d'inverno, con una sola mela rossa rimasta attaccata, un po' coperta di neve, su un cielo chiaro. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 133. Titolo: «Meli e peri: potali d'inverno». Quattro punti numerati: 1. Da novembre a inizio marzo. 2. Prima secchi e malati. 3. Via i rami che si incrociano. 4. Al massimo il 10-20%. In fondo «Alberi da potare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "133",
+    "titolo": "Meli e peri: potali d'inverno",
+    "righe": [
+     "Da novembre a inizio marzo",
+     "Prima secchi e malati",
+     "Via i rami che si incrociano",
+     "Al massimo il 10-20%"
+    ],
+    "chiusa": "Alberi da potare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-10636002-melo-inverno.jpg",
+    "fuoco": "center 68%",
+    "fonte_foto": "Pexels, foto 10636002 di MM Fotovideo (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 133: meli e peri si potano d'inverno, quando l'albero riposa.\n\n1. Il periodo va dalla caduta delle foglie alla ripresa: di solito da novembre a inizio marzo.\n2. Si comincia dai rami secchi, malati o rotti.\n3. Poi si tolgono i rami che si incrociano e si sfregano: la chioma resta aperta al centro, a forma di calice.\n4. Ogni anno si toglie circa il 10-20% della chioma, non di più: una potatura troppo forte fa crescere molti rami dritti e vigorosi, i succhioni.\n\nLame affilate, guanti, occhiali e una scala stabile. Susini e ciliegi sono diversi: la RHS indica di potarli a inizio primavera o d'estate.\n\nAlberi da frutto e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Apples and pears: winter pruning».",
+   "ig": "Consigli da professionisti n. 133: meli e peri si potano d'inverno, quando l'albero riposa.\n\n1. Il periodo va dalla caduta delle foglie alla ripresa: di solito da novembre a inizio marzo.\n2. Si comincia dai rami secchi, malati o rotti.\n3. Poi si tolgono i rami che si incrociano e si sfregano: la chioma resta aperta al centro, a forma di calice.\n4. Ogni anno si toglie circa il 10-20% della chioma, non di più: una potatura troppo forte fa crescere molti rami dritti e vigorosi, i succhioni.\n\nLame affilate, guanti, occhiali e una scala stabile. Susini e ciliegi sono diversi: la RHS indica di potarli a inizio primavera o d'estate.\n\nAlberi da frutto da potare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Apples and pears: winter pruning».\n\n#potatura #alberidafrutto #inverno #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "**Meli e peri** coltivati ad alberello libero si potano **ogni inverno**: restano produttivi e non crescono troppo. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Quando\n\nDalla **caduta delle foglie** alla **ripresa vegetativa**: di solito **da novembre a inizio marzo**, mentre l'albero è a riposo.\n\n## Come\n\n1. Prima si tolgono i rami **secchi, malati o danneggiati**.\n2. Poi i rami che **si incrociano** e si sfregano.\n3. L'obiettivo è una chioma **aperta al centro**, a forma di **calice**, con i rami principali ben distanziati.\n\n## Quanto\n\nOgni inverno si toglie circa il **10-20% della chioma**. Una potatura più forte provoca una massa di rami dritti e vigorosi, i **succhioni**. Attenzione alle varietà che fruttificano in punta ai rami: con loro si poterebbe via gran parte dei frutti.\n\n## Attrezzi e sicurezza\n\nForbici, troncarami e seghetto, secondo lo spessore del ramo, con le **lame affilate**. Proteggi gli **occhi** e le **mani** e usa una **scala stabile**.\n\n## E susini e ciliegi?\n\nNon vanno potati d'inverno: la RHS indica di potare i susini **a inizio primavera o d'estate**, per evitare la malattia del piombo.\n\n## Ci pensiamo noi\n\nAlberi da frutto, siepi e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Apples and pears: winter pruning](https://www.rhs.org.uk/fruit/apples/winter-pruning).\n"
+  },
+  {
+   "data": "2027-11-15",
+   "ora": "09:00",
+   "titolo": "Uccelli d'inverno: la mangiatoia",
+   "titolo_seo": "Mangiatoie per uccelli d'inverno: cibo giusto e pulizia | Cooprimavera",
+   "descrizione": "Le indicazioni della LIPU: mangiatoia all'inizio dell'inverno, con il tetto o appesa, semi, girasole e frutta, niente pane né cibi salati, e sempre pulita.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-11-15-uccelli-d-inverno-la-mangiatoia.jpg",
+   "file": "2027-11-15-uccelli-d-inverno-la-mangiatoia.jpg",
+   "alt": "Foto: una cinciarella blu e gialla su una mangiatoia appesa a forma di ghianda, piena di arachidi. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 134. Titolo: «Uccelli d'inverno: la mangiatoia». Quattro punti numerati: 1. All'inizio dell'inverno. 2. Con il tetto o appesa. 3. Semi sì, pane e sale no. 4. Pulita, con cibo fresco. In fondo «Giardino da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "134",
+    "titolo": "Uccelli d'inverno: la mangiatoia",
+    "righe": [
+     "All'inizio dell'inverno",
+     "Con il tetto o appesa",
+     "Semi sì, pane e sale no",
+     "Pulita, con cibo fresco"
+    ],
+    "chiusa": "Giardino da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-37418410-cinciarella-mangiatoia.jpg",
+    "fuoco": "center 45%",
+    "fonte_foto": "Pexels, foto 37418410 di Erwin Bosman (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 134: d'inverno, quando mancano frutti e insetti, una mangiatoia aiuta gli uccelli del giardino.\n\n1. Il momento per sistemarla è l'inizio dell'inverno, quando arriva il freddo. Va in un posto tranquillo, un po' alta da terra e non lontana da cespugli dove gli uccelli possono ripararsi.\n2. Meglio con il tetto o del tipo da appendere: così non ci arrivano piccioni, cornacchie e gabbiani, che non hanno bisogno di essere nutriti.\n3. Vanno bene miscele di semi, girasole, miglio, fiocchi d'avena, noccioline non salate, frutta secca e frutta fresca a pezzetti. Il pane e i cibi salati no.\n4. Si riempie sempre con cibo fresco e si pulisce spesso, togliendo gli avanzi che si deteriorano.\n\nSe gli uccelli non arrivano, prova a spostarla in un posto meno esposto e meno disturbato. Una vaschetta d'acqua pulita, profonda al massimo 7 cm, completa il giardino.\n\nGiardini e aree verdi da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: LIPU (Lega italiana protezione uccelli), «Il giardino segreto. Piccola guida al birdgarden».",
+   "ig": "Consigli da professionisti n. 134: d'inverno, quando mancano frutti e insetti, una mangiatoia aiuta gli uccelli del giardino.\n\n1. Il momento per sistemarla è l'inizio dell'inverno, quando arriva il freddo. Va in un posto tranquillo, un po' alta da terra e non lontana da cespugli dove gli uccelli possono ripararsi.\n2. Meglio con il tetto o del tipo da appendere: così non ci arrivano piccioni, cornacchie e gabbiani, che non hanno bisogno di essere nutriti.\n3. Vanno bene miscele di semi, girasole, miglio, fiocchi d'avena, noccioline non salate, frutta secca e frutta fresca a pezzetti. Il pane e i cibi salati no.\n4. Si riempie sempre con cibo fresco e si pulisce spesso, togliendo gli avanzi che si deteriorano.\n\nSe gli uccelli non arrivano, prova a spostarla in un posto meno esposto e meno disturbato. Una vaschetta d'acqua pulita, profonda al massimo 7 cm, completa il giardino.\n\nGiardini e aree verdi da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: LIPU (Lega italiana protezione uccelli), «Il giardino segreto. Piccola guida al birdgarden».\n\n#uccelli #birdgarden #inverno #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "D'inverno le piante non hanno frutti e gli insetti scarseggiano: una **mangiatoia** può aiutare molto gli uccelli del giardino. Le indicazioni sono della **LIPU**, la Lega italiana protezione uccelli, nella guida «Il giardino segreto».\n\n## Quando e dove\n\n- Il momento giusto è **l'inizio dell'inverno**, quando il freddo comincia a farsi sentire.\n- In un **posto tranquillo**, un po' **alta da terra**, così i predatori non ci arrivano.\n- **Non troppo lontana da arbusti** e siepi, dove gli uccelli possono rifugiarsi.\n\n## Quale mangiatoia\n\nMeglio quella **con il tetto** o quella **da appendere**: non ci arrivano piccioni, cornacchie e gabbiani, che non hanno bisogno di essere nutriti e disturbano gli uccelli piccoli.\n\n## Che cosa mettere\n\n- **Sì:** miscele di semi, semi di girasole e di miglio, fiocchi d'avena, noccioline **non salate**, frutta secca, pezzetti di frutta fresca.\n- **Con moderazione:** briciole di dolci, formaggio, riso cotto.\n- **No:** **pane** e **cibi salati**.\n\n## Pulizia\n\n- Si rifornisce **sempre con cibo fresco**, anche nei primi giorni, quando sembra che nessuno la usi.\n- Si tiene **pulita**, togliendo regolarmente gli avanzi che si possono deteriorare.\n- Se dopo un po' gli uccelli non arrivano, si prova un **posto diverso**, meno esposto e meno disturbato.\n\n## L'acqua\n\nUna **vaschetta** con i bordi che scendono dolcemente, profonda al massimo **7 cm** circa, sempre pulita.\n\n## Ci pensiamo noi\n\nSiepi, aiuole e aree verdi le curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- LIPU, [Il giardino segreto. Piccola guida al birdgarden](https://lipu.it/sites/default/files/2024-09/Il%20giardino%20segreto.%20Piccola%20guida%20al%20birdgarden.pdf) (PDF).\n"
+  },
+  {
+   "data": "2027-11-18",
+   "ora": "09:00",
+   "titolo": "Umidificatore: prima misura l'aria",
+   "titolo_seo": "Umidificatore d'inverno: quando serve e come usarlo | Cooprimavera",
+   "descrizione": "Prima di usare un umidificatore si misura l'umidità: in casa va bene fra il 30 e il 50%. Gli apparecchi a nebulizzazione sono sconsigliati. Indicazioni UFSP.",
+   "pagina_sito": "/servizi/sanificazioni/",
+   "immagine": "https://www.cooprimavera.com/social/2027-11-18-umidificatore-prima-misura-l-aria.jpg",
+   "file": "2027-11-18-umidificatore-prima-misura-l-aria.jpg",
+   "alt": "Foto: un termometro e un igrometro rotondi con la cornice dorata, appesi a una parete chiara. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 135. Titolo: «Umidificatore: prima misura l'aria». Quattro punti numerati: 1. Umidità giusta: 30-50%. 2. Prima misurala. 3. Niente nebulizzatori. 4. Serbatoio sempre pulito. In fondo «Ambienti da sanificare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "135",
+    "titolo": "Umidificatore: prima misura l'aria",
+    "righe": [
+     "Umidità giusta: 30-50%",
+     "Prima misurala",
+     "Niente nebulizzatori",
+     "Serbatoio sempre pulito"
+    ],
+    "chiusa": "Ambienti da sanificare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-3726313-igrometro.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 3726313 di Peter Klauss (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 135: d'inverno l'aria di casa sembra secca, ma prima di accendere un umidificatore conviene misurarla.\n\n1. In casa l'umidità giusta è fra il 30 e il 50%. A sensazione non si distingue: serve un igrometro.\n2. Troppa umidità è peggio: sopra il 50-60% per giorni si formano muffa e condensa e gli acari si moltiplicano.\n3. Gli apparecchi a nebulizzazione sono sconsigliati: l'acqua diventa terreno per i germi, che finiscono nell'aria. Meglio quelli a vapore o a evaporazione.\n4. Serbatoi ed evaporatori vanno puliti o sostituiti con regolarità.\n\nSpesso l'aria «secca» è aria troppo calda o polverosa: 20-21 gradi in casa, niente fumo e la polvere tolta spesso aiutano già.\n\nCase e uffici da sanificare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/sanificazioni\n\nFonti: UFSP (Ufficio federale della sanità pubblica, Svizzera), «Umidificatori dell'aria».",
+   "ig": "Consigli da professionisti n. 135: d'inverno l'aria di casa sembra secca, ma prima di accendere un umidificatore conviene misurarla.\n\n1. In casa l'umidità giusta è fra il 30 e il 50%. A sensazione non si distingue: serve un igrometro.\n2. Troppa umidità è peggio: sopra il 50-60% per giorni si formano muffa e condensa e gli acari si moltiplicano.\n3. Gli apparecchi a nebulizzazione sono sconsigliati: l'acqua diventa terreno per i germi, che finiscono nell'aria. Meglio quelli a vapore o a evaporazione.\n4. Serbatoi ed evaporatori vanno puliti o sostituiti con regolarità.\n\nSpesso l'aria «secca» è aria troppo calda o polverosa: 20-21 gradi in casa, niente fumo e la polvere tolta spesso aiutano già.\n\nAmbienti da sanificare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: UFSP (Ufficio federale della sanità pubblica, Svizzera), «Umidificatori dell'aria».\n\n#umidità #casa #inverno #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Con il riscaldamento acceso l'aria sembra **secca**, ma la sensazione inganna. Le indicazioni sono dell'**Ufficio federale della sanità pubblica** svizzero (UFSP), nella scheda informativa sugli umidificatori.\n\n## Prima misura\n\n- Per un clima di casa sano e gradevole l'umidità relativa va **fra il 30 e il 50%**.\n- A sensazione non si distingue il 30 dal 50%: serve un **igrometro**. Senza conoscere l'umidità vera, l'umidificatore non va comprato né acceso.\n\n## Troppa umidità fa più danni\n\n- Gli **acari** si moltiplicano sopra il **50%**; con il **45%** non si riproducono più.\n- Sopra il **50-60%** per giorni o settimane può formarsi **muffa** sulle pareti fredde e dietro i mobili.\n- Per l'UFSP è più sano un ambiente un po' secco che uno troppo umido.\n\n## Quale apparecchio\n\n- Gli apparecchi a **nebulizzazione** sono **sconsigliati**: l'acqua diventa terreno per i germi, che finiscono nell'aria. Quelli a **ultrasuoni** non eliminano i germi morti, che danno fastidio a chi soffre di allergie.\n- Gli apparecchi **a vapore** o **a evaporazione**, di regola, non spargono microbi.\n- **Serbatoi ed evaporatori** vanno **puliti o sostituiti** con regolarità.\n\n## Prima dell'umidificatore\n\n- Non scaldare troppo: **20-21 °C**.\n- Niente **fumo** in casa, poche candele e niente diffusori di profumi.\n- **Polvere** tolta spesso, con l'aspirapolvere e un panno umido.\n\n## Ci pensiamo noi\n\nPulizie di fondo e [sanificazioni](/servizi/sanificazioni/) di case, uffici e ambienti di lavoro, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- UFSP, [Umidificatori dell'aria](https://www.bag.admin.ch/it/umidificatori-dellaria) e [scheda informativa](https://www.bag.admin.ch/dam/it/sd-web/aQjAKFEbjJFj/merkblatt_luftbefeuchter.pdf) (PDF). Fonte estera.\n"
+  },
+  {
+   "data": "2027-11-22",
+   "ora": "09:00",
+   "titolo": "Ellebori: via le foglie vecchie",
+   "titolo_seo": "Ellebori: quando tagliare le foglie vecchie | Cooprimavera",
+   "descrizione": "Agli ellebori ibridi si tagliano le foglie dell'anno prima alla base, da novembre a fine inverno: i fiori si vedono meglio e si limita la maculatura fogliare.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-11-22-ellebori-via-le-foglie-vecchie.jpg",
+   "file": "2027-11-22-ellebori-via-le-foglie-vecchie.jpg",
+   "alt": "Foto: fiori di elleboro verde chiaro, a forma di coppa, fra foglie verdi lucide. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 136. Titolo: «Ellebori: via le foglie vecchie». Quattro punti numerati: 1. Foglie vecchie tagliate alla base. 2. Da novembre a fine inverno. 3. Meno macchie sulle foglie. 4. Pacciamatura in autunno. In fondo «Aiuole da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "136",
+    "titolo": "Ellebori: via le foglie vecchie",
+    "righe": [
+     "Foglie vecchie tagliate alla base",
+     "Da novembre a fine inverno",
+     "Meno macchie sulle foglie",
+     "Pacciamatura in autunno"
+    ],
+    "chiusa": "Aiuole da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-20566337-ellebori.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 20566337 di Dagmara Dombrovska (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 136: gli ellebori fioriscono d'inverno, quando il giardino è quasi spoglio. Un taglio fatto ora li aiuta.\n\n1. Negli ellebori ibridi, quelli senza fusto, le foglie dell'anno prima si tagliano alla base.\n2. Novembre è il momento migliore, ma si può fare fino alla fine dell'inverno o all'inizio della primavera.\n3. Così i fiori si vedono meglio e la maculatura, una malattia delle foglie, non passa l'inverno sulle foglie vecchie e non arriva ai fiori.\n4. In autunno una pacciamatura di almeno 5 cm, lasciando libera la base della pianta.\n\nLe specie con il fusto, come l'elleboro di Corsica, sono diverse: prima della fioritura si tolgono solo le foglie malate.\n\nAiuole e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «How to grow hellebores» e «Looking after hellebores: seasonal tips»; «Hellebore leaf spot».",
+   "ig": "Consigli da professionisti n. 136: gli ellebori fioriscono d'inverno, quando il giardino è quasi spoglio. Un taglio fatto ora li aiuta.\n\n1. Negli ellebori ibridi, quelli senza fusto, le foglie dell'anno prima si tagliano alla base.\n2. Novembre è il momento migliore, ma si può fare fino alla fine dell'inverno o all'inizio della primavera.\n3. Così i fiori si vedono meglio e la maculatura, una malattia delle foglie, non passa l'inverno sulle foglie vecchie e non arriva ai fiori.\n4. In autunno una pacciamatura di almeno 5 cm, lasciando libera la base della pianta.\n\nLe specie con il fusto, come l'elleboro di Corsica, sono diverse: prima della fioritura si tolgono solo le foglie malate.\n\nAiuole e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «How to grow hellebores» e «Looking after hellebores: seasonal tips»; «Hellebore leaf spot».\n\n#ellebori #giardino #inverno #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Gli **ellebori** fioriscono in pieno inverno. Per vederli al meglio, e per tenerli sani, conviene tagliare le foglie vecchie. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Gli ellebori ibridi\n\nNegli **ellebori ibridi** (*Helleborus × hybridus*), quelli **senza fusto**, le foglie dell'anno prima si tagliano **alla base**.\n\n- Per l'articolo della RHS sulle cure di stagione **novembre è il momento migliore**, ma non è tardi anche dopo.\n- La guida della RHS indica la **fine dell'inverno o l'inizio della primavera**, comunque **prima della fioritura**.\n\n## Perché\n\n- I **fiori**, che pendono verso il basso, **si vedono meglio**.\n- La **maculatura fogliare**, una malattia fungina, non passa l'inverno sulle foglie vecchie e non arriva ai fiori.\n- Le foglie con le macchie si tolgono appena si vedono; la RHS sconsiglia i fungicidi.\n\n## Gli ellebori con il fusto\n\nNelle specie che fioriscono sugli stessi fusti delle foglie, come l'**elleboro di Corsica** (*H. argutifolius*), prima della fioritura si tolgono **solo le foglie malate**.\n\n## Pacciamatura\n\nDa fine autunno a fine inverno, uno strato di **almeno 5 cm** di pacciamatura, lasciando **libera la base** della pianta perché non marcisca.\n\n## Ci pensiamo noi\n\nAiuole, bordure e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [How to grow hellebores](https://www.rhs.org.uk/plants/hellebore/growing-guide).\n- RHS, [Looking after hellebores: seasonal tips](https://www.rhs.org.uk/plants/looking-after-hellebores).\n- RHS, [Hellebore leaf spot](https://www.rhs.org.uk/disease/hellebore-leaf-spot).\n"
+  },
+  {
+   "data": "2027-11-25",
+   "ora": "09:00",
+   "titolo": "Lavastoviglie dell'ufficio: il filtro",
+   "titolo_seo": "Lavastoviglie: come pulire filtro, ugelli e guarnizioni | Cooprimavera",
+   "descrizione": "La lavastoviglie lava bene se il filtro è pulito: risciacquo dopo ogni lavaggio, ugelli liberi, guarnizioni con un panno umido, detergente apposito ogni 6 settimane.",
+   "pagina_sito": "/servizi/pulizie-uffici/",
+   "immagine": "https://www.cooprimavera.com/social/2027-11-25-lavastoviglie-dell-ufficio-il-filtro.jpg",
+   "file": "2027-11-25-lavastoviglie-dell-ufficio-il-filtro.jpg",
+   "alt": "Foto: una lavastoviglie in acciaio, aperta e vuota, con i cestelli estratti, in una cucina moderna. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 137. Titolo: «Lavastoviglie dell'ufficio: il filtro». Quattro punti numerati: 1. Filtro pulito dopo ogni lavaggio. 2. Ugelli liberi. 3. Guarnizioni con un panno umido. 4. Detergente apposito ogni 6 settimane. In fondo «Cucina dell'ufficio da pulire? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "137",
+    "titolo": "Lavastoviglie dell'ufficio: il filtro",
+    "righe": [
+     "Filtro pulito dopo ogni lavaggio",
+     "Ugelli liberi",
+     "Guarnizioni con un panno umido",
+     "Detergente apposito ogni 6 settimane"
+    ],
+    "chiusa": "Cucina dell'ufficio da pulire? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-3829549-lavastoviglie.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 3829549 di Castorly Stock (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 137: nella cucina dell'ufficio la lavastoviglie lavora tanto. Se il filtro è sporco, piatti e tazze escono meno puliti.\n\n1. Il filtro va pulito dopo ogni lavaggio: si toglie e si sciacqua sotto l'acqua del rubinetto. Se è molto sporco, un po' di sapone diluito e uno spazzolino morbido.\n2. Controlla che i bracci che spruzzano l'acqua siano puliti; i fori ostruiti si liberano con uno stuzzicadenti.\n3. Guarnizioni e bordo della porta si puliscono con un panno umido, con acqua e sapone se serve.\n4. Ogni 6 settimane, al massimo ogni 3 mesi, un lavaggio a vuoto con il detergente apposito per la pulizia della macchina.\n\nSono le indicazioni di un produttore: per il tuo modello vale il manuale d'uso.\n\nUffici con cucina o angolo ristoro? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-uffici\n\nFonti: Bosch Elettrodomestici, «Come pulire la lavastoviglie» e «Come pulire il filtro della lavastoviglie».",
+   "ig": "Consigli da professionisti n. 137: nella cucina dell'ufficio la lavastoviglie lavora tanto. Se il filtro è sporco, piatti e tazze escono meno puliti.\n\n1. Il filtro va pulito dopo ogni lavaggio: si toglie e si sciacqua sotto l'acqua del rubinetto. Se è molto sporco, un po' di sapone diluito e uno spazzolino morbido.\n2. Controlla che i bracci che spruzzano l'acqua siano puliti; i fori ostruiti si liberano con uno stuzzicadenti.\n3. Guarnizioni e bordo della porta si puliscono con un panno umido, con acqua e sapone se serve.\n4. Ogni 6 settimane, al massimo ogni 3 mesi, un lavaggio a vuoto con il detergente apposito per la pulizia della macchina.\n\nSono le indicazioni di un produttore: per il tuo modello vale il manuale d'uso.\n\nUffici con cucina o angolo ristoro? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Bosch Elettrodomestici, «Come pulire la lavastoviglie» e «Come pulire il filtro della lavastoviglie».\n\n#lavastoviglie #ufficio #pulizie #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Nella cucina dell'ufficio la **lavastoviglie** gira anche più volte al giorno. Se il filtro è intasato, piatti e tazze escono meno puliti. Le indicazioni sono delle pagine di assistenza di **Bosch Elettrodomestici**; per il tuo apparecchio vale sempre il **manuale d'uso**.\n\n## Il filtro\n\n- Va pulito **dopo ogni lavaggio**.\n- Si toglie e si **sciacqua sotto l'acqua del rubinetto**.\n- Se è molto sporco, un po' di **sapone diluito** e uno **spazzolino morbido**.\n\n## Bracci e ugelli\n\nControlla che i **bracci** che spruzzano l'acqua siano puliti. I **fori ostruiti** si liberano con uno **stuzzicadenti**.\n\n## Guarnizioni e porta\n\nSi puliscono con un **panno umido**, con acqua e sapone se serve.\n\n## La pulizia della macchina\n\nOgni **6 settimane**, al massimo ogni **3 mesi**, un ciclo con un **detergente apposito** per la pulizia della lavastoviglie.\n\n## Ci pensiamo noi\n\nCucine, angoli ristoro e uffici li puliamo con il servizio di [pulizie per uffici](/servizi/pulizie-uffici/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- Bosch Elettrodomestici, [Come pulire la lavastoviglie](https://www.bosch-home.com/it/assistenza/servizio-assistenza/come-pulire-la-lavastoviglie).\n- Bosch Elettrodomestici, [Come pulire il filtro della lavastoviglie](https://www.bosch-home.com/it/assistenza/servizio-assistenza/pulizia-del-filtro-della-lavastoviglie).\n"
+  },
+  {
+   "data": "2027-11-29",
+   "ora": "09:00",
+   "titolo": "Stella di Natale: caldo e poca acqua",
+   "titolo_seo": "Stella di Natale: come farla durare per tutte le feste | Cooprimavera",
+   "descrizione": "La stella di Natale vuole almeno 13-16 °C, tanta luce ma non il sole diretto, poca acqua e niente correnti d'aria. Il lattice irrita pelle e occhi. Indicazioni RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-11-29-stella-di-natale-caldo-e-poca-acqua.jpg",
+   "file": "2027-11-29-stella-di-natale-caldo-e-poca-acqua.jpg",
+   "alt": "Foto: molte stelle di Natale rosse viste da vicino, con le brattee rosse e i piccoli fiori gialli al centro. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 138. Titolo: «Stella di Natale: caldo e poca acqua». Quattro punti numerati: 1. Almeno 13-16 gradi. 2. Luce sì, sole diretto no. 3. Poca acqua. 4. Niente spifferi e termosifoni. In fondo «Piante da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "138",
+    "titolo": "Stella di Natale: caldo e poca acqua",
+    "righe": [
+     "Almeno 13-16 gradi",
+     "Luce sì, sole diretto no",
+     "Poca acqua",
+     "Niente spifferi e termosifoni"
+    ],
+    "chiusa": "Piante da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-14766983-stelle-di-natale.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 14766983 di David Levinson (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 138: la stella di Natale soffre il freddo e l'acqua in più. Con poche attenzioni dura per tutte le feste.\n\n1. Vuole almeno 13-16 gradi: col freddo perde foglie e brattee. Quando la compri, falla incartare per il viaggio fino a casa.\n2. Tanta luce, ma non il sole diretto.\n3. Annaffia poco: l'acqua in più la rovina.\n4. Lontano da spifferi, ingressi e stanze fredde, e non sul davanzale sopra il termosifone, che la secca.\n\nIl lattice bianco che esce dai fusti irrita pelle e occhi: evita di toccarlo. Dopo la fioritura si rinvasa in primavera, oppure si butta.\n\nPiante, terrazzi e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «How to grow poinsettias».",
+   "ig": "Consigli da professionisti n. 138: la stella di Natale soffre il freddo e l'acqua in più. Con poche attenzioni dura per tutte le feste.\n\n1. Vuole almeno 13-16 gradi: col freddo perde foglie e brattee. Quando la compri, falla incartare per il viaggio fino a casa.\n2. Tanta luce, ma non il sole diretto.\n3. Annaffia poco: l'acqua in più la rovina.\n4. Lontano da spifferi, ingressi e stanze fredde, e non sul davanzale sopra il termosifone, che la secca.\n\nIl lattice bianco che esce dai fusti irrita pelle e occhi: evita di toccarlo. Dopo la fioritura si rinvasa in primavera, oppure si butta.\n\nPiante e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «How to grow poinsettias».\n\n#stelladiNatale #piante #Natale #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "La **stella di Natale** (*Euphorbia pulcherrima*) è la pianta delle feste, ma soffre il **freddo** e l'**acqua in più**. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Temperatura\n\n- Vuole **almeno 13-16 °C**: col freddo perde foglie e brattee.\n- Quando la compri, chiedi di **incartarla** per tenerla al caldo durante il viaggio fino a casa.\n\n## Luce\n\nTanta **luce**, ma **non il sole diretto**.\n\n## Acqua\n\nSi annaffia **poco**: l'acqua in più può rovinarla.\n\n## Dove non metterla\n\n- Vicino a **camini con spifferi** e nelle stanze non riscaldate, come gli ingressi e le verande.\n- Sul **davanzale sopra il termosifone**: il calore la secca.\n\n## Attenzione al lattice\n\nIl **lattice bianco** che esce dai fusti può **irritare pelle e occhi**: evita di toccarlo.\n\n## Dopo le feste\n\nSi **rinvasa in primavera** oppure, quando ha perso il colore, si butta.\n\n## Ci pensiamo noi\n\nPiante, terrazzi e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [How to grow poinsettias](https://www.rhs.org.uk/plants/euphorbia/poinsettia/growing-guide).\n"
+  },
+  {
+   "data": "2027-12-02",
+   "ora": "09:00",
+   "titolo": "Prima delle feste, pulizie di fondo",
+   "descrizione": "Pulizie di fondo prima delle feste per condomini, uffici e negozi a Roma e nei Castelli Romani: vetri, androni, ascensori, bagni. Sopralluogo gratuito.",
+   "pagina_sito": "/servizi/pulizie-professionali/",
+   "immagine": "https://www.cooprimavera.com/social/2027-12-02-prima-delle-feste-pulizie-di-fondo.jpg",
+   "file": "2027-12-02-prima-delle-feste-pulizie-di-fondo.jpg",
+   "alt": "Foto: un androne vuoto con il pavimento di marmo lucido, un vaso di fiori rossi, una panca, uno specchio, un lampadario e piante sul fondo. In alto «Pulizie». Su una fascia scura il titolo «Prima delle feste, pulizie di fondo» e sotto «Condomini, uffici e negozi». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "foto",
+    "tema": "Pulizie",
+    "titolo": "Prima delle feste, pulizie di fondo",
+    "sotto": "Condomini, uffici e negozi",
+    "foto": "social/grafiche/foto/pexels-7412599-androne.jpg",
+    "fonte_foto": "Pexels, foto 7412599 di Gustavo Galeano Maz (licenza Pexels)"
+   },
+   "fb": "Dicembre è il mese degli ospiti: clienti in negozio, colleghi alla festa dell'ufficio, parenti che salgono le scale del condominio.\n\nPrima delle feste facciamo le pulizie che durante l'anno restano indietro: vetri e infissi, androni, ascensori e corrimano, pavimenti, uffici e sale riunioni, bagni e angoli ristoro. Per i condomini e gli uffici che seguiamo già, possiamo aggiungere un intervento straordinario al calendario di sempre.\n\nMeglio fissare la data adesso, prima della settimana di Natale. Lavoriamo a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo e preventivo gratuiti: telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-professionali",
+   "ig": "Prima delle feste: vetri, androni, ascensori, uffici e bagni puliti a fondo per condomini, uffici e negozi. Telefono e WhatsApp 06 63 46 70, link in bio.\n\n#pulizie #condominio #uffici #Natale #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani"
+  },
+  {
+   "data": "2027-12-06",
+   "ora": "09:00",
+   "titolo": "Albero di Natale vero: acqua ogni giorno",
+   "titolo_seo": "Albero di Natale vero: come farlo durare e dopo le feste | Cooprimavera",
+   "descrizione": "L'albero di Natale tagliato dura circa quattro settimane: base segata di 2,5 cm, supporto con l'acqua controllato ogni giorno, lontano da termosifoni. Indicazioni RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-12-06-albero-di-natale-vero-acqua-ogni-giorno.jpg",
+   "file": "2027-12-06-albero-di-natale-vero-acqua-ogni-giorno.jpg",
+   "alt": "Foto: abeti appena tagliati in vendita in un piazzale all'aperto, sotto fili di lampadine e un cielo azzurro. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 139. Titolo: «Albero di Natale vero: acqua ogni giorno». Quattro punti numerati: 1. Base segata di 2,5 cm. 2. Supporto con l'acqua. 3. Controllo ogni giorno. 4. Lontano da termosifoni e camino. In fondo «Giardino da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "139",
+    "titolo": "Albero di Natale vero: acqua ogni giorno",
+    "righe": [
+     "Base segata di 2,5 cm",
+     "Supporto con l'acqua",
+     "Controllo ogni giorno",
+     "Lontano da termosifoni e camino"
+    ],
+    "chiusa": "Giardino da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-35181616-alberi-di-natale.jpg",
+    "fuoco": "center 55%",
+    "fonte_foto": "Pexels, foto 35181616 di Robert So (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 139: un albero di Natale vero, tagliato, dura circa quattro settimane, se lo si tratta bene.\n\n1. Appena a casa, sega 2,5 cm dalla base del tronco.\n2. Mettilo in un supporto con una riserva d'acqua.\n3. Controlla l'acqua ogni giorno e rabbocca quando cala.\n4. Tienilo lontano da camino e termosifoni: col caldo perde umidità e aghi.\n\nUn albero in vaso sta in casa il meno possibile, al massimo 12 giorni, in una stanza fresca; dopo le feste si pianta in giardino. Quello tagliato si porta alla raccolta del tuo Comune.\n\nGiardini e aree verdi da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Christmas trees: types and care».",
+   "ig": "Consigli da professionisti n. 139: un albero di Natale vero, tagliato, dura circa quattro settimane, se lo si tratta bene.\n\n1. Appena a casa, sega 2,5 cm dalla base del tronco.\n2. Mettilo in un supporto con una riserva d'acqua.\n3. Controlla l'acqua ogni giorno e rabbocca quando cala.\n4. Tienilo lontano da camino e termosifoni: col caldo perde umidità e aghi.\n\nUn albero in vaso sta in casa il meno possibile, al massimo 12 giorni, in una stanza fresca; dopo le feste si pianta in giardino. Quello tagliato si porta alla raccolta del tuo Comune.\n\nGiardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Christmas trees: types and care».\n\n#alberodiNatale #Natale #giardino #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Un **albero di Natale vero** è una pianta viva: dopo il taglio si deteriora piano piano. Con qualche attenzione dura **circa quattro settimane**. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## L'albero tagliato\n\n- Appena a casa, **sega 2,5 cm** dalla base del tronco.\n- Mettilo in un **supporto con una riserva d'acqua**.\n- **Controlla l'acqua ogni giorno** e rabbocca quando il livello cala.\n- Tienilo **lontano da camino e termosifoni**: col caldo perde umidità e aghi.\n\n## L'albero in vaso\n\n- Portalo in casa **il più tardi possibile**: la RHS indica il fine settimana prima di Natale.\n- Tienilo in una **stanza fresca** e **non più di 12 giorni**; se soffre, riportalo fuori.\n- Dopo le feste si **pianta in giardino**, oppure si tiene in vaso e si rinvasa in uno più grande ogni anno.\n\n## Dopo le feste\n\nL'albero tagliato si **trincia** o si porta alla **raccolta del Comune**, che lo trasforma in pacciamatura o compost. Date e modi li trovi sul sito del tuo Comune o del gestore dei rifiuti.\n\n## Ci pensiamo noi\n\nGiardini, siepi e aree verdi li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Christmas trees: types and care](https://www.rhs.org.uk/plants/types/trees/christmas-trees).\n"
+  },
+  {
+   "data": "2027-12-09",
+   "ora": "09:00",
+   "titolo": "Lavora con noi nel 2028",
+   "descrizione": "Cooprimavera raccoglie candidature per addette e addetti alle pulizie e per giardinieri a Roma e nei Castelli Romani: candidatura online in circa cinque minuti.",
+   "pagina_sito": "/lavora-con-noi/",
+   "immagine": "https://www.cooprimavera.com/social/2027-12-09-lavora-con-noi-nel-2028.jpg",
+   "file": "2027-12-09-lavora-con-noi-nel-2028.jpg",
+   "alt": "Su fondo chiaro, in alto «Lavora con noi». Titolo: «Lavora con noi nel 2028». Elenco: Addette e addetti alle pulizie; Giardinieri; Patente B; Candidatura online in 5 minuti. Sotto, l'indirizzo cooprimavera.com/lavora-con-noi/. In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "testo",
+    "tema": "Lavora con noi",
+    "titolo": "Lavora con noi nel 2028",
+    "righe": [
+     "Addette e addetti alle pulizie",
+     "Giardinieri",
+     "Patente B",
+     "Candidatura online in 5 minuti"
+    ],
+    "foto": null,
+    "fonte_foto": null
+   },
+   "fb": "Si avvicina il 2028 e continuiamo a raccogliere candidature per addette e addetti alle pulizie e per giardinieri, per i lavori presso i nostri clienti a Roma e nei Castelli Romani.\n\nPer le pulizie servono la patente B, l'auto e la disponibilità a spostarsi da un lavoro all'altro; l'esperienza è gradita ma non indispensabile, perché la formazione iniziale la facciamo noi. Per i giardinieri chiediamo esperienza, la patente B e, se li hai, i patentini.\n\nLa candidatura si fa online e richiede circa cinque minuti. La legge una persona della cooperativa: se il profilo è in linea con le ricerche in corso, ti chiamiamo per un colloquio.\n\ncooprimavera.com/lavora-con-noi",
+   "ig": "Per il 2028 raccogliamo candidature per addette e addetti alle pulizie e per giardinieri, a Roma e nei Castelli Romani. Patente B. Candidatura online in circa cinque minuti: link in bio.\n\n#lavoro #offertedilavoro #pulizie #giardinieri #CastelliRomani"
+  },
+  {
+   "data": "2027-12-13",
+   "ora": "09:00",
+   "titolo": "Vite: si pota a inizio inverno",
+   "titolo_seo": "Potatura della vite: perché a inizio inverno | Cooprimavera",
+   "descrizione": "La vite si pota a fine novembre e a dicembre, a riposo completo, e si finisce entro metà inverno: più tardi i tagli perdono linfa. Indicazioni RHS per la vite in giardino.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-12-13-vite-si-pota-a-inizio-inverno.jpg",
+   "file": "2027-12-13-vite-si-pota-a-inizio-inverno.jpg",
+   "alt": "Foto: filari di vite spogli d'inverno, con i ceppi vecchi e contorti sopra l'erba. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 140. Titolo: «Vite: si pota a inizio inverno». Quattro punti numerati: 1. Fine novembre e dicembre. 2. Pianta a riposo completo. 3. Finire entro metà inverno. 4. Tagli tardivi: perdita di linfa. In fondo «Pergolati da potare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "140",
+    "titolo": "Vite: si pota a inizio inverno",
+    "righe": [
+     "Fine novembre e dicembre",
+     "Pianta a riposo completo",
+     "Finire entro metà inverno",
+     "Tagli tardivi: perdita di linfa"
+    ],
+    "chiusa": "Pergolati da potare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-30755942-vigna-inverno.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 30755942 di Liv Kao (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 140: la vite del pergolato o del giardino si pota a inizio inverno, quando è a riposo completo.\n\n1. Il periodo principale è la fine di novembre e dicembre.\n2. La vite deve essere a riposo completo, senza foglie.\n3. Si finisce entro metà inverno, anche i tagli grossi sul legno vecchio.\n4. Con le potature tardive, da gennaio in poi, i tagli perdono linfa e la pianta si indebolisce. Una volta iniziato, non c'è modo di fermarlo: smette da solo quando la vite riparte.\n\nDove le gelate di primavera sono frequenti, la RHS indica che si può rimandare la potatura a marzo o inizio aprile, così le gemme si aprono più tardi; i tagli grossi sul legno vecchio restano comunque entro metà inverno.\n\nPergolati, viti e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Grapes: pruning and training».",
+   "ig": "Consigli da professionisti n. 140: la vite del pergolato o del giardino si pota a inizio inverno, quando è a riposo completo.\n\n1. Il periodo principale è la fine di novembre e dicembre.\n2. La vite deve essere a riposo completo, senza foglie.\n3. Si finisce entro metà inverno, anche i tagli grossi sul legno vecchio.\n4. Con le potature tardive, da gennaio in poi, i tagli perdono linfa e la pianta si indebolisce. Una volta iniziato, non c'è modo di fermarlo: smette da solo quando la vite riparte.\n\nDove le gelate di primavera sono frequenti, la RHS indica che si può rimandare la potatura a marzo o inizio aprile, così le gemme si aprono più tardi; i tagli grossi sul legno vecchio restano comunque entro metà inverno.\n\nPergolati e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Grapes: pruning and training».\n\n#vite #potatura #pergolato #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "La **vite** del pergolato o del giardino si pota **d'inverno**, ma non in qualunque giorno. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura, per la vite coltivata all'aperto.\n\n## Quando\n\n- Il periodo principale è **inizio inverno**: **fine novembre e dicembre**, quando la vite è a **riposo completo**.\n- Negli anni successivi si finisce **entro metà inverno**.\n\n## Perché non più tardi\n\nCon le potature tardive, da **gennaio** in poi, quando la linfa comincia a salire, i tagli **perdono linfa** e la pianta può indebolirsi. Una volta iniziato, **non si può fermare**: smette da solo quando la vite riprende a crescere.\n\n## Dove gela in primavera\n\nNei posti con **gelate primaverili** frequenti si può rimandare la potatura a **marzo o inizio aprile**, così le gemme si aprono più tardi e i germogli rischiano meno. I **tagli grossi sul legno vecchio** si fanno comunque a riposo completo, entro metà inverno.\n\n## Ci pensiamo noi\n\nPergolati, alberi da frutto e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Grapes: pruning and training](https://www.rhs.org.uk/fruit/grapes/pruning-training).\n"
+  },
+  {
+   "data": "2027-12-16",
+   "ora": "09:00",
+   "titolo": "Neve sui rami: scuotila subito",
+   "titolo_seo": "Neve su siepi e alberi: come evitare rami rotti | Cooprimavera",
+   "descrizione": "La neve che si accumula su siepi, conifere e alberi spezza i rami: va scossa appena comincia ad accumularsi, e le siepi più strette in cima ne trattengono meno. Indicazioni RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-12-16-neve-sui-rami-scuotila-subito.jpg",
+   "file": "2027-12-16-neve-sui-rami-scuotila-subito.jpg",
+   "alt": "Foto: una siepe fitta di sempreverdi coperta di neve fresca, accanto a un vialetto innevato. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 141. Titolo: «Neve sui rami: scuotila subito». Quattro punti numerati: 1. Scuoti la neve dai rami. 2. Appena si accumula. 3. Conifere e rampicanti per primi. 4. Siepi più strette in cima. In fondo «Siepi da sistemare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "141",
+    "titolo": "Neve sui rami: scuotila subito",
+    "righe": [
+     "Scuoti la neve dai rami",
+     "Appena si accumula",
+     "Conifere e rampicanti per primi",
+     "Siepi più strette in cima"
+    ],
+    "chiusa": "Siepi da sistemare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-10659561-siepe-neve.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 10659561 di chickenbunny (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 141: quando nevica, il peso della neve può aprire e spezzare i rami di siepi e alberi.\n\n1. Se la neve resta su una siepe o sulla chioma di un albero, i rami rischiano di rompersi.\n2. Scuotila via appena comincia ad accumularsi, e di nuovo se continua a nevicare.\n3. Le più delicate sono le conifere, i rampicanti e gli arbusti e gli alberi con i rami leggeri: una nevicata pesante li apre, li spezza e ne rovina la forma.\n4. Le siepi potate più strette in cima che alla base trattengono meno neve.\n\nLavora da terra, senza salire su scale o tetti coperti di neve o di ghiaccio.\n\nSiepi, alberi e giardini da sistemare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Preventing winter damage» e i lavori di dicembre su alberi e arbusti.",
+   "ig": "Consigli da professionisti n. 141: quando nevica, il peso della neve può aprire e spezzare i rami di siepi e alberi.\n\n1. Se la neve resta su una siepe o sulla chioma di un albero, i rami rischiano di rompersi.\n2. Scuotila via appena comincia ad accumularsi, e di nuovo se continua a nevicare.\n3. Le più delicate sono le conifere, i rampicanti e gli arbusti e gli alberi con i rami leggeri: una nevicata pesante li apre, li spezza e ne rovina la forma.\n4. Le siepi potate più strette in cima che alla base trattengono meno neve.\n\nLavora da terra, senza salire su scale o tetti coperti di neve o di ghiaccio.\n\nSiepi e giardini da sistemare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «Preventing winter damage» e i lavori di dicembre su alberi e arbusti.\n\n#neve #siepi #giardino #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Ai Castelli Romani la neve non arriva spesso, ma quando arriva può fare danni al giardino. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Il rischio\n\nSe la neve resta su una **siepe** o sulla **chioma di un albero**, i rami **rischiano di rompersi**. Una nevicata pesante può aprire i rami, spezzarli e rovinare la forma della pianta.\n\n## Che cosa fare\n\n- **Scuoti via la neve** appena comincia ad accumularsi sui rami.\n- Se continua a nevicare, ripeti.\n- Comincia da **conifere**, **rampicanti** e arbusti e alberi con i **rami leggeri**.\n\n## Per gli anni prossimi\n\nPota le siepi in modo che siano **più strette in cima** che alla base: trattengono meno neve.\n\n## La sicurezza prima\n\nLavora **da terra**: non salire su scale, tetti o muretti coperti di neve o di ghiaccio.\n\n## Ci pensiamo noi\n\nSiepi, alberi e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Preventing winter damage](https://www.rhs.org.uk/prevention-protection/preventing-winter-damage).\n- RHS, [December: trees and shrubs](https://rhs.org.uk/advice/in-month/december/trees-shrubs).\n"
+  },
+  {
+   "data": "2027-12-20",
+   "ora": "09:00",
+   "titolo": "Avanzi delle feste: in frigo presto",
+   "titolo_seo": "Avanzi di Natale e Capodanno: come conservarli senza rischi | Cooprimavera",
+   "descrizione": "Avanzi in frigo in contenitori chiusi e consumati entro 2-3 giorni, mai lasciati in tavola oltre 4 ore, creme oltre 2; affettati entro 2 giorni. Le regole dell'IZSVe.",
+   "pagina_sito": "/servizi/pulizie-uffici/",
+   "immagine": "https://www.cooprimavera.com/social/2027-12-20-avanzi-delle-feste-in-frigo-presto.jpg",
+   "file": "2027-12-20-avanzi-delle-feste-in-frigo-presto.jpg",
+   "alt": "Foto: una persona prende un barattolo dal frigorifero aperto, con contenitori di cibo sui ripiani. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 142. Titolo: «Avanzi delle feste: in frigo presto». Quattro punti numerati: 1. In tavola non oltre 4 ore. 2. Creme: non oltre 2 ore. 3. In frigo 2-3 giorni, chiusi. 4. Riscaldati fino al cuore. In fondo «Cucina da sistemare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "142",
+    "titolo": "Avanzi delle feste: in frigo presto",
+    "righe": [
+     "In tavola non oltre 4 ore",
+     "Creme: non oltre 2 ore",
+     "In frigo 2-3 giorni, chiusi",
+     "Riscaldati fino al cuore"
+    ],
+    "chiusa": "Cucina da sistemare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-5418583-frigo-contenitori.jpg",
+    "fuoco": "center 40%",
+    "fonte_foto": "Pexels, foto 5418583 di Polina Tankilevitch (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 142: fra pranzi, cene e la festa in ufficio, gli avanzi delle feste vanno conservati bene.\n\n1. Il cibo fresco o cotto rimasto in tavola più di 4 ore non si conserva: si butta.\n2. Tartine e dolci con creme e salse non stanno a temperatura ambiente più di 2 ore.\n3. Gli avanzi vanno in frigo in contenitori puliti e chiusi, sui ripiani alti, e si mangiano entro 2 o 3 giorni. Gli affettati entro 2.\n4. Prima di mangiarli, si riscaldano bene, fino al cuore.\n\nIl frigo non va riempito troppo: il freddo deve circolare. I piatti cotti in anticipo si raffreddano in fretta e poi vanno in frigo.\n\nCucine e angoli ristoro dell'ufficio? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-uffici\n\nFonti: IZSVe (Istituto Zooprofilattico Sperimentale delle Venezie), «Pranzi e cenoni, come evitare sprechi e rischi alimentari durante le festività», 24 dicembre 2024.",
+   "ig": "Consigli da professionisti n. 142: fra pranzi, cene e la festa in ufficio, gli avanzi delle feste vanno conservati bene.\n\n1. Il cibo fresco o cotto rimasto in tavola più di 4 ore non si conserva: si butta.\n2. Tartine e dolci con creme e salse non stanno a temperatura ambiente più di 2 ore.\n3. Gli avanzi vanno in frigo in contenitori puliti e chiusi, sui ripiani alti, e si mangiano entro 2 o 3 giorni. Gli affettati entro 2.\n4. Prima di mangiarli, si riscaldano bene, fino al cuore.\n\nIl frigo non va riempito troppo: il freddo deve circolare. I piatti cotti in anticipo si raffreddano in fretta e poi vanno in frigo.\n\nCucina dell'ufficio da sistemare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: IZSVe (Istituto Zooprofilattico Sperimentale delle Venezie), «Pranzi e cenoni, come evitare sprechi e rischi alimentari durante le festività», 24 dicembre 2024.\n\n#avanzi #feste #sicurezzaalimentare #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Fra la cena della vigilia, il pranzo di Natale, il cenone e la festa in ufficio, gli **avanzi** sono tanti. Le regole sono dell'**Istituto Zooprofilattico Sperimentale delle Venezie** (IZSVe), ente sanitario pubblico, nel decalogo per le feste del 24 dicembre 2024.\n\n## In tavola\n\n- Il cibo fresco o cotto rimasto a temperatura ambiente **più di 4 ore** non si conserva: si butta.\n- Tartine e dolci con **creme e salse** non stanno a temperatura ambiente **più di 2 ore**. Quelle fatte in casa con uova crude vanno in frigo e si mangiano in poche ore.\n\n## In frigo\n\n- Gli avanzi vanno in **contenitori puliti e chiusi**, sui **ripiani alti**, senza mescolare cibi diversi.\n- Si mangiano entro **2 o 3 giorni**; gli **affettati** entro **2 giorni**.\n- Il frigo **non va riempito troppo**: l'aria fredda deve circolare.\n- I piatti cotti in anticipo non restano tiepidi: si **raffreddano in fretta**, anche con la pentola sotto l'acqua fredda, e poi vanno in frigo.\n\n## Nel congelatore\n\n- Niente carta, cartone o vaschette di alluminio: **contenitori chiusi** adatti al congelatore.\n- Si scongela **in frigorifero**, o in acqua fredda in un contenitore chiuso.\n\n## Prima di mangiarli\n\nSi **riscaldano in modo uniforme**, **fino al cuore**.\n\n## Ci pensiamo noi\n\nCucine, angoli ristoro e uffici li puliamo con il servizio di [pulizie per uffici](/servizi/pulizie-uffici/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- IZSVe, [Pranzi e cenoni, come evitare sprechi e rischi alimentari durante le festività](https://izsvenezie.it/documenti/comunicazione/area-stampa/comunicati-stampa/2024/CS-21-2024-decalogo-festivita.pdf) (PDF), 24 dicembre 2024.\n"
+  },
+  {
+   "data": "2027-12-23",
+   "ora": "09:00",
+   "titolo": "Amaryllis: fiori in casa d'inverno",
+   "titolo_seo": "Amaryllis (Hippeastrum): come piantare il bulbo e farlo fiorire | Cooprimavera",
+   "descrizione": "Il bulbo di amaryllis si pianta da ottobre a gennaio, con due terzi fuori dal terriccio, e fiorisce in sei-otto settimane. Poca acqua all'inizio. Indicazioni RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-12-23-amaryllis-fiori-in-casa-d-inverno.jpg",
+   "file": "2027-12-23-amaryllis-fiori-in-casa-d-inverno.jpg",
+   "alt": "Foto: un fiore di amaryllis rosso aperto, con lo stelo e le foglie verdi, su un fondo chiaro. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 143. Titolo: «Amaryllis: fiori in casa d'inverno». Quattro punti numerati: 1. Da ottobre a gennaio. 2. Due terzi del bulbo fuori. 3. Poca acqua all'inizio. 4. Fiori in 6-8 settimane. In fondo «Piante da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "143",
+    "titolo": "Amaryllis: fiori in casa d'inverno",
+    "righe": [
+     "Da ottobre a gennaio",
+     "Due terzi del bulbo fuori",
+     "Poca acqua all'inizio",
+     "Fiori in 6-8 settimane"
+    ],
+    "chiusa": "Piante da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-31479962-amaryllis.jpg",
+    "fuoco": "center 45%",
+    "fonte_foto": "Pexels, foto 31479962 di DI LAI (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 143: un bulbo di amaryllis regalato a Natale porta grandi fiori in casa nel cuore dell'inverno.\n\n1. Si pianta da ottobre a gennaio, in un vaso appena più grande del bulbo.\n2. Due terzi del bulbo restano fuori dal terriccio.\n3. Si annaffia poco finché non spuntano le foglie, poi con regolarità: il terriccio non deve seccarsi, ma nel sottovaso non deve restare acqua.\n4. In un posto luminoso e caldo, intorno ai 21 gradi, fiorisce in sei-otto settimane. Quando è in fiore, un posto più fresco, 15-18 gradi, lo fa durare di più.\n\nLe varietà a fiore grande vanno sostenute con un tutore; gira il vaso spesso, così lo stelo cresce dritto.\n\nPiante, terrazzi e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «How to grow hippeastrum».",
+   "ig": "Consigli da professionisti n. 143: un bulbo di amaryllis regalato a Natale porta grandi fiori in casa nel cuore dell'inverno.\n\n1. Si pianta da ottobre a gennaio, in un vaso appena più grande del bulbo.\n2. Due terzi del bulbo restano fuori dal terriccio.\n3. Si annaffia poco finché non spuntano le foglie, poi con regolarità: il terriccio non deve seccarsi, ma nel sottovaso non deve restare acqua.\n4. In un posto luminoso e caldo, intorno ai 21 gradi, fiorisce in sei-otto settimane. Quando è in fiore, un posto più fresco, 15-18 gradi, lo fa durare di più.\n\nLe varietà a fiore grande vanno sostenute con un tutore; gira il vaso spesso, così lo stelo cresce dritto.\n\nPiante e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society, Regno Unito), «How to grow hippeastrum».\n\n#amaryllis #bulbi #piante #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "L'**amaryllis** dei vivai (*Hippeastrum*) è un bulbo che fiorisce in casa in pieno inverno. Le indicazioni sono della **Royal Horticultural Society** (RHS), l'associazione britannica di orticoltura.\n\n## Piantare\n\n- Si pianta **da ottobre a gennaio**.\n- In un vaso **appena più grande del bulbo**, con terriccio universale senza torba.\n- **Due terzi del bulbo** restano **fuori** dal terriccio.\n\n## Acqua\n\n- **Poca acqua** finché non spuntano le foglie, poi con regolarità.\n- Il terriccio non deve seccarsi, ma nel **sottovaso** non deve restare acqua.\n\n## Luce e temperatura\n\n- Si comincia in un posto **luminoso**, intorno ai **21 °C**: fiorisce in **sei-otto settimane**.\n- Quando è in fiore, un posto più **fresco**, **15-18 °C**, fa durare di più i fiori.\n- Le varietà a fiore grande vanno sostenute con un **tutore**; gira il vaso spesso, così lo stelo non si piega verso la luce.\n\n## Dopo la fioritura\n\nSi taglia lo stelo sfiorito alla base e si lasciano crescere le foglie, concimando ogni settimana. A fine settembre si riduce l'acqua e si lascia riposare il bulbo, poi si fa ripartire. Si rinvasa ogni due o tre anni.\n\n## Ci pensiamo noi\n\nPiante, terrazzi e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [How to grow hippeastrum](https://www.rhs.org.uk/plants/hippeastrum/growing-guide).\n"
+  },
+  {
+   "data": "2027-12-24",
+   "ora": "09:00",
+   "titolo": "Buon Natale",
+   "descrizione": "Gli auguri di Natale 2027 da tutta la squadra di Cooprimavera.",
+   "pagina_sito": "/",
+   "immagine": "https://www.cooprimavera.com/social/2027-12-24-buon-natale.jpg",
+   "file": "2027-12-24-buon-natale.jpg",
+   "alt": "Foto: un presepe con le statue bianche di Maria, Giuseppe, il Bambino, un angelo, il bue e l'asinello sotto una capanna di tela, fra la paglia. In alto «Auguri». Su una fascia scura il titolo «Buon Natale» e sotto «da tutta la squadra di Cooprimavera». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "foto",
+    "tema": "Auguri",
+    "titolo": "Buon Natale",
+    "sotto": "da tutta la squadra di Cooprimavera",
+    "foto": "social/grafiche/foto/pexels-35562054-presepe.jpg",
+    "fonte_foto": "Pexels, foto 35562054 di George (geox3), ritagliata (licenza Pexels)"
+   },
+   "fb": "Buon Natale da tutta la squadra di Cooprimavera.\n\nGrazie a chi quest'anno ci ha affidato la sua casa, il suo ufficio, il suo condominio, il suo giardino o la sua festa, e a chi lavora con noi ogni giorno fra Genzano, Ariccia, Roma e i Castelli Romani.\n\nA chi lavora anche in questi giorni, un grazie in più. Buone feste a tutti voi.",
+   "ig": "Buon Natale da tutta la squadra di Cooprimavera! Grazie a clienti, soci e lavoratori, e buone feste a tutti.\n\n#BuonNatale #Natale #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani"
+  },
+  {
+   "data": "2027-12-27",
+   "ora": "09:00",
+   "titolo": "A gennaio si riapre sanificati",
+   "descrizione": "Sanificazione di uffici, palestre, scuole e studi durante la chiusura delle feste, con disinfettanti certificati e rapporto finale, a Roma e nei Castelli Romani.",
+   "pagina_sito": "/servizi/sanificazioni/",
+   "immagine": "https://www.cooprimavera.com/social/2027-12-27-a-gennaio-si-riapre-sanificati.jpg",
+   "file": "2027-12-27-a-gennaio-si-riapre-sanificati.jpg",
+   "alt": "Foto: un nostro operatore con tuta protettiva bianca, maschera, occhiali e guanti blu sanifica col vapore una sedia da ufficio, accanto a una scrivania. In alto «Sanificazioni». Su una fascia scura il titolo «A gennaio si riapre sanificati» e sotto «Uffici, palestre, scuole e studi». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "foto",
+    "tema": "Sanificazioni",
+    "titolo": "A gennaio si riapre sanificati",
+    "sotto": "Uffici, palestre, scuole e studi",
+    "foto": "assets/img/lavori/2020-sanificazione.jpg",
+    "fonte_foto": "archivio"
+   },
+   "fb": "Fra Natale e l'Epifania molti uffici, palestre e studi restano chiusi qualche giorno: è il momento più comodo per una sanificazione, senza fermare nessuno.\n\nUsiamo disinfettanti professionali certificati e, dove serve, il vapore, con le procedure e i tempi di contatto e di aerazione indicati dai prodotti. Alla fine consegniamo un rapporto con la data, gli ambienti trattati, i prodotti usati e le schede tecniche. Nella foto, un nostro intervento in un ufficio.\n\nLavoriamo a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/sanificazioni",
+   "ig": "Uffici, palestre e studi chiusi per le feste? Sanifichiamo prima della riapertura, con rapporto finale e schede dei prodotti. Telefono e WhatsApp 06 63 46 70, link in bio.\n\n#sanificazione #uffici #palestre #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani"
+  },
+  {
+   "data": "2027-12-30",
+   "ora": "09:00",
+   "titolo": "Carta e cartone delle feste",
+   "titolo_seo": "Carta regalo, scatole e scontrini: dove buttarli dopo le feste | Cooprimavera",
+   "descrizione": "Dopo le feste: scatole appiattite e senza nastro adesivo nella carta; carta argentata o dorata, scontrini termici e tovaglioli sporchi no. Le regole di Comieco.",
+   "pagina_sito": "/servizi/pulizie-condomini/",
+   "immagine": "https://www.cooprimavera.com/social/2027-12-30-carta-e-cartone-delle-feste.jpg",
+   "file": "2027-12-30-carta-e-cartone-delle-feste.jpg",
+   "alt": "Foto: una persona mette un pezzo di cartone in un piccolo contenitore blu per il riciclo, su un tavolo davanti a una parete verde. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 144. Titolo: «Carta e cartone delle feste». Quattro punti numerati: 1. Scatole appiattite. 2. Via nastro adesivo e graffette. 3. Carta argentata o dorata: no. 4. Scontrini termici: no. In fondo «Area rifiuti da pulire? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "144",
+    "titolo": "Carta e cartone delle feste",
+    "righe": [
+     "Scatole appiattite",
+     "Via nastro adesivo e graffette",
+     "Carta argentata o dorata: no",
+     "Scontrini termici: no"
+    ],
+    "chiusa": "Area rifiuti da pulire? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-9324347-cartone-riciclo.jpg",
+    "fuoco": "center 45%",
+    "fonte_foto": "Pexels, foto 9324347 di Lara Jameson (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 144: dopo i regali restano scatole e carta. Per riciclarle bene servono poche regole.\n\n1. Le scatole si appiattiscono e si schiacciano prima di metterle nel contenitore della carta: occupano meno posto.\n2. Prima vanno tolti nastro adesivo, graffette e punti metallici.\n3. La carta che avvolge i regali non è tutta uguale: giornali e carta da pacchi vanno nella carta, quella argentata o dorata no.\n4. Gli scontrini di carta termica non vanno nella carta. I tovaglioli sporchi di cibo vanno nell'umido.\n\nLe regole possono cambiare da un Comune all'altro: nel dubbio, controlla le indicazioni del tuo Comune o del gestore dei rifiuti.\n\nLocali rifiuti del condominio da pulire? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-condomini\n\nFonti: Comieco (Consorzio nazionale recupero e riciclo degli imballaggi a base cellulosica), campagna di Natale del 20 dicembre 2021 e «Guida al riciclo di carta e cartone».",
+   "ig": "Consigli da professionisti n. 144: dopo i regali restano scatole e carta. Per riciclarle bene servono poche regole.\n\n1. Le scatole si appiattiscono e si schiacciano prima di metterle nel contenitore della carta: occupano meno posto.\n2. Prima vanno tolti nastro adesivo, graffette e punti metallici.\n3. La carta che avvolge i regali non è tutta uguale: giornali e carta da pacchi vanno nella carta, quella argentata o dorata no.\n4. Gli scontrini di carta termica non vanno nella carta. I tovaglioli sporchi di cibo vanno nell'umido.\n\nLe regole possono cambiare da un Comune all'altro: nel dubbio, controlla le indicazioni del tuo Comune o del gestore dei rifiuti.\n\nArea rifiuti del condominio da pulire? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Comieco (Consorzio nazionale recupero e riciclo degli imballaggi a base cellulosica), campagna di Natale del 20 dicembre 2021 e «Guida al riciclo di carta e cartone».\n\n#riciclo #raccoltadifferenziata #feste #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Dopo Natale, Capodanno e l'Epifania restano **scatole, pacchi e carta da regalo**. Le regole sono di **Comieco**, il consorzio nazionale per il recupero e il riciclo degli imballaggi di carta e cartone.\n\n## Scatole e cartoni\n\n- **Appiattiscili e schiacciali** prima di metterli nel contenitore della carta: occupano meno spazio.\n- Prima togli **nastro adesivo, graffette e punti metallici**.\n\n## La carta dei regali\n\nNon è tutta uguale: **giornali e carta da pacchi** vanno nella carta, quella **argentata o dorata** no. Controlla prima di buttarla.\n\n## Che cosa non va nella carta\n\n- Gli **scontrini** di **carta termica**: danno problemi nel riciclo.\n- I **tovaglioli** sporchi di cibo: vanno nell'**umido**.\n- La **carta per alimenti**, se sulla confezione non è indicato diversamente.\n\n## Nel dubbio\n\nLe regole di dettaglio possono cambiare da un Comune all'altro: controlla le indicazioni del tuo **Comune** o del **gestore dei rifiuti**.\n\n## Ci pensiamo noi\n\nPuliamo e igienizziamo i **locali dei contenitori** e laviamo i **bidoni** su richiesta, con il servizio di [pulizie condominiali](/servizi/pulizie-condomini/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- Comieco, [campagna di Natale «Ridere fa bene. Riciclare carta e cartone pure»](https://www.comieco.org/downloads/15486/8752/20.12.21_Comieco_Campagna_Natale.pdf) (PDF), 20 dicembre 2021.\n- Comieco, [Guida al riciclo di carta e cartone](https://www.comieco.org/downloads/15747/8880/comieco-Guida-al-Riciclo-di-Carta-e-Cartone-OTTIMIZZATO.pdf) (PDF).\n"
+  },
+  {
+   "data": "2027-12-31",
+   "ora": "09:00",
+   "titolo": "Grazie, e buon 2028",
+   "descrizione": "Gli auguri di fine anno di Cooprimavera: grazie per il 2027 e buon 2028.",
+   "pagina_sito": "/lavori/",
+   "immagine": "https://www.cooprimavera.com/social/2027-12-31-grazie-e-buon-2028.jpg",
+   "file": "2027-12-31-grazie-e-buon-2028.jpg",
+   "alt": "Su fondo scuro, a destra, una stampa fotografica un po' inclinata: il campo di un palazzetto dello sport coperto di moquette blu, con file di sedie nere, un palco con le luci in fondo e le tribune rosse e azzurre. In alto a sinistra «Fine anno». In grande «2027», poi il titolo «Grazie, e buon 2028» e sotto «Cooprimavera Soc. Coop.». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "anno",
+    "tema": "Fine anno",
+    "titolo": "Grazie, e buon 2028",
+    "sotto": "Cooprimavera Soc. Coop.",
+    "anno": "2027",
+    "anno_stampa": "",
+    "foto": "assets/img/lavori/2026-12-palasport-genzano-bcc-assemblea-2.jpg",
+    "fonte_foto": "archivio"
+   },
+   "fb": "Si chiude il 2027, l'anno dei nostri ventun anni.\n\nGrazie a chi ci ha affidato case, uffici, condomini, giardini ed eventi, a chi ha seguito ogni settimana i nostri consigli e a chi lavora con noi ogni giorno, fra Genzano, Ariccia, Roma e i Castelli Romani.\n\nBuon 2028 da Cooprimavera.\n\ncooprimavera.com",
+   "ig": "Grazie per il 2027, l'anno dei nostri ventun anni. Buon 2028 da Cooprimavera!\n\n#buonanno #Cooprimavera #CastelliRomani"
   }
  ]
 }
