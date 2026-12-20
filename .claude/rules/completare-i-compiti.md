@@ -1,5 +1,6 @@
 # Regola compiti lunghi: finire il lavoro, mai fermarsi prima
 Testo completo con storia: assistente-personale/memoria/regole-complete/completare-i-compiti.md
+Citazioni ricontrollate parola per parola sulle guide il 19/12/2026 (issue «Guide di Anthropic» #190).
 
 Vale in tutti i repository di Alessandro, per ogni sessione, routine e agente (decisione del 26/11/2026: *«nei compiti lunghi e con più passaggi Claude si blocca e termina il compito prima che il lavoro sia finito»*). I testi in inglese sono i prompt di esempio della guida ufficiale di Anthropic, copiati parola per parola (https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/claude-4-best-practices, letta il 26/11/2026, § «Long-horizon reasoning and state tracking» e § «Tool usage»).
 
@@ -59,7 +60,11 @@ Nessun agente si toglie (Alessandro, 26/11/2026: *«non eliminare gli agenti che
 
 ```
 Avoid over-engineering. Only make changes that are directly requested or clearly
-necessary. Keep solutions simple and focused.
+necessary. Keep solutions simple and focused:
+
+- Scope: Don't add features, refactor code, or make "improvements" beyond what was
+asked. A bug fix doesn't need surrounding code cleaned up. A simple feature doesn't need
+extra configurability.
 ```
 
 ```
