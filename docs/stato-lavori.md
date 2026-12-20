@@ -79,6 +79,18 @@ Nota di consegna: serve a riprendere il lavoro da una sessione nuova.
   condizionatore (manuale Daikin), fotovoltaico (manuale LONGi), filtri della cappa
   (istruzioni Faber ed Elica). Servizio: pulizie prima di Pasqua (25/3) e aree verdi
   per l'estate (22/4); 29/3 auguri di Pasquetta. Foto Pexels con licenza verificata.
+- **Maggio, giugno e luglio 2027 (preparati il 20/12/2026)**: n. 87-108, quattro post
+  di servizio e un augurio, lunedì e giovedì alle 9 (il 2 giugno, mercoledì, auguri
+  per la Festa della Repubblica). Consigli: rose, piralide del bosso, afidi, oleandro,
+  alberi giovani, potatura verde, compost, vasi in vacanza, prato secco, agrumi e
+  lavanda (RHS); tende da sole (guida Dickson Orchestra), idropulitrice (manuale
+  Kärcher K 4), siepi sulla strada (Codice della strada, art. 29), scala portatile
+  (d.lgs. 81/2008, art. 113), sfalci da non bruciare (d.lgs. 152/2006), vespe e
+  formiche (UFAM), insetticidi in casa (UFSP), caldo all'aperto (Regione Lazio), casa
+  fresca (ENEA), acqua al rientro e legionella (UFSP/USAV). Servizio: feste d'estate
+  (13/5), scuole chiuse (14/6), giardino in ferie (1/7), uffici ad agosto (26/7). Foto
+  Pexels con licenza verificata; nessuna foto adatta nell'archivio (`archivio-social`).
+  La Giornata dell'ambiente (5/6/2027) cade di sabato: nessun post.
 - Sostituisce la rubrica «Il consiglio del martedì» (PR #40, chiusa).
 
 ## Cornice di microtesto e testo alternativo (dal 21/10/2026)

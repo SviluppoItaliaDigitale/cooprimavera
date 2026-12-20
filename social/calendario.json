@@ -1,5 +1,5 @@
 {
- "_nota": "Calendario social Cooprimavera ottobre 2026-aprile 2027. Ore in ora italiana. Le grafiche si rigenerano con social/grafiche/genera.js e finiscono in static/social/ (online su cooprimavera.com/social/). Con \"video\" il post esce come Reel su Instagram (e video su Facebook se non già programmato): i video si generano con social/video/genera.js. Stato del lavoro: docs/stato-lavori.md.",
+ "_nota": "Calendario social Cooprimavera ottobre 2026-luglio 2027. Ore in ora italiana. Le grafiche si rigenerano con social/grafiche/genera.js e finiscono in static/social/ (online su cooprimavera.com/social/). Con \"video\" il post esce come Reel su Instagram (e video su Facebook se non già programmato): i video si generano con social/video/genera.js. Stato del lavoro: docs/stato-lavori.md.",
  "post": [
   {
    "data": "2026-10-05",
@@ -3118,6 +3118,766 @@
    "fb": "Consigli da professionisti n. 86: la cappa della cucina lavora bene solo con i filtri puliti.\n\n1. I filtri antigrasso metallici trattengono il grasso dei fumi di cottura: si lavano almeno ogni due mesi circa di utilizzo, più spesso se si cucina molto.\n2. Si possono lavare in lavastoviglie, senza piegarli, e si rimontano solo quando sono asciutti.\n3. Nelle cappe che riciclano l'aria c'è anche il filtro al carbone attivo: non si lava e non si rigenera, si cambia circa ogni quattro mesi.\n4. Filtri non puliti o non cambiati nei tempi giusti sono un pericolo di incendio. E sotto la cappa niente flambé.\n\nI tempi sono quelli del manuale di una cappa Faber: per la tua vale il suo libretto.\n\nCucine e angoli ristoro dell'ufficio da tenere puliti? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-uffici\n\nFonti: Faber, istruzioni d'uso della cappa (LI 991.0431.940).",
    "ig": "Consigli da professionisti n. 86: la cappa della cucina lavora bene solo con i filtri puliti.\n\n1. I filtri antigrasso metallici trattengono il grasso dei fumi di cottura: si lavano almeno ogni due mesi circa di utilizzo, più spesso se si cucina molto.\n2. Si possono lavare in lavastoviglie, senza piegarli, e si rimontano solo quando sono asciutti.\n3. Nelle cappe che riciclano l'aria c'è anche il filtro al carbone attivo: non si lava e non si rigenera, si cambia circa ogni quattro mesi.\n4. Filtri non puliti o non cambiati nei tempi giusti sono un pericolo di incendio. E sotto la cappa niente flambé.\n\nI tempi sono quelli del manuale di una cappa Faber: per la tua vale il suo libretto.\n\nCucine e angoli ristoro dell'ufficio da tenere puliti? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Faber, istruzioni d'uso della cappa (LI 991.0431.940).\n\n#cappa #cucina #pulizie #ufficio #sicurezza #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
    "articolo": "La cappa trattiene grasso e odori della cottura, ma lo fa solo se i filtri sono in ordine. Come esempio prendiamo le istruzioni d'uso di una cappa **Faber**; per il tuo apparecchio vale il suo libretto.\n\n## I filtri antigrasso\n\nI filtri **metallici antigrasso** ci sono sia nelle cappe aspiranti sia in quelle filtranti: trattengono le particelle di grasso dei fumi e proteggono il motore. Secondo il manuale:\n\n- sono **lavabili in lavastoviglie**;\n- vanno lavati **almeno ogni due mesi circa** di utilizzo, o più spesso se la cappa lavora molto;\n- si lavano **senza piegarli** e si rimontano **asciutti**.\n\nIl produttore Elica, nella sua guida ai filtri grassi, consiglia detergenti non aggressivi e, in lavastoviglie, temperature basse e ciclo breve: il filtro può opacizzarsi, ma continua a filtrare.\n\n## Il filtro al carbone attivo\n\nNelle cappe in **versione filtrante**, che rimandano l'aria nella stanza, c'è anche il filtro antiodore al **carbone attivo**. Secondo il manuale Faber **non è lavabile né rigenerabile** e va **sostituito circa ogni quattro mesi**, più spesso con un uso intenso. Esistono anche filtri al carbone rigenerabili: per quelli vale il libretto.\n\n## Perché è una questione di sicurezza\n\nIl manuale chiede di pulire o sostituire i filtri nei tempi indicati per il **pericolo di incendio**, e di **non cuocere alla fiamma (flambé)** sotto la cappa.\n\n## Ci pensiamo noi\n\nLe [pulizie degli uffici](/servizi/pulizie-uffici/) di Cooprimavera comprendono cucine e aree break, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo e [preventivo gratuiti](/preventivo/): telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- Faber, [istruzioni d'uso della cappa, LI 991.0431.940](https://doc.faberspa.com/docs/pdf/LI_991.0431.940.pdf), «Informazioni sulla sicurezza» e «Uso - Manutenzione».\n- Elica, [How to: filtro grassi](https://www.elica.com/storage/Page/editorjs/1712850824_01-HOW-TO-GREASE-FILTER-IT.pdf).\n"
+  },
+  {
+   "data": "2027-05-03",
+   "ora": "09:00",
+   "titolo": "Rose: via i fiori appassiti",
+   "titolo_seo": "Rose: togliere i fiori appassiti per farle rifiorire | Cooprimavera",
+   "descrizione": "Togliere i fiori appassiti una volta a settimana fa rifiorire le rose. Acqua nei periodi asciutti e concime dopo la prima fioritura: le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-05-03-rose-via-i-fiori-appassiti.jpg",
+   "file": "2027-05-03-rose-via-i-fiori-appassiti.jpg",
+   "alt": "Foto: un cespuglio di rose dal fogliame verde scuro, con fiori rosa, bianchi e rossi, alcuni già sfioriti. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 87. Titolo: «Rose: via i fiori appassiti». Quattro punti numerati: 1. Fiori appassiti: tagliali. 2. Una volta a settimana. 3. Siccità: 5-10 litri a pianta. 4. Concime dopo la prima fioritura. In fondo «Giardino da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "87",
+    "titolo": "Rose: via i fiori appassiti",
+    "righe": [
+     "Fiori appassiti: tagliali",
+     "Una volta a settimana",
+     "Siccità: 5-10 litri a pianta",
+     "Concime dopo la prima fioritura"
+    ],
+    "chiusa": "Giardino da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-29341563-rose-sfiorite.jpg",
+    "fuoco": "center 45%",
+    "fonte_foto": "Pexels, foto 29341563 di Nishino Minase (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 87: a maggio le rose sono in piena fioritura, e un gesto semplice le fa fiorire più a lungo.\n\n1. Taglia i fiori appassiti. Se restano sulla pianta, molte rose formano le bacche e smettono di fiorire; tolti i fiori, la pianta produce nuovi boccioli.\n2. Fallo con regolarità, circa una volta alla settimana, per tutto il periodo della fioritura.\n3. Nei periodi asciutti le rose in piena terra si annaffiano a fondo fino a una volta alla settimana, con 5-10 litri d'acqua per pianta.\n4. A metà estate, dopo la prima fioritura, dai una concimazione: aiuta soprattutto le rose rifiorenti.\n\nUn'eccezione: le rose che fanno bacche decorative. Da metà estate smetti di tagliare i fiori, così in autunno le bacche abbelliscono il giardino e danno cibo agli uccelli.\n\nRose, aiuole e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «How to grow roses».",
+   "ig": "Consigli da professionisti n. 87: a maggio le rose sono in piena fioritura, e un gesto semplice le fa fiorire più a lungo.\n\n1. Taglia i fiori appassiti. Se restano sulla pianta, molte rose formano le bacche e smettono di fiorire; tolti i fiori, la pianta produce nuovi boccioli.\n2. Fallo con regolarità, circa una volta alla settimana, per tutto il periodo della fioritura.\n3. Nei periodi asciutti le rose in piena terra si annaffiano a fondo fino a una volta alla settimana, con 5-10 litri d'acqua per pianta.\n4. A metà estate, dopo la prima fioritura, dai una concimazione: aiuta soprattutto le rose rifiorenti.\n\nUn'eccezione: le rose che fanno bacche decorative. Da metà estate smetti di tagliare i fiori, così in autunno le bacche abbelliscono il giardino e danno cibo agli uccelli.\n\nRose, aiuole e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «How to grow roses».\n\n#rose #giardino #fioritura #giardinaggio #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "A maggio le rose sono al massimo della fioritura. Togliere i fiori appassiti è il modo più semplice per farle fiorire ancora. Le indicazioni sono della **Royal Horticultural Society** (RHS).\n\n## Perché togliere i fiori appassiti\n\nQuando un fiore sfiorisce, molte rose cominciano a formare le **bacche** (i frutti della rosa) e smettono di produrre fiori. Tagliando i fiori appassiti, la pianta continua a fare **nuovi boccioli**. La RHS consiglia di farlo **circa una volta alla settimana** durante la fioritura.\n\nC'è un'eccezione: le rose che fanno **bacche decorative**. Per queste si smette di togliere i fiori **da metà estate**, così le bacche abbelliscono il giardino in autunno e sono cibo per gli uccelli.\n\n## Acqua\n\nNei periodi asciutti le rose in piena terra si annaffiano **a fondo, fino a una volta alla settimana**, con **5-10 litri d'acqua** per pianta.\n\n## Concime\n\nPer le rose in piena terra la RHS indica due concimazioni all'anno: a marzo-aprile, prima della fioritura, e **a metà estate, dopo la prima fioritura**, soprattutto per le varietà rifiorenti.\n\n## Ci pensiamo noi\n\nRose, aiuole e giardini di case, condomini e aziende li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [How to grow roses](https://www.rhs.org.uk/plants/roses/growing-guide).\n"
+  },
+  {
+   "data": "2027-05-06",
+   "ora": "09:00",
+   "titolo": "Tenda da sole: pulita senza danni",
+   "titolo_seo": "Come pulire la tenda da sole senza rovinarla | Cooprimavera",
+   "descrizione": "Spazzola, acqua e sapone delicato, niente idropulitrice né solventi, e la tenda si riavvolge solo asciutta: le istruzioni di manutenzione di un produttore di tessuti.",
+   "pagina_sito": "/servizi/pulizie-professionali/",
+   "immagine": "https://www.cooprimavera.com/social/2027-05-06-tenda-da-sole-pulita-senza-danni.jpg",
+   "file": "2027-05-06-tenda-da-sole-pulita-senza-danni.jpg",
+   "alt": "Foto: una tenda da sole a righe verdi e bianche aperta sopra un balcone con la ringhiera in ferro e un muro bianco al sole. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 88. Titolo: «Tenda da sole: pulita senza danni». Quattro punti numerati: 1. Prima spazzola lo sporco secco. 2. Sapone delicato, poi risciacquo. 3. Mai idropulitrice né solventi. 4. Riavvolgila solo asciutta. In fondo «Pulizie di fondo? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "88",
+    "titolo": "Tenda da sole: pulita senza danni",
+    "righe": [
+     "Prima spazzola lo sporco secco",
+     "Sapone delicato, poi risciacquo",
+     "Mai idropulitrice né solventi",
+     "Riavvolgila solo asciutta"
+    ],
+    "chiusa": "Pulizie di fondo? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-18867724-tenda-balcone.jpg",
+    "fuoco": "center 20%",
+    "fonte_foto": "Pexels, foto 18867724 di Sacha Moreau (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 88: prima dell'estate la tenda da sole merita una pulizia, fatta senza rovinare il tessuto.\n\n1. Scegli una giornata asciutta e senza vento e togli prima polvere e sporco secco con una spazzola morbida.\n2. Spruzza acqua con un sapone delicato, lascia agire almeno 10 minuti, passa una spugna morbida e risciacqua bene, con una pressione bassa o moderata.\n3. Niente prodotti abrasivi, acidi o solventi e niente idropulitrice ad alta pressione: rovinano il tessuto.\n4. Riavvolgi la tenda solo quando è asciutta. Se hai dovuto chiuderla bagnata, riaprila appena puoi, entro 48 ore.\n\nIl produttore consiglia almeno una pulizia all'anno, meglio due, in primavera e in autunno, ed evitare di cucinare sotto la tenda. Sono le istruzioni dei tessuti Dickson Orchestra: per la tua tenda valgono quelle del suo tessuto.\n\nCase, uffici e condomini da pulire a fondo? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-professionali\n\nFonti: Dickson, «Orchestra – guía de mantenimiento y garantía».",
+   "ig": "Consigli da professionisti n. 88: prima dell'estate la tenda da sole merita una pulizia, fatta senza rovinare il tessuto.\n\n1. Scegli una giornata asciutta e senza vento e togli prima polvere e sporco secco con una spazzola morbida.\n2. Spruzza acqua con un sapone delicato, lascia agire almeno 10 minuti, passa una spugna morbida e risciacqua bene, con una pressione bassa o moderata.\n3. Niente prodotti abrasivi, acidi o solventi e niente idropulitrice ad alta pressione: rovinano il tessuto.\n4. Riavvolgi la tenda solo quando è asciutta. Se hai dovuto chiuderla bagnata, riaprila appena puoi, entro 48 ore.\n\nIl produttore consiglia almeno una pulizia all'anno, meglio due, in primavera e in autunno, ed evitare di cucinare sotto la tenda. Sono le istruzioni dei tessuti Dickson Orchestra: per la tua tenda valgono quelle del suo tessuto.\n\nCase, uffici e condomini da pulire a fondo? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Dickson, «Orchestra – guía de mantenimiento y garantía».\n\n#tendadasole #pulizie #balcone #estate #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Con la bella stagione la tenda da sole torna a lavorare tutti i giorni. Pulirla bene la fa durare di più, ma con i prodotti sbagliati si rovina il tessuto. Prendiamo come esempio la guida di manutenzione dei tessuti **Dickson Orchestra**; per la tua tenda valgono le istruzioni del suo tessuto.\n\n## Ogni quanto\n\nLa guida consiglia di pulire la tenda **almeno una volta all'anno**, meglio due: **in primavera e in autunno**.\n\n## Come\n\n1. Scegli una giornata **asciutta e senza vento**.\n2. Togli polvere e sporco secco con una **spazzola morbida**.\n3. Spruzza acqua con un **sapone delicato** e lascia agire **almeno 10 minuti**.\n4. Passa una **spugna morbida** e risciacqua bene, con una pressione **bassa o moderata**.\n\n## Che cosa evitare\n\nNiente prodotti **abrasivi, acidi o solventi** e niente **idropulitrice ad alta pressione**. Meglio anche non cucinare sotto la tenda.\n\n## Asciutta prima di chiuderla\n\nLa tenda si riavvolge **solo quando è asciutta**. Se è stato necessario chiuderla bagnata, va riaperta il prima possibile, **entro 48 ore**.\n\n## Ci pensiamo noi\n\nLe [pulizie professionali](/servizi/pulizie-professionali/) di Cooprimavera per case, uffici e condomini comprendono vetrate e pulizie di fondo, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo e [preventivo gratuiti](/preventivo/): telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- Dickson, [Orchestra – guía de mantenimiento y garantía](https://www.dickson-constant.com/media/catalog/product/8/3/838492_3_spsp_orchestra_entretien_et_garantie_vf_ar_ugdef.pdf).\n"
+  },
+  {
+   "data": "2027-05-10",
+   "ora": "09:00",
+   "titolo": "Bosso: occhio alla piralide",
+   "titolo_seo": "Piralide del bosso: come riconoscerla e cosa fare | Cooprimavera",
+   "descrizione": "Foglie mangiate e fili come ragnatele sul bosso: è la piralide. Come riconoscere i bruchi, quando controllare e come toglierli senza insetticidi, secondo la RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-05-10-bosso-occhio-alla-piralide.jpg",
+   "file": "2027-05-10-bosso-occhio-alla-piralide.jpg",
+   "alt": "Foto: una siepe fitta di bosso, con tante piccole foglie verdi lucide. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 89. Titolo: «Bosso: occhio alla piralide». Quattro punti numerati: 1. Foglie mangiate e ragnatele. 2. Bruchi verdi a strisce nere. 3. Controlla da aprile a ottobre. 4. Pochi bruchi? Toglili a mano. In fondo «Siepi da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "89",
+    "titolo": "Bosso: occhio alla piralide",
+    "righe": [
+     "Foglie mangiate e ragnatele",
+     "Bruchi verdi a strisce nere",
+     "Controlla da aprile a ottobre",
+     "Pochi bruchi? Toglili a mano"
+    ],
+    "chiusa": "Siepi da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-6331041-bosso.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 6331041 di Anete Lusina (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 89: se il bosso ha foglie rosicchiate e fili come ragnatele, il colpevole è probabilmente la piralide.\n\n1. È il bruco di una farfalla arrivata dall'Asia orientale e presente in Europa dal 2007: mangia le foglie del bosso e le avvolge in una tela di fili.\n2. I bruchi sono giallo-verdi, con strisce nere e bianche, e arrivano a circa 4 cm.\n3. È attiva da aprile a ottobre, con almeno due generazioni all'anno: controlla spesso le piante, anche dentro la chioma.\n4. Sulle piante piccole i bruchi si tolgono a mano. Le trappole a feromoni servono a capire quando volano le farfalle, non a eliminarle.\n\nSe gli attacchi tornano ogni anno e tenerli a bada diventa impossibile, la RHS suggerisce di sostituire il bosso con un'altra pianta.\n\nSiepi e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «Box tree caterpillar».",
+   "ig": "Consigli da professionisti n. 89: se il bosso ha foglie rosicchiate e fili come ragnatele, il colpevole è probabilmente la piralide.\n\n1. È il bruco di una farfalla arrivata dall'Asia orientale e presente in Europa dal 2007: mangia le foglie del bosso e le avvolge in una tela di fili.\n2. I bruchi sono giallo-verdi, con strisce nere e bianche, e arrivano a circa 4 cm.\n3. È attiva da aprile a ottobre, con almeno due generazioni all'anno: controlla spesso le piante, anche dentro la chioma.\n4. Sulle piante piccole i bruchi si tolgono a mano. Le trappole a feromoni servono a capire quando volano le farfalle, non a eliminarle.\n\nSe gli attacchi tornano ogni anno e tenerli a bada diventa impossibile, la RHS suggerisce di sostituire il bosso con un'altra pianta.\n\nSiepi e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «Box tree caterpillar».\n\n#bosso #siepi #giardino #giardinaggio #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Le siepi e le palle di bosso sono comuni nei giardini, e da qualche anno hanno un nemico: la **piralide del bosso**. Le indicazioni per riconoscerla sono della **Royal Horticultural Society** (RHS).\n\n## Che cos'è\n\nÈ il bruco di una farfalla originaria dell'**Asia orientale**, arrivata in Europa nel **2007**. Mangia le foglie del bosso e lascia una **tela di fili** simile a una ragnatela, con foglie secche e rosicchiate.\n\n## Come riconoscerla\n\nI bruchi sono **giallo-verdi, con strisce nere e bianche**, e da adulti arrivano a **circa 4 cm**. Sono attivi **da aprile a ottobre**, con **almeno due generazioni** all'anno.\n\n## Che cosa fare\n\n- Controlla spesso le piante, **anche all'interno della chioma**, dove i bruchi si nascondono.\n- Sulle piante piccole i bruchi si **tolgono a mano**.\n- Le **trappole a feromoni** catturano i maschi delle farfalle: servono a capire quando sono in volo, non a eliminare il problema.\n\nSe gli attacchi si ripetono ogni anno e non si riesce a contenerli, la RHS suggerisce di **sostituire il bosso** con un'altra pianta da siepe.\n\n## Ci pensiamo noi\n\nSiepi, bordure e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Box tree caterpillar](https://www.rhs.org.uk/biodiversity/box-tree-caterpillar).\n"
+  },
+  {
+   "data": "2027-05-13",
+   "ora": "09:00",
+   "titolo": "Feste d'estate: sedie e palco",
+   "descrizione": "Sedie impilabili, palco modulare e moquette per sagre, feste e cerimonie d'estate a Roma e nei Castelli Romani, con montaggio e smontaggio.",
+   "pagina_sito": "/servizi/allestimenti-eventi/",
+   "immagine": "https://www.cooprimavera.com/social/2027-05-13-feste-d-estate-sedie-e-palco.jpg",
+   "file": "2027-05-13-feste-d-estate-sedie-e-palco.jpg",
+   "alt": "Foto: file di sedie pieghevoli bianche in legno sistemate su un prato verde per una cerimonia all'aperto. In alto «Eventi». Su una fascia scura il titolo «Feste d'estate: sedie e palco» e sotto «Allestimenti e noleggio sedie». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "foto",
+    "tema": "Eventi",
+    "titolo": "Feste d'estate: sedie e palco",
+    "sotto": "Allestimenti e noleggio sedie",
+    "foto": "social/grafiche/foto/pexels-11845536-sedie-prato.jpg",
+    "fonte_foto": "Pexels, foto 11845536 di Vadim Bits (licenza Pexels)"
+   },
+   "fb": "Da maggio a settembre il calendario si riempie di sagre, feste di piazza, saggi, cerimonie ed eventi aziendali. Prima si fissa l'allestimento, più è facile avere tutto pronto: meglio prenotare almeno due o tre settimane prima.\n\nPortiamo noi sedie impilabili per interni ed esterni, palco modulare e moquette su misura, con montaggio, smontaggio, consegna e ritiro curati dal nostro personale. Per gli eventi con palco facciamo prima un sopralluogo per misure, accessi e tempi di montaggio.\n\nLavoriamo per comuni, pro loco, parrocchie, aziende e privati a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Preventivo gratuito: telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/allestimenti-eventi",
+   "ig": "Sagre, feste e cerimonie d'estate: sedie impilabili, palco modulare e moquette, con montaggio e smontaggio. Meglio prenotare due o tre settimane prima. Telefono e WhatsApp 06 63 46 70, link in bio.\n\n#eventi #allestimenti #sagre #feste #noleggiosedie #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani"
+  },
+  {
+   "data": "2027-05-17",
+   "ora": "09:00",
+   "titolo": "Vespe: il nido non si tocca",
+   "titolo_seo": "Vespe e nidi vicino casa: cosa fare e cosa evitare | Cooprimavera",
+   "descrizione": "Distanza dal nido, niente spruzzi sul nido, cibo coperto e un'impresa specializzata per i nidi nei punti di passaggio: le indicazioni dell'Ufficio federale dell'ambiente svizzero.",
+   "pagina_sito": "/servizi/disinfestazioni/",
+   "immagine": "https://www.cooprimavera.com/social/2027-05-17-vespe-il-nido-non-si-tocca.jpg",
+   "file": "2027-05-17-vespe-il-nido-non-si-tocca.jpg",
+   "alt": "Foto: un nido di vespe con le sue cellette esagonali e alcune vespe, dentro un profilato di metallo arrugginito. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 90. Titolo: «Vespe: il nido non si tocca». Quattro punti numerati: 1. Stai a 3-4 metri dal nido. 2. Mai spruzzare sul nido. 3. Cibo e bevande coperti. 4. Nido scomodo? Specialisti. In fondo «Nido da togliere? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "90",
+    "titolo": "Vespe: il nido non si tocca",
+    "righe": [
+     "Stai a 3-4 metri dal nido",
+     "Mai spruzzare sul nido",
+     "Cibo e bevande coperti",
+     "Nido scomodo? Specialisti"
+    ],
+    "chiusa": "Nido da togliere? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-28461676-nido-vespe.jpg",
+    "fuoco": "center 35%",
+    "fonte_foto": "Pexels, foto 28461676 di sabihe shahdi (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 90: con il caldo le vespe sono più attive: poche regole evitano punture e rischi.\n\n1. La maggior parte delle vespe non è aggressiva, tranne vicino al nido: tieniti a 3-4 metri di distanza.\n2. Il nido non si colpisce e non si spruzza. Una singola vespa si può allontanare con un po' d'acqua nebulizzata, mai il nido.\n3. All'aperto copri cibi e bevande e raccogli la frutta caduta; in casa chiudi le piccole aperture e metti le zanzariere.\n4. Se il nido è in un punto di passaggio, lo sposta o lo toglie un'impresa specializzata, autorizzata a usare i biocidi.\n\nUna colonia di vespe vive una sola stagione: entro novembre-dicembre muore. Chi è allergico alle punture, e i bambini, devono fare più attenzione.\n\nNidi di vespe o calabroni da togliere? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/disinfestazioni\n\nFonti: UFAM (Ufficio federale dell'ambiente, Svizzera), «Vespe».",
+   "ig": "Consigli da professionisti n. 90: con il caldo le vespe sono più attive: poche regole evitano punture e rischi.\n\n1. La maggior parte delle vespe non è aggressiva, tranne vicino al nido: tieniti a 3-4 metri di distanza.\n2. Il nido non si colpisce e non si spruzza. Una singola vespa si può allontanare con un po' d'acqua nebulizzata, mai il nido.\n3. All'aperto copri cibi e bevande e raccogli la frutta caduta; in casa chiudi le piccole aperture e metti le zanzariere.\n4. Se il nido è in un punto di passaggio, lo sposta o lo toglie un'impresa specializzata, autorizzata a usare i biocidi.\n\nUna colonia di vespe vive una sola stagione: entro novembre-dicembre muore. Chi è allergico alle punture, e i bambini, devono fare più attenzione.\n\nNidi di vespe o calabroni da togliere? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: UFAM (Ufficio federale dell'ambiente, Svizzera), «Vespe».\n\n#vespe #calabroni #nido #estate #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Da maggio le vespe diventano più numerose intorno a case, terrazzi e giardini. Con qualche precauzione si evitano punture e rischi. Le indicazioni sono dell'**Ufficio federale dell'ambiente** svizzero (UFAM).\n\n## Non tutte le vespe sono uguali\n\nIn Svizzera vivono nove specie di vespe sociali, e solo **due** sono attirate dal nostro cibo. Le altre non sono aggressive, **se non vicino al nido**: per questo conviene stare **a 3-4 metri** di distanza.\n\n## Il nido non si tocca\n\nIl nido non si colpisce e non si spruzza. Una vespa singola che dà fastidio si può allontanare con un po' d'**acqua nebulizzata**, mai il nido.\n\n## Prevenire\n\n- All'aperto copri **cibi e bevande** e raccogli la **frutta caduta**.\n- In casa chiudi le **piccole aperture** e metti le **zanzariere**.\n\n## Quando chiamare uno specialista\n\nSe il nido è in un punto di passaggio, lo **sposta o lo toglie un'impresa specializzata**, autorizzata a usare i biocidi. Le colonie vivono una sola stagione e muoiono **entro novembre-dicembre**. Le persone **allergiche** alle punture e i **bambini** devono fare più attenzione.\n\n## Ci pensiamo noi\n\nLe [disinfestazioni](/servizi/disinfestazioni/) di Cooprimavera comprendono gli insetti volanti, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- UFAM, [Vespe](https://www.bafu.admin.ch/it/vespe).\n"
+  },
+  {
+   "data": "2027-05-20",
+   "ora": "09:00",
+   "titolo": "Afidi: aiuta i loro nemici",
+   "titolo_seo": "Afidi sulle piante: come contenerli senza insetticidi | Cooprimavera",
+   "descrizione": "Gli afidi si controllano a mano e lasciando lavorare coccinelle, sirfidi e forbicine. La RHS sconsiglia gli insetticidi, anche biologici: ecco perché.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-05-20-afidi-aiuta-i-loro-nemici.jpg",
+   "file": "2027-05-20-afidi-aiuta-i-loro-nemici.jpg",
+   "alt": "Foto: un bocciolo di rosa ancora chiuso visto da vicino, con piccole spoglie bianche di afidi sui sepali. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 91. Titolo: «Afidi: aiuta i loro nemici». Quattro punti numerati: 1. Controlla germogli e boccioli. 2. Pochi? Schiacciali a mano. 3. Coccinelle e sirfidi alleati. 4. Niente insetticidi. In fondo «Giardino da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "91",
+    "titolo": "Afidi: aiuta i loro nemici",
+    "righe": [
+     "Controlla germogli e boccioli",
+     "Pochi? Schiacciali a mano",
+     "Coccinelle e sirfidi alleati",
+     "Niente insetticidi"
+    ],
+    "chiusa": "Giardino da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-12285585-afidi-bocciolo.jpg",
+    "fuoco": "center 40%",
+    "fonte_foto": "Pexels, foto 12285585 di Markus (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 91: in primavera gli afidi si affollano su germogli e boccioli, ma quasi sempre si contengono senza insetticidi.\n\n1. Controlla spesso germogli e boccioli, per accorgerti delle colonie quando sono ancora piccole.\n2. Se sono pochi, schiacciali con le dita.\n3. Coccinelle, sirfidi, forbicine e piccole vespe parassite li mangiano. In primavera arrivano dopo gli afidi: se aspetti un po', spesso fanno il lavoro per te.\n4. La RHS sconsiglia gli insetticidi, compresi quelli biologici: riducono la biodiversità, anche i nemici naturali degli afidi.\n\nUn po' di afidi in un giardino sano è normale e sono cibo per molti animali. Raramente uccidono le piante, e sugli alberi la RHS consiglia di non intervenire.\n\nGiardini e aiuole da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «Aphids».",
+   "ig": "Consigli da professionisti n. 91: in primavera gli afidi si affollano su germogli e boccioli, ma quasi sempre si contengono senza insetticidi.\n\n1. Controlla spesso germogli e boccioli, per accorgerti delle colonie quando sono ancora piccole.\n2. Se sono pochi, schiacciali con le dita.\n3. Coccinelle, sirfidi, forbicine e piccole vespe parassite li mangiano. In primavera arrivano dopo gli afidi: se aspetti un po', spesso fanno il lavoro per te.\n4. La RHS sconsiglia gli insetticidi, compresi quelli biologici: riducono la biodiversità, anche i nemici naturali degli afidi.\n\nUn po' di afidi in un giardino sano è normale e sono cibo per molti animali. Raramente uccidono le piante, e sugli alberi la RHS consiglia di non intervenire.\n\nGiardini e aiuole da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «Aphids».\n\n#afidi #giardino #rose #biodiversità #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "In primavera gli afidi compaiono sulle punte dei rami e sui boccioli, soprattutto delle rose. Prima di pensare a un prodotto conviene sapere che cosa consiglia la **Royal Horticultural Society** (RHS).\n\n## Tollerarli, quando si può\n\nAvere qualche afide in un giardino sano è **normale**: sono cibo per molti animali. Gli afidi **raramente uccidono** le piante.\n\n## Che cosa fare\n\n- **Controlla spesso** germogli e boccioli, per intervenire quando le colonie sono piccole.\n- Se sono pochi, **schiacciali con le dita**.\n- Lascia lavorare i loro nemici naturali: **coccinelle, sirfidi, forbicine** e piccole **vespe parassite**. In primavera gli afidi crescono prima che i loro nemici siano abbastanza numerosi: se aspetti un po', spesso il problema si risolve.\n- Sugli **alberi** la RHS consiglia di non intervenire: ci pensano i nemici naturali.\n\n## Perché niente insetticidi\n\nLa RHS **non consiglia** gli insetticidi, **nemmeno quelli biologici**: riducono la biodiversità, compresi i nemici naturali degli afidi, e hanno effetti sul suolo e sull'ambiente.\n\n## Ci pensiamo noi\n\nAiuole, roseti e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Aphids](https://www.rhs.org.uk/biodiversity/aphids).\n"
+  },
+  {
+   "data": "2027-05-24",
+   "ora": "09:00",
+   "titolo": "Idropulitrice: dove non puntarla",
+   "titolo_seo": "Idropulitrice: le regole di sicurezza del manuale | Cooprimavera",
+   "descrizione": "Mai su persone, animali e apparecchi elettrici, 30 cm da gomme e vernici, prolunghe a tenuta d'acqua: le regole di sicurezza del manuale di un'idropulitrice.",
+   "pagina_sito": "/servizi/pulizie-professionali/",
+   "immagine": "https://www.cooprimavera.com/social/2027-05-24-idropulitrice-dove-non-puntarla.jpg",
+   "file": "2027-05-24-idropulitrice-dove-non-puntarla.jpg",
+   "alt": "Foto: di spalle, una persona con cerata gialla, guanti e cuffie antirumore lava con l'idropulitrice la parete in legno di una casa. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 92. Titolo: «Idropulitrice: dove non puntarla». Quattro punti numerati: 1. Mai su persone e animali. 2. Mai su prese e apparecchi elettrici. 3. Gomme e vernici: almeno 30 cm. 4. Prolunghe stagne, mai a terra. In fondo «Pulizie esterne? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "92",
+    "titolo": "Idropulitrice: dove non puntarla",
+    "righe": [
+     "Mai su persone e animali",
+     "Mai su prese e apparecchi elettrici",
+     "Gomme e vernici: almeno 30 cm",
+     "Prolunghe stagne, mai a terra"
+    ],
+    "chiusa": "Pulizie esterne? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-5652626-idropulitrice.jpg",
+    "fuoco": "center 30%",
+    "fonte_foto": "Pexels, foto 5652626 di Caitlin Whealy (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 92: l'idropulitrice è comoda per cortili e terrazzi, ma il getto è potente: va usata come dice il manuale.\n\n1. Il getto non si punta mai su persone o animali, né su di sé, sui vestiti o sulle scarpe che si indossano.\n2. Mai su apparecchi elettrici sotto tensione o sulla stessa idropulitrice. La spina non si tocca con le mani bagnate e l'impianto deve avere un interruttore differenziale da 30 mA al massimo.\n3. Su pneumatici e superfici verniciate tieni almeno 30 cm di distanza: una gomma danneggiata può scoppiare.\n4. Se serve una prolunga, i collegamenti devono essere a tenuta d'acqua e non stare a terra.\n\nUsa abiti protettivi e, se si forma una nebbiolina, una mascherina FFP2. Mai sui materiali che contengono amianto. Sono le istruzioni del manuale di un'idropulitrice Kärcher: per la tua vale il suo libretto.\n\nCortili, scale e parti comuni da pulire? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-professionali\n\nFonti: Kärcher, manuale d'uso dell'idropulitrice K 4 Classic.",
+   "ig": "Consigli da professionisti n. 92: l'idropulitrice è comoda per cortili e terrazzi, ma il getto è potente: va usata come dice il manuale.\n\n1. Il getto non si punta mai su persone o animali, né su di sé, sui vestiti o sulle scarpe che si indossano.\n2. Mai su apparecchi elettrici sotto tensione o sulla stessa idropulitrice. La spina non si tocca con le mani bagnate e l'impianto deve avere un interruttore differenziale da 30 mA al massimo.\n3. Su pneumatici e superfici verniciate tieni almeno 30 cm di distanza: una gomma danneggiata può scoppiare.\n4. Se serve una prolunga, i collegamenti devono essere a tenuta d'acqua e non stare a terra.\n\nUsa abiti protettivi e, se si forma una nebbiolina, una mascherina FFP2. Mai sui materiali che contengono amianto. Sono le istruzioni del manuale di un'idropulitrice Kärcher: per la tua vale il suo libretto.\n\nCortili, scale e parti comuni da pulire? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Kärcher, manuale d'uso dell'idropulitrice K 4 Classic.\n\n#idropulitrice #sicurezza #pulizie #cortile #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Con la bella stagione si torna a pulire cortili, terrazzi e vialetti, e spesso si usa l'idropulitrice. Il getto ad alta pressione però è pericoloso se usato male. Prendiamo come esempio il manuale dell'idropulitrice **Kärcher K 4 Classic**; per il tuo apparecchio vale il suo libretto.\n\n## Dove non puntare il getto\n\n- Mai su **persone o animali**, né su di sé, sui propri vestiti o sulle scarpe.\n- Mai su **apparecchi elettrici sotto tensione** né sulla stessa idropulitrice.\n- Mai su materiali che contengono **amianto**.\n\n## Pneumatici e vernici\n\nDa **pneumatici** e **superfici verniciate** si sta **ad almeno 30 cm**: una gomma danneggiata può **scoppiare**.\n\n## Elettricità\n\nL'impianto deve essere protetto da un **interruttore differenziale da 30 mA al massimo** e la spina non si tocca **con le mani bagnate**. Se serve una prolunga, i collegamenti devono essere **a tenuta d'acqua** e **non stare a terra**.\n\n## Protezioni\n\nIl manuale chiede **abiti protettivi** e, se si forma una nebbiolina d'acqua, una **mascherina FFP2**. Attenzione anche ai **bambini** vicino all'apparecchio.\n\n## Ci pensiamo noi\n\nLe [pulizie professionali](/servizi/pulizie-professionali/) di Cooprimavera comprendono parti comuni dei condomini, aziende ed enti, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo e [preventivo gratuiti](/preventivo/): telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- Kärcher, [manuale d'uso K 4 Classic](https://s1.kaercher-media.com/documents/manuals/html/BTA-5854161-000-00/IT.html), «Avvertenze di sicurezza».\n"
+  },
+  {
+   "data": "2027-05-27",
+   "ora": "09:00",
+   "titolo": "Siepi sulla strada: tagliale",
+   "titolo_seo": "Siepi e rami sulla strada: cosa dice il Codice della strada | Cooprimavera",
+   "descrizione": "Chi ha un terreno lungo la strada deve tenere le siepi in ordine, tagliare i rami che coprono i cartelli e togliere quelli caduti: lo dice l'articolo 29 del Codice della strada.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-05-27-siepi-sulla-strada-tagliale.jpg",
+   "file": "2027-05-27-siepi-sulla-strada-tagliale.jpg",
+   "alt": "Foto: una strada di quartiere in una giornata di sole, con siepi alte e alberi ai due lati. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 93. Titolo: «Siepi sulla strada: tagliale». Quattro punti numerati: 1. Non restringere la strada. 2. Cartelli sempre leggibili. 3. Rami caduti: via subito. 4. Chi non lo fa: sanzione. In fondo «Siepi alte? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "93",
+    "titolo": "Siepi sulla strada: tagliale",
+    "righe": [
+     "Non restringere la strada",
+     "Cartelli sempre leggibili",
+     "Rami caduti: via subito",
+     "Chi non lo fa: sanzione"
+    ],
+    "chiusa": "Siepi alte? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-6584411-siepi-strada.jpg",
+    "fuoco": "center 55%",
+    "fonte_foto": "Pexels, foto 6584411 di Mike Bird (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 93: in primavera siepi e alberi crescono in fretta e, se danno sulla strada, il Codice della strada chiede di tagliarli.\n\n1. Chi ha un terreno lungo la strada deve tenere le siepi in modo che non restringano né danneggino la strada.\n2. Vanno tagliati i rami che sporgono oltre il confine e nascondono i cartelli o ne rendono difficile la lettura.\n3. Alberi o rami caduti sulla strada, per il maltempo o per qualunque altra causa, il proprietario li deve togliere il prima possibile.\n4. Chi non rispetta queste regole rischia una sanzione e deve rimettere i luoghi in ordine a sue spese.\n\nVale per villette, terreni e condomini che confinano con una strada.\n\nSiepi e alberi da tagliare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: Codice della strada (d.lgs. 285/1992), art. 29.",
+   "ig": "Consigli da professionisti n. 93: in primavera siepi e alberi crescono in fretta e, se danno sulla strada, il Codice della strada chiede di tagliarli.\n\n1. Chi ha un terreno lungo la strada deve tenere le siepi in modo che non restringano né danneggino la strada.\n2. Vanno tagliati i rami che sporgono oltre il confine e nascondono i cartelli o ne rendono difficile la lettura.\n3. Alberi o rami caduti sulla strada, per il maltempo o per qualunque altra causa, il proprietario li deve togliere il prima possibile.\n4. Chi non rispetta queste regole rischia una sanzione e deve rimettere i luoghi in ordine a sue spese.\n\nVale per villette, terreni e condomini che confinano con una strada.\n\nSiepi e alberi da tagliare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Codice della strada (d.lgs. 285/1992), art. 29.\n\n#siepi #potatura #strada #giardino #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "In primavera siepi e alberi crescono in fretta. Se il giardino confina con una strada, tenerli in ordine non è solo una questione di estetica: lo chiede l'**articolo 29 del Codice della strada**.\n\n## Che cosa dice la legge\n\n- I proprietari dei terreni che confinano con la strada devono **mantenere le siepi** in modo da **non restringere o danneggiare la strada**.\n- Devono **tagliare i rami** che sporgono oltre il confine stradale e che **nascondono i cartelli** o ne rendono difficile la lettura.\n- Se alberi o rami cadono sulla strada, per il maltempo o per qualunque altra causa, il proprietario li deve **rimuovere nel più breve tempo possibile**.\n\n## Che cosa si rischia\n\nChi non rispetta l'articolo rischia una **sanzione amministrativa** e deve **rimettere in ordine i luoghi a sue spese**.\n\n## A chi interessa\n\nA chi ha villette, terreni o giardini condominiali lungo una strada: la primavera è il momento giusto per controllare siepi e rami.\n\n## Ci pensiamo noi\n\nPotature di siepi e alberi, anche alti, le facciamo con il servizio di [giardinaggio](/servizi/giardinaggio/), e gli sfalci li portiamo via noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- Codice della strada, [d.lgs. 285/1992, art. 29](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art29), su Normattiva.\n"
+  },
+  {
+   "data": "2027-05-31",
+   "ora": "09:00",
+   "titolo": "Formiche in casa: chiudi le vie",
+   "titolo_seo": "Formiche in casa: come tenerle lontane | Cooprimavera",
+   "descrizione": "Fessure sigillate, cibo chiuso, piste pulite con acqua e aceto e uno specialista per i nidi nell'edificio: le indicazioni dell'Ufficio federale dell'ambiente svizzero.",
+   "pagina_sito": "/servizi/disinfestazioni/",
+   "immagine": "https://www.cooprimavera.com/social/2027-05-31-formiche-in-casa-chiudi-le-vie.jpg",
+   "file": "2027-05-31-formiche-in-casa-chiudi-le-vie.jpg",
+   "alt": "Foto: una formica nera vista da vicino su un pezzo di legno secco. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 94. Titolo: «Formiche in casa: chiudi le vie». Quattro punti numerati: 1. Sigilla fessure e crepe. 2. Cibo in contenitori chiusi. 3. Pista: acqua e aceto. 4. Nido nel muro? Specialisti. In fondo «Formiche in casa? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "94",
+    "titolo": "Formiche in casa: chiudi le vie",
+    "righe": [
+     "Sigilla fessure e crepe",
+     "Cibo in contenitori chiusi",
+     "Pista: acqua e aceto",
+     "Nido nel muro? Specialisti"
+    ],
+    "chiusa": "Formiche in casa? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-36498275-formica.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 36498275 di Rafael Minguet Delgado (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 94: con il caldo le formiche entrano in casa a cercare cibo: la prima difesa è non lasciargliene.\n\n1. Chiudi le fessure e le crepe da cui entrano e metti le zanzariere alle finestre.\n2. Conserva il cibo in contenitori chiusi, togli subito le briciole, tieni la frutta coperta o in frigo e svuota spesso il contenitore dell'organico, ben chiuso.\n3. Spazza via la fila di formiche e pulisci il percorso con acqua e aceto.\n4. Se il nido è dentro l'edificio, è grande o le formiche tornano sempre, chiama un'impresa specializzata.\n\nI nidi all'aperto, in giardino, si possono lasciare dove sono. Se usi un prodotto, segui l'etichetta: usato male avvelena persone e animali domestici.\n\nFormiche e altri insetti da eliminare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/disinfestazioni\n\nFonti: UFAM (Ufficio federale dell'ambiente, Svizzera), «Formiche».",
+   "ig": "Consigli da professionisti n. 94: con il caldo le formiche entrano in casa a cercare cibo: la prima difesa è non lasciargliene.\n\n1. Chiudi le fessure e le crepe da cui entrano e metti le zanzariere alle finestre.\n2. Conserva il cibo in contenitori chiusi, togli subito le briciole, tieni la frutta coperta o in frigo e svuota spesso il contenitore dell'organico, ben chiuso.\n3. Spazza via la fila di formiche e pulisci il percorso con acqua e aceto.\n4. Se il nido è dentro l'edificio, è grande o le formiche tornano sempre, chiama un'impresa specializzata.\n\nI nidi all'aperto, in giardino, si possono lasciare dove sono. Se usi un prodotto, segui l'etichetta: usato male avvelena persone e animali domestici.\n\nFormiche e altri insetti da eliminare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: UFAM (Ufficio federale dell'ambiente, Svizzera), «Formiche».\n\n#formiche #casa #insetti #estate #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Con il caldo le formiche entrano in casa in fila, a cercare cibo. Per tenerle lontane conta soprattutto la prevenzione. Le indicazioni sono dell'**Ufficio federale dell'ambiente** svizzero (UFAM).\n\n## Chiudere le vie d'accesso\n\n- **Sigilla fessure e crepe** da cui entrano.\n- Metti le **zanzariere** alle finestre.\n\n## Non lasciare cibo\n\n- Conserva gli alimenti in **contenitori chiusi** e togli subito le **briciole**.\n- Tieni la **frutta coperta** o in frigorifero.\n- Usa un contenitore **chiuso** per l'organico e **svuotalo spesso**.\n\n## Se sono già entrate\n\nSpazza via la fila di formiche e **pulisci il percorso con acqua e aceto**.\n\n## Quando chiamare uno specialista\n\nI nidi **all'aperto** si possono lasciare dove sono. Se invece il nido è **dentro l'edificio**, è **grande** o le formiche **tornano sempre**, serve un'impresa specializzata. Chi usa un prodotto deve seguire l'**etichetta**: usato male è pericoloso per persone e animali domestici.\n\n## Ci pensiamo noi\n\nLe [disinfestazioni](/servizi/disinfestazioni/) di Cooprimavera comprendono gli insetti striscianti, per case, condomini e aziende, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- UFAM, [Formiche](https://www.bafu.admin.ch/it/formiche).\n"
+  },
+  {
+   "data": "2027-06-02",
+   "ora": "09:00",
+   "titolo": "Buona Festa della Repubblica",
+   "descrizione": "Gli auguri di Cooprimavera per la Festa della Repubblica 2027.",
+   "pagina_sito": "/",
+   "immagine": "https://www.cooprimavera.com/social/2027-06-02-buona-festa-della-repubblica.jpg",
+   "file": "2027-06-02-buona-festa-della-repubblica.jpg",
+   "alt": "Foto: la bandiera italiana sventola su un'asta bianca contro un cielo azzurro senza nuvole. In alto «Auguri». Su una fascia scura il titolo «Buona Festa della Repubblica» e sotto «2 giugno, gli auguri di Cooprimavera». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "foto",
+    "tema": "Auguri",
+    "titolo": "Buona Festa della Repubblica",
+    "sotto": "2 giugno, gli auguri di Cooprimavera",
+    "foto": "social/grafiche/foto/pexels-17881598-bandiera-italiana.jpg",
+    "fonte_foto": "Pexels, foto 17881598 di Jan van der Wolf (licenza Pexels)"
+   },
+   "fb": "Buona Festa della Repubblica da Cooprimavera!\n\nIl 2 e 3 giugno 1946, con un referendum, gli italiani scelsero la Repubblica. Oggi lo ricordiamo insieme.\n\nA chi lavora anche oggi, un grazie.",
+   "ig": "Buona Festa della Repubblica da Cooprimavera! Il 2 e 3 giugno 1946, con un referendum, gli italiani scelsero la Repubblica.\n\n#2giugno #FestadellaRepubblica #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani"
+  },
+  {
+   "data": "2027-06-03",
+   "ora": "09:00",
+   "titolo": "Scala portatile: sempre stabile",
+   "titolo_seo": "Scala portatile: le regole per non cadere | Cooprimavera",
+   "descrizione": "Piedini antiscivolo, appoggio stabile, scala bloccata prima di salire e una mano sempre salda: le regole del Testo unico sulla sicurezza, utili anche a casa.",
+   "pagina_sito": "/servizi/piccole-manutenzioni/",
+   "immagine": "https://www.cooprimavera.com/social/2027-06-03-scala-portatile-sempre-stabile.jpg",
+   "file": "2027-06-03-scala-portatile-sempre-stabile.jpg",
+   "alt": "Foto: uno sgabello a scala in alluminio aperto davanti a una parete grezza appena intonacata, con uno straccio appoggiato in cima. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 95. Titolo: «Scala portatile: sempre stabile». Quattro punti numerati: 1. Piedini antiscivolo integri. 2. Appoggio piano e stabile. 3. Bloccata prima di salire. 4. Una mano sempre salda. In fondo «Lavori in alto? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "95",
+    "titolo": "Scala portatile: sempre stabile",
+    "righe": [
+     "Piedini antiscivolo integri",
+     "Appoggio piano e stabile",
+     "Bloccata prima di salire",
+     "Una mano sempre salda"
+    ],
+    "chiusa": "Lavori in alto? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-14408187-scala.jpg",
+    "fuoco": "center 22%",
+    "fonte_foto": "Pexels, foto 14408187 di Carina van Vlerken (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 95: prima di salire su una scala, per una lampadina o una tenda, bastano pochi controlli per non cadere.\n\n1. La scala deve avere i piedini antiscivolo, integri.\n2. Va appoggiata su una base piana e stabile, in modo che non possa scivolare né spostarsi.\n3. Prima di salire controlla che sia aperta del tutto e bloccata, con gli eventuali elementi di prolunga fissati.\n4. Mentre sali e lavori tieni sempre una presa sicura: gli oggetti da portare non devono impedirtelo.\n\nSe la scala rischia di muoversi, qualcuno la tiene ferma alla base. Sono le regole che il Testo unico sulla sicurezza fissa per i luoghi di lavoro: valgono bene anche a casa.\n\nTinteggiature e piccole riparazioni da fare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/piccole-manutenzioni\n\nFonti: D.lgs. 81/2008 (Testo unico sulla sicurezza sul lavoro), art. 113.",
+   "ig": "Consigli da professionisti n. 95: prima di salire su una scala, per una lampadina o una tenda, bastano pochi controlli per non cadere.\n\n1. La scala deve avere i piedini antiscivolo, integri.\n2. Va appoggiata su una base piana e stabile, in modo che non possa scivolare né spostarsi.\n3. Prima di salire controlla che sia aperta del tutto e bloccata, con gli eventuali elementi di prolunga fissati.\n4. Mentre sali e lavori tieni sempre una presa sicura: gli oggetti da portare non devono impedirtelo.\n\nSe la scala rischia di muoversi, qualcuno la tiene ferma alla base. Sono le regole che il Testo unico sulla sicurezza fissa per i luoghi di lavoro: valgono bene anche a casa.\n\nTinteggiature e piccole riparazioni da fare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: D.lgs. 81/2008 (Testo unico sulla sicurezza sul lavoro), art. 113.\n\n#sicurezza #scala #casa #manutenzione #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Le cadute dalla scala capitano anche per lavori da pochi minuti: cambiare una lampadina, appendere una tenda, pulire un pensile. Le regole per le scale portatili le fissa il **Testo unico sulla sicurezza sul lavoro** (d.lgs. 81/2008, articolo 113): sono pensate per i luoghi di lavoro, ma sono buone regole anche a casa.\n\n## La scala\n\nLe scale portatili devono avere i **piedini antisdrucciolevoli**, cioè antiscivolo, in buono stato.\n\n## Dove appoggiarla\n\nLa scala va sistemata su una **base stabile**, in modo che **non possa scivolare** né spostarsi mentre la si usa. Se c'è il rischio che si muova, **qualcuno la tiene ferma alla base**.\n\n## Prima di salire\n\nGli elementi che allungano la scala o la tengono aperta devono essere **bloccati e fissati prima di salire**.\n\n## Mentre si lavora\n\nSi deve poter tenere **sempre una presa sicura**. Gli oggetti da portare non devono impedirlo.\n\n## Ci pensiamo noi\n\nTinteggiature, piccole riparazioni e lavori di manutenzione in casa, in ufficio e nei condomini li facciamo con il servizio di [piccole manutenzioni](/servizi/piccole-manutenzioni/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- [D.lgs. 81/2008, art. 113](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2008-04-09;81~art113), «Scale», su Normattiva.\n"
+  },
+  {
+   "data": "2027-06-07",
+   "ora": "09:00",
+   "titolo": "Oleandro: potalo con i guanti",
+   "titolo_seo": "Oleandro: pianta tossica, come potarlo in sicurezza | Cooprimavera",
+   "descrizione": "L'oleandro è tossico se ingerito e anche il fumo dei rami bruciati fa male. Guanti, pelle coperta e scarti lontani da bambini e animali: le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-06-07-oleandro-potalo-con-i-guanti.jpg",
+   "file": "2027-06-07-oleandro-potalo-con-i-guanti.jpg",
+   "alt": "Foto: un viale di campagna fra due grandi cespugli di oleandro fioriti di bianco e rosa, sotto un cielo azzurro. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 96. Titolo: «Oleandro: potalo con i guanti». Quattro punti numerati: 1. È tossico se ingerito. 2. Guanti e braccia coperte. 3. Rami tagliati: mai al fuoco. 4. Lontano da bambini e animali. In fondo «Potature da fare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "96",
+    "titolo": "Oleandro: potalo con i guanti",
+    "righe": [
+     "È tossico se ingerito",
+     "Guanti e braccia coperte",
+     "Rami tagliati: mai al fuoco",
+     "Lontano da bambini e animali"
+    ],
+    "chiusa": "Potature da fare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-32792545-oleandri.jpg",
+    "fuoco": "center 45%",
+    "fonte_foto": "Pexels, foto 32792545 di Yaşar Başkurt (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 96: l'oleandro è la pianta delle nostre estati, ma è tossico: si pota con qualche precauzione.\n\n1. La pianta è tossica se ingerita: insegna ai bambini a non mettere in bocca foglie e fiori.\n2. Quando poti, usa i guanti e tieni la pelle coperta.\n3. I rami tagliati non si bruciano: anche il fumo è nocivo.\n4. Raccogli subito gli scarti della potatura e tienili lontano da bambini e animali domestici.\n\nSe un bambino ne ha mangiato una parte, chiedi subito aiuto a un medico, porta con te un pezzo della pianta e non farlo vomitare. L'oleandro ama il pieno sole e sopporta bene anche potature decise.\n\nPotature di siepi, arbusti e alberi? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), schede «Nerium oleander» e «Potentially harmful garden plants».",
+   "ig": "Consigli da professionisti n. 96: l'oleandro è la pianta delle nostre estati, ma è tossico: si pota con qualche precauzione.\n\n1. La pianta è tossica se ingerita: insegna ai bambini a non mettere in bocca foglie e fiori.\n2. Quando poti, usa i guanti e tieni la pelle coperta.\n3. I rami tagliati non si bruciano: anche il fumo è nocivo.\n4. Raccogli subito gli scarti della potatura e tienili lontano da bambini e animali domestici.\n\nSe un bambino ne ha mangiato una parte, chiedi subito aiuto a un medico, porta con te un pezzo della pianta e non farlo vomitare. L'oleandro ama il pieno sole e sopporta bene anche potature decise.\n\nPotature di siepi, arbusti e alberi? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), schede «Nerium oleander» e «Potentially harmful garden plants».\n\n#oleandro #potatura #giardino #sicurezza #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "L'oleandro fiorisce per tutta l'estate in giardini, viali e terrazzi. È una pianta robusta, ma è **tossica**. Le indicazioni per potarla in sicurezza sono della **Royal Horticultural Society** (RHS).\n\n## Perché fare attenzione\n\nNella sua scheda la RHS indica l'oleandro come **tossico se ingerito** e avverte che anche il **fumo** prodotto bruciandolo è **nocivo**.\n\n## Quando lo poti\n\n- Usa i **guanti** e tieni **braccia e gambe coperte**.\n- **Non bruciare** i rami tagliati.\n- Raccogli subito gli scarti e tienili **lontano da bambini e animali domestici**.\n\n## Con i bambini\n\nInsegna ai bambini a **non mettere in bocca** foglie, fiori o semi delle piante. Se un bambino ne ha mangiato una parte, la RHS consiglia di **chiedere subito aiuto a un medico**, portare con sé **un campione della pianta** e **non provocare il vomito**.\n\n## Come cresce\n\nL'oleandro vuole il **pieno sole** e sopporta bene anche **potature decise**.\n\n## Ci pensiamo noi\n\nPotature di siepi, arbusti e alberi, con la raccolta degli scarti, le facciamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Nerium oleander](https://www.rhs.org.uk/plants/98456/nerium-oleander-l/details).\n- RHS, [Potentially harmful garden plants](https://www.rhs.org.uk/prevention-protection/potentially-harmful-garden-plants).\n"
+  },
+  {
+   "data": "2027-06-10",
+   "ora": "09:00",
+   "titolo": "Lavori all'aperto col caldo",
+   "titolo_seo": "Lavorare all'aperto con il caldo: come proteggersi | Cooprimavera",
+   "descrizione": "Bere spesso, pause all'ombra, niente lavori pesanti tra le 12:30 e le 16 nei giorni a rischio, abiti chiari e cappello: le indicazioni della Regione Lazio.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-06-10-lavori-all-aperto-col-caldo.jpg",
+   "file": "2027-06-10-lavori-all-aperto-col-caldo.jpg",
+   "alt": "Foto: un cappello di paglia a tesa larga appoggiato sull'erba verde, tra piccoli fiori gialli. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 97. Titolo: «Lavori all'aperto col caldo». Quattro punti numerati: 1. Bevi anche senza sete. 2. Pause all'ombra, spesso. 3. Evita le ore 12:30-16. 4. Cappello e abiti chiari. In fondo «Verde d'estate? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "97",
+    "titolo": "Lavori all'aperto col caldo",
+    "righe": [
+     "Bevi anche senza sete",
+     "Pause all'ombra, spesso",
+     "Evita le ore 12:30-16",
+     "Cappello e abiti chiari"
+    ],
+    "chiusa": "Verde d'estate? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-16824521-cappello-paglia.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 16824521 di Kristin L (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 97: con il caldo il lavoro all'aperto, anche in giardino, va organizzato per proteggere la salute.\n\n1. Tieni l'acqua a portata di mano e bevi spesso, anche senza sete.\n2. Fai pause frequenti in un posto fresco e all'ombra.\n3. Comincia nelle ore più fresche e, quando il rischio è alto, evita di lavorare al sole tra le 12:30 e le 16.\n4. Indossa abiti leggeri, traspiranti e chiari, un cappello a tesa larga e la crema solare.\n\nMeglio non lavorare da soli e dire subito se ci si sente male. Nell'estate 2026 un'ordinanza della Regione Lazio ha vietato, nei giorni a rischio alto, il lavoro prolungato al sole tra le 12:30 e le 16 in agricoltura, florovivaismo e cantieri: per il 2027 vanno controllate le nuove ordinanze.\n\nGiardini e aree verdi da curare anche d'estate? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: Regione Lazio, «Colpo di calore? Colpa del calore!», kit informativo 2026.",
+   "ig": "Consigli da professionisti n. 97: con il caldo il lavoro all'aperto, anche in giardino, va organizzato per proteggere la salute.\n\n1. Tieni l'acqua a portata di mano e bevi spesso, anche senza sete.\n2. Fai pause frequenti in un posto fresco e all'ombra.\n3. Comincia nelle ore più fresche e, quando il rischio è alto, evita di lavorare al sole tra le 12:30 e le 16.\n4. Indossa abiti leggeri, traspiranti e chiari, un cappello a tesa larga e la crema solare.\n\nMeglio non lavorare da soli e dire subito se ci si sente male. Nell'estate 2026 un'ordinanza della Regione Lazio ha vietato, nei giorni a rischio alto, il lavoro prolungato al sole tra le 12:30 e le 16 in agricoltura, florovivaismo e cantieri: per il 2027 vanno controllate le nuove ordinanze.\n\nGiardini e aree verdi da curare anche d'estate? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Regione Lazio, «Colpo di calore? Colpa del calore!», kit informativo 2026.\n\n#caldo #sicurezza #lavoro #estate #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "D'estate chi lavora all'aperto, nei giardini come nei cantieri, è più esposto al **colpo di calore**. La Regione Lazio ha raccolto le precauzioni nel kit informativo **«Colpo di calore? Colpa del calore!»**.\n\n## Acqua e pause\n\n- Tieni l'**acqua** sempre a disposizione e **bevi spesso, anche senza sete**.\n- Fai **pause frequenti** in un posto fresco e **all'ombra**.\n\n## Gli orari\n\nConviene cominciare nelle **ore più fresche** e organizzare i turni. Quando il rischio è alto, si evita il lavoro al sole **tra le 12:30 e le 16**.\n\nNell'estate 2026 un'**ordinanza della Regione Lazio** ha vietato, nei giorni con rischio **alto** sulla mappa Worklimate, il lavoro prolungato al sole tra le 12:30 e le 16 in agricoltura, florovivaismo e cantieri. Per l'estate 2027 vanno controllate le nuove ordinanze.\n\n## Abiti\n\nAbiti **leggeri, traspiranti e chiari**, un **cappello a tesa larga** e la **crema solare**.\n\n## Non da soli\n\nMeglio **non lavorare da soli** e dire subito a qualcuno se ci si sente male.\n\n## Ci pensiamo noi\n\nGiardini e aree verdi di case, condomini e aziende li curiamo tutto l'anno con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- Regione Lazio, [Colpo di calore? Colpa del calore! Kit informativo 2026](https://regione.lazio.it/sites/default/files/2026-07/Kit%20informativo%20Colpo%20di%20Calore%20ITA%202026.pdf).\n"
+  },
+  {
+   "data": "2027-06-14",
+   "ora": "09:00",
+   "titolo": "Scuole chiuse: pulizie di fondo",
+   "descrizione": "Pulizie di fondo di aule, bagni e spazi comuni durante la chiusura estiva delle scuole, a Roma e nei Castelli Romani, con sopralluogo e preventivo gratuiti.",
+   "pagina_sito": "/servizi/pulizie-professionali/",
+   "immagine": "https://www.cooprimavera.com/social/2027-06-14-scuole-chiuse-pulizie-di-fondo.jpg",
+   "file": "2027-06-14-scuole-chiuse-pulizie-di-fondo.jpg",
+   "alt": "Foto: un'aula scolastica vuota e ordinata, con banchi e sedie in legno chiaro, la lavagna verde e le pareti azzurre. In alto «Pulizie». Su una fascia scura il titolo «Scuole chiuse: pulizie di fondo» e sotto «Aule, bagni e spazi comuni». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "foto",
+    "tema": "Pulizie",
+    "titolo": "Scuole chiuse: pulizie di fondo",
+    "sotto": "Aule, bagni e spazi comuni",
+    "foto": "social/grafiche/foto/pexels-36650154-aula.jpg",
+    "fonte_foto": "Pexels, foto 36650154 di Valentin Ivantsov (licenza Pexels)"
+   },
+   "fb": "Le lezioni finiscono e le scuole si svuotano: è il momento delle pulizie che durante l'anno non si riescono a fare. Aule, corridoi, bagni e spazi comuni puliti a fondo, vetri compresi, per ripartire a settembre.\n\nLavoriamo per scuole, enti e istituti a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia, con orari concordati. Sopralluogo e preventivo gratuiti: telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-professionali",
+   "ig": "Scuole chiuse per l'estate: pulizie di fondo di aule, bagni e spazi comuni, vetri compresi, per ripartire a settembre. Telefono e WhatsApp 06 63 46 70, link in bio.\n\n#scuola #pulizie #estate #enti #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani"
+  },
+  {
+   "data": "2027-06-17",
+   "ora": "09:00",
+   "titolo": "Casa fresca, condizionatore giusto",
+   "titolo_seo": "Condizionatore e casa fresca: i consigli ENEA | Cooprimavera",
+   "descrizione": "Non sotto i 26 °C, 2-3 gradi meno che fuori, tapparelle giù di giorno e finestre aperte di notte: i consigli ENEA per stare freschi spendendo meno.",
+   "pagina_sito": "/servizi/pulizie-uffici/",
+   "immagine": "https://www.cooprimavera.com/social/2027-06-17-casa-fresca-condizionatore-giusto.jpg",
+   "file": "2027-06-17-casa-fresca-condizionatore-giusto.jpg",
+   "alt": "Foto: una finestra con tre persiane chiare chiuse su una facciata gialla, con le ombre delle stecche al sole. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 98. Titolo: «Casa fresca, condizionatore giusto». Quattro punti numerati: 1. Non sotto i 26 °C. 2. 2-3 gradi meno di fuori. 3. Di giorno tapparelle giù. 4. Di notte finestre aperte. In fondo «Ufficio da pulire? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "98",
+    "titolo": "Casa fresca, condizionatore giusto",
+    "righe": [
+     "Non sotto i 26 °C",
+     "2-3 gradi meno di fuori",
+     "Di giorno tapparelle giù",
+     "Di notte finestre aperte"
+    ],
+    "chiusa": "Ufficio da pulire? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-19073601-persiane.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 19073601 di Jan van der Wolf (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 98: per stare freschi d'estate e consumare meno bastano poche regole, quelle di ENEA.\n\n1. Non impostare il condizionatore sotto i 26 °C.\n2. Spesso basta una temperatura di 2-3 gradi più bassa di quella esterna.\n3. Di giorno abbassa tapparelle e tende sulle finestre al sole: il calore che entra può calare fino all'80%.\n4. Di notte, a condizionatore spento, apri le finestre per far entrare l'aria più fresca.\n\nAiuta anche la funzione di deumidificazione. E tieni chiuse le porte, per raffreddare solo le stanze che usi.\n\nUffici, studi e negozi da tenere puliti? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-uffici\n\nFonti: ENEA, «Energy: a smart summer cooling guide» (2026).",
+   "ig": "Consigli da professionisti n. 98: per stare freschi d'estate e consumare meno bastano poche regole, quelle di ENEA.\n\n1. Non impostare il condizionatore sotto i 26 °C.\n2. Spesso basta una temperatura di 2-3 gradi più bassa di quella esterna.\n3. Di giorno abbassa tapparelle e tende sulle finestre al sole: il calore che entra può calare fino all'80%.\n4. Di notte, a condizionatore spento, apri le finestre per far entrare l'aria più fresca.\n\nAiuta anche la funzione di deumidificazione. E tieni chiuse le porte, per raffreddare solo le stanze che usi.\n\nUffici, studi e negozi da tenere puliti? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: ENEA, «Energy: a smart summer cooling guide» (2026).\n\n#caldo #condizionatore #risparmioenergetico #casa #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "D'estate il condizionatore fa la differenza, ma anche i consumi. **ENEA**, l'agenzia nazionale per le nuove tecnologie, l'energia e lo sviluppo economico sostenibile, ha pubblicato una guida per stare freschi spendendo meno.\n\n## La temperatura giusta\n\n- Non scendere **sotto i 26 °C**.\n- Spesso basta una temperatura **2-3 gradi più bassa** di quella esterna.\n- Anche la funzione di **deumidificazione** aiuta a sentire meno il caldo.\n\n## Il sole fuori\n\nDi giorno abbassa **tapparelle, persiane e tende** sulle finestre al sole: secondo ENEA il calore che entra si riduce **fino all'80%**.\n\n## L'aria della notte\n\nDi notte, a condizionatore spento, **apri le finestre** per far entrare l'aria più fresca.\n\n## Solo dove serve\n\nTieni **chiuse le porte** e raffresca solo le stanze che usi.\n\n## Ci pensiamo noi\n\nLe [pulizie degli uffici](/servizi/pulizie-uffici/) di Cooprimavera tengono in ordine uffici, studi e negozi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo e [preventivo gratuiti](/preventivo/): telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- ENEA, [Energy: a smart summer cooling guide](https://www.media.enea.it/en/press-releases-and-news/years-archive/year-2026/energy-a-smart-summer-cooling-guide.html).\n"
+  },
+  {
+   "data": "2027-06-21",
+   "ora": "09:00",
+   "titolo": "Alberi giovani: acqua d'estate",
+   "titolo_seo": "Alberi appena piantati: quanta acqua d'estate | Cooprimavera",
+   "descrizione": "Nei primi due anni gli alberi giovani vanno annaffiati a fondo nei periodi secchi, con pacciamatura e un cerchio senza erba intorno al tronco: le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-06-21-alberi-giovani-acqua-d-estate.jpg",
+   "file": "2027-06-21-alberi-giovani-acqua-d-estate.jpg",
+   "alt": "Foto: una mano versa acqua da un annaffiatoio di metallo alla base di un alberello appena piantato e legato a due pali, nel prato. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 99. Titolo: «Alberi giovani: acqua d'estate». Quattro punti numerati: 1. Primi 2 anni: acqua a fondo. 2. 36-54 litri a settimana. 3. Pacciame, ma non sul tronco. 4. Niente erba intorno. In fondo «Alberi da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "99",
+    "titolo": "Alberi giovani: acqua d'estate",
+    "righe": [
+     "Primi 2 anni: acqua a fondo",
+     "36-54 litri a settimana",
+     "Pacciame, ma non sul tronco",
+     "Niente erba intorno"
+    ],
+    "chiusa": "Alberi da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-7656746-albero-giovane.jpg",
+    "fuoco": "center 55%",
+    "fonte_foto": "Pexels, foto 7656746 di Thirdman (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 99: un albero piantato da poco soffre le prime estati: senza acqua le radici non crescono.\n\n1. Nei primi due anni, quando non piove, gli alberi giovani si annaffiano a fondo, perché l'acqua arrivi a tutte le radici.\n2. La RHS indica 4-6 annaffiatoi da 9 litri a settimana, cioè 36-54 litri.\n3. Copri il terreno sopra le radici con 7,5 cm di pacciamatura, lasciando libero uno spazio di 10-15 cm intorno al tronco.\n4. Se l'albero è nel prato, lascia senza erba un cerchio di almeno 90 cm di diametro: l'erba gli toglie acqua e nutrienti.\n\nLe quantità sono pensate per il clima inglese: con le nostre estati, controlla spesso il terreno.\n\nAlberi e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «How to grow trees».",
+   "ig": "Consigli da professionisti n. 99: un albero piantato da poco soffre le prime estati: senza acqua le radici non crescono.\n\n1. Nei primi due anni, quando non piove, gli alberi giovani si annaffiano a fondo, perché l'acqua arrivi a tutte le radici.\n2. La RHS indica 4-6 annaffiatoi da 9 litri a settimana, cioè 36-54 litri.\n3. Copri il terreno sopra le radici con 7,5 cm di pacciamatura, lasciando libero uno spazio di 10-15 cm intorno al tronco.\n4. Se l'albero è nel prato, lascia senza erba un cerchio di almeno 90 cm di diametro: l'erba gli toglie acqua e nutrienti.\n\nLe quantità sono pensate per il clima inglese: con le nostre estati, controlla spesso il terreno.\n\nAlberi e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «How to grow trees».\n\n#alberi #giardino #irrigazione #estate #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Un albero piantato in autunno o in primavera affronta la sua prima estate con radici ancora piccole. Le indicazioni per aiutarlo sono della **Royal Horticultural Society** (RHS).\n\n## Acqua nei primi due anni\n\nNei **primi due anni** dopo la messa a dimora gli alberi giovani si annaffiano **a fondo nei periodi secchi**, perché l'acqua arrivi a tutta la profondità delle radici. La RHS indica **4-6 annaffiatoi da 9 litri a settimana**, cioè **36-54 litri**. Sono quantità pensate per il clima inglese: con le nostre estati conviene controllare spesso il terreno.\n\n## Pacciamatura\n\nSopra la zona delle radici si stende uno strato di **7,5 cm** di pacciamatura, lasciando libero uno spazio di **10-15 cm intorno al tronco**.\n\n## Niente erba intorno\n\nErba ed erbacce **competono** con l'albero per acqua e nutrienti. Se l'albero è nel prato, la RHS consiglia di lasciare senza erba un cerchio di **almeno 90 cm di diametro**.\n\n## Ci pensiamo noi\n\nAlberi, prati e giardini di case, condomini e aziende li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [How to grow trees](https://www.rhs.org.uk/plants/types/trees/growing-guide).\n"
+  },
+  {
+   "data": "2027-06-24",
+   "ora": "09:00",
+   "titolo": "Alberi da frutto: potatura verde",
+   "titolo_seo": "Potatura verde di meli e peri a spalliera: come e quando | Cooprimavera",
+   "descrizione": "Meli e peri a spalliera o a cordone si potano anche d'estate: germogli oltre 20 cm accorciati a tre foglie e via i getti verticali. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-06-24-alberi-da-frutto-potatura-verde.jpg",
+   "file": "2027-06-24-alberi-da-frutto-potatura-verde.jpg",
+   "alt": "Foto: due alberi da frutto allevati a spalliera contro la parete in legno di una casa, con una vecchia ruota di carro appoggiata in basso. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 100. Titolo: «Alberi da frutto: potatura verde». Quattro punti numerati: 1. Da luglio a settembre. 2. Oltre 20 cm: a tre foglie. 3. Sotto i 20 cm: lasciali. 4. Via i getti verticali. In fondo «Frutteto da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "100",
+    "titolo": "Alberi da frutto: potatura verde",
+    "righe": [
+     "Da luglio a settembre",
+     "Oltre 20 cm: a tre foglie",
+     "Sotto i 20 cm: lasciali",
+     "Via i getti verticali"
+    ],
+    "chiusa": "Frutteto da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-37954941-spalliera.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 37954941 di Memory Lane (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 100: meli e peri allevati a spalliera o a cordone si potano anche d'estate, sui germogli dell'anno.\n\n1. Si fa da luglio a settembre, quando i germogli nuovi sono diventati legnosi alla base: prima i peri, poi i meli.\n2. I rami laterali più lunghi di 20 cm si accorciano a tre foglie sopra il ciuffo di foglie alla base.\n3. I germogli più corti di 20 cm si lasciano.\n4. Si tolgono i getti vigorosi che crescono dritti verso l'alto.\n\nLa potatura verde mantiene la forma degli alberi a spalliera, a cordone o a ventaglio e fa arrivare più luce ai frutti. Le date della RHS sono quelle inglesi: conta che i germogli siano legnosi alla base.\n\nFrutteti e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «Apples and pears: summer pruning».",
+   "ig": "Consigli da professionisti n. 100: meli e peri allevati a spalliera o a cordone si potano anche d'estate, sui germogli dell'anno.\n\n1. Si fa da luglio a settembre, quando i germogli nuovi sono diventati legnosi alla base: prima i peri, poi i meli.\n2. I rami laterali più lunghi di 20 cm si accorciano a tre foglie sopra il ciuffo di foglie alla base.\n3. I germogli più corti di 20 cm si lasciano.\n4. Si tolgono i getti vigorosi che crescono dritti verso l'alto.\n\nLa potatura verde mantiene la forma degli alberi a spalliera, a cordone o a ventaglio e fa arrivare più luce ai frutti. Le date della RHS sono quelle inglesi: conta che i germogli siano legnosi alla base.\n\nFrutteti e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «Apples and pears: summer pruning».\n\n#alberidafrutto #potatura #frutteto #giardinaggio #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Gli alberi da frutto allevati in forme compatte, come la **spalliera**, il **cordone** o il **ventaglio**, hanno bisogno anche di una potatura estiva, detta **potatura verde**. Le indicazioni sono della **Royal Horticultural Society** (RHS).\n\n## Quando\n\nDa **luglio a settembre**, quando i germogli dell'anno sono diventati **legnosi alla base**. Si comincia dai **peri**, poi i **meli**. Le date della RHS sono pensate per l'Inghilterra: più che il calendario, conta lo stato dei germogli.\n\n## Come\n\n- I rami laterali **più lunghi di 20 cm** si accorciano a **tre foglie** sopra il ciuffo di foglie alla base.\n- I germogli **più corti di 20 cm** si lasciano.\n- Si tolgono i **getti vigorosi** che crescono dritti verso l'alto.\n\n## Perché\n\nLa potatura verde mantiene la **forma** degli alberi allevati in modo compatto e fa arrivare **più luce ai frutti**.\n\n## Ci pensiamo noi\n\nFrutteti, giardini e potature li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Apples and pears: summer pruning](https://www.rhs.org.uk/fruit/apples/summer-pruning).\n"
+  },
+  {
+   "data": "2027-06-28",
+   "ora": "09:00",
+   "titolo": "Compost: verde e secco",
+   "titolo_seo": "Compost in giardino: come bilanciare scarti verdi e secchi | Cooprimavera",
+   "descrizione": "Scarti verdi come erba e bucce, scarti secchi come rametti e cartone: tra il 25 e il 50% di verde, cumulo rigirato e umido. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-06-28-compost-verde-e-secco.jpg",
+   "file": "2027-06-28-compost-verde-e-secco.jpg",
+   "alt": "Foto: una compostiera aperta in legno scuro nell'erba, piena di scarti di frutta e verdura. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 101. Titolo: «Compost: verde e secco». Quattro punti numerati: 1. Verde: erba e bucce. 2. Secco: rametti e cartone. 3. Verde fra il 25 e il 50%. 4. Rigira e tieni umido. In fondo «Sfalci da gestire? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "101",
+    "titolo": "Compost: verde e secco",
+    "righe": [
+     "Verde: erba e bucce",
+     "Secco: rametti e cartone",
+     "Verde fra il 25 e il 50%",
+     "Rigira e tieni umido"
+    ],
+    "chiusa": "Sfalci da gestire? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-5503338-compostiera.jpg",
+    "fuoco": "center 65%",
+    "fonte_foto": "Pexels, foto 5503338 di Eva Bronzini (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 101: un buon compost nasce dall'equilibrio fra scarti verdi e scarti secchi.\n\n1. Gli scarti «verdi» sono erba tagliata, erbacce annuali, bucce di frutta e verdura.\n2. Quelli «secchi» sono rametti di potatura sminuzzati, paglia, cartone strappato a pezzi.\n3. Il verde dovrebbe essere più o meno fra il 25 e il 50% del totale, e l'erba tagliata va mescolata con il secco.\n4. Rigira il cumulo qualche volta all'anno e d'estate tienilo umido. Se è bagnato e puzza, aggiungi secco e coprilo.\n\nIl compost è pronto dopo un periodo che va da sei mesi a due anni. Quando lo rigiri usa guanti e mascherina antipolvere.\n\nGiardini da curare e verde da smaltire? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «Composting».",
+   "ig": "Consigli da professionisti n. 101: un buon compost nasce dall'equilibrio fra scarti verdi e scarti secchi.\n\n1. Gli scarti «verdi» sono erba tagliata, erbacce annuali, bucce di frutta e verdura.\n2. Quelli «secchi» sono rametti di potatura sminuzzati, paglia, cartone strappato a pezzi.\n3. Il verde dovrebbe essere più o meno fra il 25 e il 50% del totale, e l'erba tagliata va mescolata con il secco.\n4. Rigira il cumulo qualche volta all'anno e d'estate tienilo umido. Se è bagnato e puzza, aggiungi secco e coprilo.\n\nIl compost è pronto dopo un periodo che va da sei mesi a due anni. Quando lo rigiri usa guanti e mascherina antipolvere.\n\nGiardini da curare e verde da smaltire? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «Composting».\n\n#compost #giardino #orto #riciclo #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "D'estate il giardino produce molti scarti: erba tagliata, foglie, rametti. Con il compost diventano un concime per l'orto e le aiuole. Le indicazioni sono della **Royal Horticultural Society** (RHS).\n\n## Verde e secco\n\n- Gli scarti **verdi** sono quelli umidi e freschi: **erba tagliata, erbacce annuali, bucce di frutta e verdura**.\n- Gli scarti **secchi** sono **rametti di potatura sminuzzati, paglia, cartone strappato a pezzi**.\n\nLa RHS indica che il verde dovrebbe essere più o meno **fra il 25 e il 50%** del totale. L'**erba tagliata** va mescolata bene con il secco.\n\n## Rigirare e bagnare\n\nIl cumulo si **rigira qualche volta all'anno** e d'estate si tiene **umido**. Se è troppo **bagnato** e manda cattivo odore, si aggiunge **secco** e si copre.\n\n## Quando è pronto\n\nCi vuole **da sei mesi a due anni**. Quando si rigira il compost, meglio usare **guanti** e una **mascherina antipolvere**.\n\n## Ci pensiamo noi\n\nCon il servizio di [giardinaggio](/servizi/giardinaggio/) curiamo giardini e aree verdi e portiamo via noi sfalci e potature, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Composting](https://www.rhs.org.uk/soil-composts-mulches/composting).\n"
+  },
+  {
+   "data": "2027-07-01",
+   "ora": "09:00",
+   "titolo": "In ferie, il giardino resta curato",
+   "descrizione": "Taglio del prato, siepi e controllo dell'irrigazione durante le ferie, per case, condomini e aziende a Roma e nei Castelli Romani.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-07-01-in-ferie-il-giardino-resta-curato.jpg",
+   "file": "2027-07-01-in-ferie-il-giardino-resta-curato.jpg",
+   "alt": "Foto: un irrigatore a spruzzo in funzione su un prato verde, con le gocce controluce e alberi sullo sfondo. In alto «Giardinaggio». Su una fascia scura il titolo «In ferie, il giardino resta curato» e sotto «Prato, siepi e irrigazione mentre sei via». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "foto",
+    "tema": "Giardinaggio",
+    "titolo": "In ferie, il giardino resta curato",
+    "sotto": "Prato, siepi e irrigazione mentre sei via",
+    "foto": "social/grafiche/foto/pexels-34319684-irrigatore.jpg",
+    "fonte_foto": "Pexels, foto 34319684 di Sóc Năng Động (licenza Pexels)"
+   },
+   "fb": "Luglio e agosto sono i mesi delle partenze, ma il giardino non va in vacanza: l'erba cresce, le siepi si allungano e un impianto di irrigazione che si guasta può far seccare le piante.\n\nMentre sei via possiamo occuparci noi del verde: taglio del prato, siepi, controllo e regolazione dell'irrigazione, raccolta degli sfalci. Lo stesso vale per i giardini dei condomini e le aree verdi delle aziende che chiudono ad agosto.\n\nLavoriamo a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo gratuito: telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio",
+   "ig": "In vacanza tranquillo: taglio del prato, siepi e controllo dell'irrigazione mentre sei via, anche per condomini e aziende. Telefono e WhatsApp 06 63 46 70, link in bio.\n\n#giardinaggio #vacanze #irrigazione #giardino #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani"
+  },
+  {
+   "data": "2027-07-05",
+   "ora": "09:00",
+   "titolo": "Piante in vaso: prima di partire",
+   "titolo_seo": "Piante in vaso in vacanza: come prepararle | Cooprimavera",
+   "descrizione": "Vasi lontani dal sole del pomeriggio, raggruppati sui sottovasi, annaffiati a fondo prima di partire e affidati a una persona di fiducia: le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-07-05-piante-in-vaso-prima-di-partire.jpg",
+   "file": "2027-07-05-piante-in-vaso-prima-di-partire.jpg",
+   "alt": "Foto: una fila di piante in vaso sul muretto di un portico, davanti a porte a vetri. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 102. Titolo: «Piante in vaso: prima di partire». Quattro punti numerati: 1. Lontano dal sole del pomeriggio. 2. Raggruppali, con i sottovasi. 3. Annaffia a fondo prima. 4. Qualcuno di fiducia per i vasi. In fondo «Verde da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "102",
+    "titolo": "Piante in vaso: prima di partire",
+    "righe": [
+     "Lontano dal sole del pomeriggio",
+     "Raggruppali, con i sottovasi",
+     "Annaffia a fondo prima",
+     "Qualcuno di fiducia per i vasi"
+    ],
+    "chiusa": "Verde da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-19324257-vasi-balcone.jpg",
+    "fuoco": "center 60%",
+    "fonte_foto": "Pexels, foto 19324257 di Pew Nguyen (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 102: prima delle vacanze si possono preparare le piante in vaso a qualche giorno senza cure.\n\n1. Sposta i vasi in un punto riparato dal sole del pomeriggio.\n2. Raggruppali vicini e mettili sui sottovasi.\n3. Prima di partire annaffia tutto a fondo. I cestini appesi si possono mettere all'ombra, dentro un secchio.\n4. Per assenze lunghe chiedi a una persona di fiducia di passare ad annaffiare i vasi e gli alberi piantati da poco.\n\nPrima di partire raccogli anche la frutta e gli ortaggi già maturi.\n\nGiardini da curare mentre sei via? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «How to look after your garden on holiday».",
+   "ig": "Consigli da professionisti n. 102: prima delle vacanze si possono preparare le piante in vaso a qualche giorno senza cure.\n\n1. Sposta i vasi in un punto riparato dal sole del pomeriggio.\n2. Raggruppali vicini e mettili sui sottovasi.\n3. Prima di partire annaffia tutto a fondo. I cestini appesi si possono mettere all'ombra, dentro un secchio.\n4. Per assenze lunghe chiedi a una persona di fiducia di passare ad annaffiare i vasi e gli alberi piantati da poco.\n\nPrima di partire raccogli anche la frutta e gli ortaggi già maturi.\n\nGiardini da curare mentre sei via? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «How to look after your garden on holiday».\n\n#piante #vasi #vacanze #balcone #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "D'estate le piante in vaso sono le prime a soffrire quando si parte. Qualche accorgimento le aiuta a superare l'assenza. Le indicazioni sono della **Royal Horticultural Society** (RHS).\n\n## Dove metterle\n\nSposta i vasi in un punto **riparato dal sole del pomeriggio** e **raggruppali** vicini, sui **sottovasi**. I **cestini appesi** si possono mettere all'ombra, dentro un secchio.\n\n## Prima di partire\n\n**Annaffia tutto a fondo** il giorno prima di partire e **raccogli la frutta e gli ortaggi maturi**.\n\n## Per assenze lunghe\n\nChiedi a una **persona di fiducia** di passare ad annaffiare, soprattutto i **vasi** e gli **alberi piantati da poco**.\n\n## Ci pensiamo noi\n\nGiardini, prati e impianti di irrigazione li curiamo anche mentre sei in vacanza con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [How to look after your garden on holiday](https://www.rhs.org.uk/garden-inspiration/get-gardening/how-to-look-after-your-garden-on-holiday).\n"
+  },
+  {
+   "data": "2027-07-08",
+   "ora": "09:00",
+   "titolo": "Prato giallo? Si riprende",
+   "titolo_seo": "Prato ingiallito dalla siccità: cosa fare in estate | Cooprimavera",
+   "descrizione": "Un prato ben radicato che ingiallisce con la siccità torna verde con le piogge. Tagli meno frequenti e più alti, riparazioni in autunno e concimi rimandati: le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-07-08-prato-giallo-si-riprende.jpg",
+   "file": "2027-07-08-prato-giallo-si-riprende.jpg",
+   "alt": "Foto: un prato secco e ingiallito, con l'erba color paglia. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 103. Titolo: «Prato giallo? Si riprende». Quattro punti numerati: 1. Torna verde con la pioggia. 2. Taglia meno spesso e più alto. 3. In autunno ripara i vuoti. 4. Concime? Aspetta la primavera. In fondo «Prato da sistemare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "103",
+    "titolo": "Prato giallo? Si riprende",
+    "righe": [
+     "Torna verde con la pioggia",
+     "Taglia meno spesso e più alto",
+     "In autunno ripara i vuoti",
+     "Concime? Aspetta la primavera"
+    ],
+    "chiusa": "Prato da sistemare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-11275542-prato-secco.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 11275542 di Engin Akyurt (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 103: d'estate un prato giallo sembra perso, ma di solito non lo è.\n\n1. Un prato ben radicato che ingiallisce per la siccità non va annaffiato per forza: con le piogge torna verde.\n2. Taglialo meno spesso, con la lama più alta, e lascia cadere sul prato i ritagli piccoli.\n3. Dopo un'estate secca, l'autunno è il momento migliore per riparare il prato e riseminare le zone rimaste vuote.\n4. In autunno non usare diserbanti né concimi su un prato colpito dalla siccità: se servono, rimandali alla primavera.\n\nPrati e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «Lawn care for drought conditions».",
+   "ig": "Consigli da professionisti n. 103: d'estate un prato giallo sembra perso, ma di solito non lo è.\n\n1. Un prato ben radicato che ingiallisce per la siccità non va annaffiato per forza: con le piogge torna verde.\n2. Taglialo meno spesso, con la lama più alta, e lascia cadere sul prato i ritagli piccoli.\n3. Dopo un'estate secca, l'autunno è il momento migliore per riparare il prato e riseminare le zone rimaste vuote.\n4. In autunno non usare diserbanti né concimi su un prato colpito dalla siccità: se servono, rimandali alla primavera.\n\nPrati e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «Lawn care for drought conditions».\n\n#prato #siccità #giardino #estate #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Nelle estati secche anche i prati più curati diventano gialli. Spesso però l'erba non è morta. Le indicazioni sono della **Royal Horticultural Society** (RHS).\n\n## Si riprende da solo\n\nUn prato **ben radicato** che ingiallisce per la siccità **non ha bisogno di essere annaffiato** per sopravvivere: con il ritorno delle **piogge torna verde**.\n\n## Il taglio\n\nDurante la siccità il prato si taglia **meno spesso** e con la **lama più alta**. I **ritagli piccoli** si possono lasciare sul prato.\n\n## In autunno\n\nDopo un'estate secca, l'**autunno** è il momento migliore per **riparare** il prato e **riseminare** le zone rimaste vuote. In autunno però **non si usano diserbanti né concimi** su un prato colpito dalla siccità: se servono, si rimandano alla **primavera**.\n\n## Ci pensiamo noi\n\nPrati e giardini li curiamo tutto l'anno con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Lawn care for drought conditions](https://www.rhs.org.uk/lawns/drought-care).\n"
+  },
+  {
+   "data": "2027-07-12",
+   "ora": "09:00",
+   "titolo": "Sfalci e potature: niente falò",
+   "titolo_seo": "Sfalci e potature del giardino: dove smaltirli, perché non bruciarli | Cooprimavera",
+   "descrizione": "Per legge sfalci e potature dei giardini sono rifiuti organici: vanno alla raccolta differenziata o nel compost. I piccoli fuochi sono ammessi solo in agricoltura e mai nei periodi a rischio incendi.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-07-12-sfalci-e-potature-niente-falo.jpg",
+   "file": "2027-07-12-sfalci-e-potature-niente-falo.jpg",
+   "alt": "Foto: un bidone grigio con le ruote nel prato di un giardino, con rami e foglie che spuntano da sotto il coperchio. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 104. Titolo: «Sfalci e potature: niente falò». Quattro punti numerati: 1. Sfalci: rifiuti organici. 2. Alla raccolta differenziata. 3. Oppure nel compost. 4. Rischio incendi: mai fuochi. In fondo «Verde da smaltire? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "104",
+    "titolo": "Sfalci e potature: niente falò",
+    "righe": [
+     "Sfalci: rifiuti organici",
+     "Alla raccolta differenziata",
+     "Oppure nel compost",
+     "Rischio incendi: mai fuochi"
+    ],
+    "chiusa": "Verde da smaltire? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-17577525-bidone-verde.jpg",
+    "fuoco": "center 45%",
+    "fonte_foto": "Pexels, foto 17577525 di Igor Kocka (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 104: d'estate tagli e potature riempiono il giardino di scarti: bruciarli non è la soluzione.\n\n1. Per la legge sfalci e potature di giardini e parchi sono rifiuti organici, come gli scarti di cucina di casa.\n2. Si conferiscono con la raccolta differenziata del proprio Comune, seguendo le sue regole.\n3. In alternativa si possono trasformare in compost in giardino.\n4. I piccoli fuochi di residui vegetali sono ammessi solo in agricoltura e silvicoltura, sul posto e con limiti precisi, e mai nei periodi di massimo rischio incendi dichiarati dalla Regione. Il Comune può vietarli del tutto.\n\nAlcuni scarti, come i rami di oleandro, bruciando fanno anche un fumo nocivo.\n\nPotature e sfalci da portare via? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: D.lgs. 152/2006 (Testo unico ambientale), artt. 182 e 183.",
+   "ig": "Consigli da professionisti n. 104: d'estate tagli e potature riempiono il giardino di scarti: bruciarli non è la soluzione.\n\n1. Per la legge sfalci e potature di giardini e parchi sono rifiuti organici, come gli scarti di cucina di casa.\n2. Si conferiscono con la raccolta differenziata del proprio Comune, seguendo le sue regole.\n3. In alternativa si possono trasformare in compost in giardino.\n4. I piccoli fuochi di residui vegetali sono ammessi solo in agricoltura e silvicoltura, sul posto e con limiti precisi, e mai nei periodi di massimo rischio incendi dichiarati dalla Regione. Il Comune può vietarli del tutto.\n\nAlcuni scarti, come i rami di oleandro, bruciando fanno anche un fumo nocivo.\n\nPotature e sfalci da portare via? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: D.lgs. 152/2006 (Testo unico ambientale), artt. 182 e 183.\n\n#giardino #rifiuti #raccoltadifferenziata #incendi #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "D'estate tagliare l'erba e potare siepi e alberi produce molti scarti. Bruciarli in giardino può sembrare la soluzione più rapida, ma la legge dice altro.\n\n## Sono rifiuti organici\n\nIl **Testo unico ambientale** (d.lgs. 152/2006, articolo 183) definisce **rifiuti organici** i rifiuti biodegradabili **di giardini e parchi**, insieme agli scarti alimentari e di cucina delle case.\n\n## Dove vanno\n\n- Alla **raccolta differenziata** del proprio Comune, seguendo le sue regole per il verde.\n- Oppure nel **compost**, nel proprio giardino.\n\n## I piccoli fuochi\n\nL'articolo 182 ammette i piccoli cumuli di residui vegetali da bruciare **solo per le attività agricole e forestali**, **sul luogo di produzione** e con **limiti precisi di quantità**. Nei **periodi di massimo rischio di incendi** dichiarati dalla Regione la combustione è **sempre vietata**, e i **Comuni** possono vietarla anche in altri periodi.\n\nAlcuni scarti, come i rami di **oleandro**, bruciando fanno anche un **fumo nocivo**.\n\n## Ci pensiamo noi\n\nCon il servizio di [giardinaggio](/servizi/giardinaggio/) facciamo tagli e potature e portiamo via noi sfalci e rami, conferiti negli impianti autorizzati, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- [D.lgs. 152/2006, art. 183](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art183), «Definizioni», su Normattiva.\n- [D.lgs. 152/2006, art. 182](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2006-04-03;152~art182), comma 6-bis, su Normattiva.\n- RHS, [Nerium oleander](https://www.rhs.org.uk/plants/98456/nerium-oleander-l/details).\n"
+  },
+  {
+   "data": "2027-07-15",
+   "ora": "09:00",
+   "titolo": "Limoni in vaso: acqua e sole",
+   "titolo_seo": "Limoni e agrumi in vaso d'estate: acqua, concime e parassiti | Cooprimavera",
+   "descrizione": "D'estate i limoni in vaso vogliono terriccio umido ma non zuppo, controlli quotidiani col caldo, concime estivo e una posizione al sole: le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-07-15-limoni-in-vaso-acqua-e-sole.jpg",
+   "file": "2027-07-15-limoni-in-vaso-acqua-e-sole.jpg",
+   "alt": "Foto: una pianta di limone in vaso con alcuni frutti gialli fra le foglie verdi. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 105. Titolo: «Limoni in vaso: acqua e sole». Quattro punti numerati: 1. Terriccio umido, non zuppo. 2. Col caldo, controlla ogni giorno. 3. Concime da marzo a ottobre. 4. Occhio alle cocciniglie. In fondo «Piante da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "105",
+    "titolo": "Limoni in vaso: acqua e sole",
+    "righe": [
+     "Terriccio umido, non zuppo",
+     "Col caldo, controlla ogni giorno",
+     "Concime da marzo a ottobre",
+     "Occhio alle cocciniglie"
+    ],
+    "chiusa": "Piante da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-7176104-limone-vaso.jpg",
+    "fuoco": "center 35%",
+    "fonte_foto": "Pexels, foto 7176104 di Anastasiya Vragova (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 105: d'estate limoni e altri agrumi in vaso stanno all'aperto e chiedono cure regolari.\n\n1. Annaffia con regolarità, meglio con acqua piovana: il terriccio deve restare umido ma non zuppo.\n2. Quando fa caldo controlla i vasi ogni giorno. Al mattino presto puoi anche nebulizzare le foglie.\n3. Da fine marzo a ottobre usa un concime estivo per agrumi, ricco di azoto, come indicato sulla confezione.\n4. Tienili in un posto soleggiato e riparato e controlla spesso foglie e rami, per scoprire in tempo le cocciniglie.\n\nGiardini e piante da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «How to grow citrus».",
+   "ig": "Consigli da professionisti n. 105: d'estate limoni e altri agrumi in vaso stanno all'aperto e chiedono cure regolari.\n\n1. Annaffia con regolarità, meglio con acqua piovana: il terriccio deve restare umido ma non zuppo.\n2. Quando fa caldo controlla i vasi ogni giorno. Al mattino presto puoi anche nebulizzare le foglie.\n3. Da fine marzo a ottobre usa un concime estivo per agrumi, ricco di azoto, come indicato sulla confezione.\n4. Tienili in un posto soleggiato e riparato e controlla spesso foglie e rami, per scoprire in tempo le cocciniglie.\n\nGiardini e piante da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «How to grow citrus».\n\n#limoni #agrumi #piante #estate #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "In inverno li abbiamo protetti dal freddo; d'estate limoni e altri agrumi in vaso tornano all'aperto e hanno bisogno di cure regolari. Le indicazioni sono della **Royal Horticultural Society** (RHS).\n\n## Acqua\n\nSi annaffia **con regolarità**, meglio con **acqua piovana**: il terriccio deve restare **umido ma non zuppo**. Quando fa caldo i vasi si controllano **ogni giorno**, e al mattino presto si possono **nebulizzare le foglie**.\n\n## Concime\n\nDa **fine marzo a ottobre** si usa un **concime estivo per agrumi**, ricco di azoto, seguendo le dosi della confezione.\n\n## Dove tenerli\n\nIn un posto **soleggiato e riparato**.\n\n## Parassiti\n\nControlla spesso foglie e rami: le **cocciniglie** si scoprono prima che diventino un problema.\n\n## Ci pensiamo noi\n\nGiardini, terrazzi verdi e piante di case, condomini e aziende li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [How to grow citrus](https://www.rhs.org.uk/plants/citrus/growing-guide).\n"
+  },
+  {
+   "data": "2027-07-19",
+   "ora": "09:00",
+   "titolo": "Insetticidi spray: con misura",
+   "titolo_seo": "Insetticidi e repellenti in casa: come usarli in sicurezza | Cooprimavera",
+   "descrizione": "Prima prevenzione, poi etichetta, quantità minime, cibo e animali al riparo e prodotti fuori dalla portata dei bambini: le indicazioni dell'Ufficio federale della sanità pubblica svizzero.",
+   "pagina_sito": "/servizi/disinfestazioni/",
+   "immagine": "https://www.cooprimavera.com/social/2027-07-19-insetticidi-spray-con-misura.jpg",
+   "file": "2027-07-19-insetticidi-spray-con-misura.jpg",
+   "alt": "Foto: una zanzariera a rete fine montata su una finestra, vista da vicino in controluce. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 106. Titolo: «Insetticidi spray: con misura». Quattro punti numerati: 1. Prima zanzariere e pulizia. 2. Leggi l'etichetta. 3. Copri cibo, acquari e gabbie. 4. Sotto chiave, lontano dai bimbi. In fondo «Insetti in casa? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "106",
+    "titolo": "Insetticidi spray: con misura",
+    "righe": [
+     "Prima zanzariere e pulizia",
+     "Leggi l'etichetta",
+     "Copri cibo, acquari e gabbie",
+     "Sotto chiave, lontano dai bimbi"
+    ],
+    "chiusa": "Insetti in casa? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-20075559-zanzariera.jpg",
+    "fuoco": "center 40%",
+    "fonte_foto": "Pexels, foto 20075559 di Syed Abdul Rehman (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 106: d'estate insetticidi e repellenti tornano in casa: vanno usati con attenzione.\n\n1. Prima la prevenzione: pulizia, zanzariere, contenitori chiusi.\n2. Leggi l'etichetta, con le frasi di pericolo e i consigli di prudenza, usa solo la quantità necessaria ed evita di spruzzare a lungo in casa.\n3. Prima di spruzzare copri cibi, acquari e gabbie degli uccellini. I piretroidi sono molto tossici per i gatti.\n4. Conserva i prodotti fuori dalla portata dei bambini, sopra i 160 cm o sotto chiave. Sui bambini i repellenti si usano con parsimonia, mai sotto i 2 anni e mai sulle mani.\n\nPer cimici dei letti e blatte, meglio rivolgersi a un'impresa specializzata.\n\nBlatte, cimici o altri insetti da eliminare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/disinfestazioni\n\nFonti: UFSP (Ufficio federale della sanità pubblica, Svizzera), «Prodotti chimici contro gli organismi nocivi».",
+   "ig": "Consigli da professionisti n. 106: d'estate insetticidi e repellenti tornano in casa: vanno usati con attenzione.\n\n1. Prima la prevenzione: pulizia, zanzariere, contenitori chiusi.\n2. Leggi l'etichetta, con le frasi di pericolo e i consigli di prudenza, usa solo la quantità necessaria ed evita di spruzzare a lungo in casa.\n3. Prima di spruzzare copri cibi, acquari e gabbie degli uccellini. I piretroidi sono molto tossici per i gatti.\n4. Conserva i prodotti fuori dalla portata dei bambini, sopra i 160 cm o sotto chiave. Sui bambini i repellenti si usano con parsimonia, mai sotto i 2 anni e mai sulle mani.\n\nPer cimici dei letti e blatte, meglio rivolgersi a un'impresa specializzata.\n\nBlatte, cimici o altri insetti da eliminare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: UFSP (Ufficio federale della sanità pubblica, Svizzera), «Prodotti chimici contro gli organismi nocivi».\n\n#insetti #zanzare #casa #sicurezza #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Con il caldo tornano zanzare, mosche e altri insetti, e con loro spray e repellenti. Sono prodotti utili, ma vanno usati con attenzione. Le indicazioni sono dell'**Ufficio federale della sanità pubblica** svizzero (UFSP).\n\n## Prima la prevenzione\n\n**Pulizia**, **zanzariere** e **contenitori chiusi** per il cibo vengono prima di qualunque prodotto.\n\n## Come usare i prodotti\n\n- Leggi l'**etichetta**, con le **frasi di pericolo** e i **consigli di prudenza**.\n- Usa **solo la quantità necessaria** ed evita di spruzzare **a lungo in casa**.\n- Prima di spruzzare copri **cibi, acquari e gabbie** degli uccellini.\n- I prodotti con **piretroidi** sono **molto tossici per i gatti**.\n\n## Bambini\n\n- I prodotti si conservano **fuori dalla loro portata**: **sopra i 160 cm** o **sotto chiave**.\n- I **repellenti** sui bambini si usano **con parsimonia**, **mai sotto i 2 anni** e **mai sulle mani**.\n\n## Quando serve uno specialista\n\nPer **cimici dei letti** e **blatte** l'UFSP consiglia di rivolgersi a un professionista.\n\n## Ci pensiamo noi\n\nLe [disinfestazioni](/servizi/disinfestazioni/) di Cooprimavera contro insetti striscianti e volanti sono per case, condomini e aziende, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- UFSP, [Prodotti chimici contro gli organismi nocivi](https://www.bag.admin.ch/it/prodotti-chimici-contro-gli-organismi-nocivi).\n"
+  },
+  {
+   "data": "2027-07-22",
+   "ora": "09:00",
+   "titolo": "Lavanda: si pota dopo i fiori",
+   "titolo_seo": "Come e quando potare la lavanda | Cooprimavera",
+   "descrizione": "La lavanda si pota ogni anno dopo la fioritura, togliendo gli steli secchi e circa 2,5 cm di foglie, senza tagliare nel legno vecchio: le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-07-22-lavanda-si-pota-dopo-i-fiori.jpg",
+   "file": "2027-07-22-lavanda-si-pota-dopo-i-fiori.jpg",
+   "alt": "Foto: un cespuglio di lavanda fiorita, viola, in un campo con altre piante di lavanda dietro. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 107. Titolo: «Lavanda: si pota dopo i fiori». Quattro punti numerati: 1. Ogni anno, dopo la fioritura. 2. Via steli e 2,5 cm di foglie. 3. Mai nel legno vecchio. 4. In vaso: acqua regolare. In fondo «Aiuole da curare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "107",
+    "titolo": "Lavanda: si pota dopo i fiori",
+    "righe": [
+     "Ogni anno, dopo la fioritura",
+     "Via steli e 2,5 cm di foglie",
+     "Mai nel legno vecchio",
+     "In vaso: acqua regolare"
+    ],
+    "chiusa": "Aiuole da curare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-17070673-lavanda.jpg",
+    "fuoco": "center 40%",
+    "fonte_foto": "Pexels, foto 17070673 di Narina Moris (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 107: quando la lavanda ha finito di fiorire, a fine estate, è il momento di potarla.\n\n1. Si pota ogni anno, a fine estate, appena finita la fioritura: così la pianta resta compatta.\n2. Togli gli steli dei fiori secchi e circa 2,5 cm delle foglie.\n3. Non tagliare nel legno vecchio: da lì la lavanda fatica a ributtare.\n4. Una volta radicata in piena terra sopporta bene la siccità. In vaso, d'estate, va annaffiata con regolarità.\n\nAiuole e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «How to grow lavender».",
+   "ig": "Consigli da professionisti n. 107: quando la lavanda ha finito di fiorire, a fine estate, è il momento di potarla.\n\n1. Si pota ogni anno, a fine estate, appena finita la fioritura: così la pianta resta compatta.\n2. Togli gli steli dei fiori secchi e circa 2,5 cm delle foglie.\n3. Non tagliare nel legno vecchio: da lì la lavanda fatica a ributtare.\n4. Una volta radicata in piena terra sopporta bene la siccità. In vaso, d'estate, va annaffiata con regolarità.\n\nAiuole e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «How to grow lavender».\n\n#lavanda #potatura #giardino #aiuole #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "La lavanda è facile da coltivare, ma senza potatura con gli anni diventa legnosa e si apre. Le indicazioni per tenerla compatta sono della **Royal Horticultural Society** (RHS).\n\n## Quando\n\n**Ogni anno, a fine estate**, appena **finita la fioritura**.\n\n## Come\n\n- Togli gli **steli dei fiori secchi**.\n- Accorcia di circa **2,5 cm** le foglie.\n- **Non tagliare nel legno vecchio**: da lì la lavanda fatica a ributtare.\n\n## Acqua\n\nUna volta ben radicata in piena terra la lavanda **sopporta la siccità**. Quella **in vaso** d'estate va annaffiata **con regolarità**.\n\n## Ci pensiamo noi\n\nAiuole, bordure e giardini li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [How to grow lavender](https://www.rhs.org.uk/plants/lavender/growing-guide).\n"
+  },
+  {
+   "data": "2027-07-26",
+   "ora": "09:00",
+   "titolo": "Uffici chiusi: pulizie d'agosto",
+   "descrizione": "Pulizie di fondo e sanificazione di uffici, studi e negozi durante la chiusura di agosto, a Roma e nei Castelli Romani, con sopralluogo e preventivo gratuiti.",
+   "pagina_sito": "/servizi/pulizie-uffici/",
+   "immagine": "https://www.cooprimavera.com/social/2027-07-26-uffici-chiusi-pulizie-d-agosto.jpg",
+   "file": "2027-07-26-uffici-chiusi-pulizie-d-agosto.jpg",
+   "alt": "Foto: un ufficio moderno e luminoso, vuoto, con scrivanie, sedie nere, computer e una grande pianta verde. In alto «Pulizie». Su una fascia scura il titolo «Uffici chiusi: pulizie d'agosto» e sotto «Pulizie di fondo e sanificazione». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "foto",
+    "tema": "Pulizie",
+    "titolo": "Uffici chiusi: pulizie d'agosto",
+    "sotto": "Pulizie di fondo e sanificazione",
+    "foto": "social/grafiche/foto/pexels-9300768-ufficio.jpg",
+    "fonte_foto": "Pexels, foto 9300768 di Mikhail Nilov (licenza Pexels)"
+   },
+   "fb": "Ad agosto molti uffici, studi e negozi chiudono per qualche settimana. Sono i giorni giusti per le pulizie che con le persone al lavoro non si possono fare: pavimenti, vetri, arredi, bagni e cucine.\n\nPossiamo occuparci anche della sanificazione degli ambienti, per ritrovare tutto in ordine al rientro. Lavoriamo a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo e preventivo gratuiti: telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-uffici",
+   "ig": "Ufficio chiuso ad agosto? È il momento per le pulizie di fondo e la sanificazione, per ritrovarlo in ordine al rientro. Telefono e WhatsApp 06 63 46 70, link in bio.\n\n#uffici #pulizie #sanificazione #agosto #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani"
+  },
+  {
+   "data": "2027-07-29",
+   "ora": "09:00",
+   "titolo": "Rientro: fai scorrere l'acqua",
+   "titolo_seo": "Rientro dalle vacanze: far scorrere l'acqua contro la legionella | Cooprimavera",
+   "descrizione": "Dopo un'assenza l'acqua ferma nei tubi va fatta scorrere: per quanto tempo, come evitare gli spruzzi e perché pulire rompigetto e soffioni. Le raccomandazioni svizzere sulla legionella.",
+   "pagina_sito": "/servizi/pulizie-uffici/",
+   "immagine": "https://www.cooprimavera.com/social/2027-07-29-rientro-fai-scorrere-l-acqua.jpg",
+   "file": "2027-07-29-rientro-fai-scorrere-l-acqua.jpg",
+   "alt": "Foto: il soffione di una doccia cromato da cui scende l'acqua, contro una parete di piastrelle bianche. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 108. Titolo: «Rientro: fai scorrere l'acqua». Quattro punti numerati: 1. Rubinetti aperti al rientro. 2. Fino a temperatura costante. 3. Non respirare gli spruzzi. 4. Rompigetto e soffioni puliti. In fondo «Bagni da pulire? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "108",
+    "titolo": "Rientro: fai scorrere l'acqua",
+    "righe": [
+     "Rubinetti aperti al rientro",
+     "Fino a temperatura costante",
+     "Non respirare gli spruzzi",
+     "Rompigetto e soffioni puliti"
+    ],
+    "chiusa": "Bagni da pulire? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-4194866-doccia.jpg",
+    "fuoco": "center 45%",
+    "fonte_foto": "Pexels, foto 4194866 di Kaboompics (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 108: dopo le vacanze l'acqua è rimasta ferma nei tubi: al rientro, per prevenire la legionella, conviene farla scorrere.\n\n1. Dopo un'assenza fino a 3 giorni basta far scorrere un po' d'acqua.\n2. Dopo un'assenza fino a 7 giorni, lasciala scorrere finché la temperatura resta costante.\n3. Dopo assenze più lunghe apri del tutto i rubinetti dell'acqua fredda fino a temperatura costante; poi quelli dell'acqua calda, con un getto ridotto, sempre fino a temperatura costante.\n4. Mentre l'acqua scorre evita di respirare spruzzi e nebbiolina, o usa una mascherina FFP2.\n\nRompigetto e soffioni della doccia vanno smontati, puliti e decalcificati con regolarità. Lo stesso vale per uffici e scuole dopo le ferie. Per interventi sull'impianto idraulico rivolgiti a un'impresa abilitata.\n\nUffici e bagni da pulire al rientro dalle ferie? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-uffici\n\nFonti: UFSP e USAV (Svizzera), «Raccomandazioni sulle legionelle e sulla legionellosi», Modulo 11 «Impianti domestici» (2026).",
+   "ig": "Consigli da professionisti n. 108: dopo le vacanze l'acqua è rimasta ferma nei tubi: al rientro, per prevenire la legionella, conviene farla scorrere.\n\n1. Dopo un'assenza fino a 3 giorni basta far scorrere un po' d'acqua.\n2. Dopo un'assenza fino a 7 giorni, lasciala scorrere finché la temperatura resta costante.\n3. Dopo assenze più lunghe apri del tutto i rubinetti dell'acqua fredda fino a temperatura costante; poi quelli dell'acqua calda, con un getto ridotto, sempre fino a temperatura costante.\n4. Mentre l'acqua scorre evita di respirare spruzzi e nebbiolina, o usa una mascherina FFP2.\n\nRompigetto e soffioni della doccia vanno smontati, puliti e decalcificati con regolarità. Lo stesso vale per uffici e scuole dopo le ferie. Per interventi sull'impianto idraulico rivolgiti a un'impresa abilitata.\n\nUffici e bagni da pulire al rientro dalle ferie? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: UFSP e USAV (Svizzera), «Raccomandazioni sulle legionelle e sulla legionellosi», Modulo 11 «Impianti domestici» (2026).\n\n#legionella #acqua #rientro #salute #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Durante le vacanze l'acqua resta ferma nei tubi di case e uffici. L'acqua stagnante può favorire la crescita della **legionella**. Le raccomandazioni svizzere sulle legionelle (**UFSP e USAV**, Modulo 11 «Impianti domestici», versione del 30 giugno 2026) spiegano che cosa fare al rientro.\n\n## Quanto far scorrere l'acqua\n\n- Assenza **fino a 3 giorni**: basta far scorrere **un po' d'acqua**.\n- Assenza **fino a 7 giorni**: si lascia scorrere l'acqua **finché la temperatura resta costante**.\n- Assenze **più lunghe**: si aprono **del tutto** i rubinetti dell'**acqua fredda** fino a temperatura costante, poi quelli dell'**acqua calda** con un **getto ridotto**, sempre fino a temperatura costante.\n\n## Attenzione agli spruzzi\n\nMentre l'acqua scorre si evita di **respirare spruzzi e nebbiolina**, oppure si indossa una **mascherina FFP2**.\n\n## Rompigetto e soffioni\n\nI **rompigetto** dei rubinetti e i **soffioni** della doccia vanno **smontati, puliti e decalcificati** con regolarità. Un punto acqua che non si usa **per più di 3 giorni** va fatto scorrere prima dell'uso: vale anche per **uffici e scuole** dopo la chiusura estiva.\n\n## L'impianto\n\nPer interventi sull'**impianto idraulico** serve un'**impresa abilitata**.\n\n## Ci pensiamo noi\n\nLe [pulizie degli uffici](/servizi/pulizie-uffici/) e le [sanificazioni](/servizi/sanificazioni/) di Cooprimavera riportano in ordine bagni e ambienti di lavoro dopo le ferie, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo e [preventivo gratuiti](/preventivo/): telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- UFSP e USAV, [Raccomandazioni sulle legionelle e sulla legionellosi, Modulo 11 «Impianti domestici»](https://www.blv.admin.ch/dam/it/sd-web/C3T7bsOJlNIL/Modulo%2011%20Impianti%20domestici.pdf), tabella 3 e capitolo 6.\n"
   }
  ]
 }
