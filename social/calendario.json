@@ -1,5 +1,5 @@
 {
- "_nota": "Calendario social Cooprimavera ottobre 2026-febbraio 2027. Ore in ora italiana. Le grafiche si rigenerano con social/grafiche/genera.js e finiscono in static/social/ (online su cooprimavera.com/social/). Con \"video\" il post esce come Reel su Instagram (e video su Facebook se non già programmato): i video si generano con social/video/genera.js. Stato del lavoro: docs/stato-lavori.md.",
+ "_nota": "Calendario social Cooprimavera ottobre 2026-aprile 2027. Ore in ora italiana. Le grafiche si rigenerano con social/grafiche/genera.js e finiscono in static/social/ (online su cooprimavera.com/social/). Con \"video\" il post esce come Reel su Instagram (e video su Facebook se non già programmato): i video si generano con social/video/genera.js. Stato del lavoro: docs/stato-lavori.md.",
  "post": [
   {
    "data": "2026-10-05",
@@ -2608,6 +2608,516 @@
    "fb": "Consigli da professionisti n. 71: il frigorifero dell'ufficio, freddo e pulito.\n\n1. Il frigorifero va tenuto intorno ai 4-5 °C sulla mensola centrale. Se non ha il display, metti un termometro sui ripiani.\n2. L'interno si pulisce regolarmente, con prodotti specifici o con acqua e bicarbonato, senza lasciare ghiaccio sulle pareti.\n3. Pulisci spesso le guarnizioni della porta e, nei frigoriferi che si sbrinano da soli, svuota e lava la vaschetta dell'acqua.\n4. Non riempirlo troppo: l'aria fredda deve girare intorno ai cibi. I cibi caldi si mettono dentro solo quando si sono raffreddati.\n\nNel frigo di tutti, i cibi scaduti si tolgono subito.\n\nUffici con cucina o angolo ristoro da pulire? Ci pensiamo noi, a Roma e nei Castelli Romani, da Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-uffici\n\nFonti: Ministero della Salute, «Decalogo sicurezza nel frigorifero» e «Umidità e muffe».",
    "ig": "Consigli da professionisti n. 71: il frigorifero dell'ufficio, freddo e pulito.\n\n1. Il frigorifero va tenuto intorno ai 4-5 °C sulla mensola centrale. Se non ha il display, metti un termometro sui ripiani.\n2. L'interno si pulisce regolarmente, con prodotti specifici o con acqua e bicarbonato, senza lasciare ghiaccio sulle pareti.\n3. Pulisci spesso le guarnizioni della porta e, nei frigoriferi che si sbrinano da soli, svuota e lava la vaschetta dell'acqua.\n4. Non riempirlo troppo: l'aria fredda deve girare intorno ai cibi. I cibi caldi si mettono dentro solo quando si sono raffreddati.\n\nNel frigo di tutti, i cibi scaduti si tolgono subito.\n\nUffici con cucina o angolo ristoro da pulire? Ci pensiamo noi: telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Ministero della Salute, «Decalogo sicurezza nel frigorifero» e «Umidità e muffe».\n\n#frigorifero #ufficio #pulizie #igiene #alimenti #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
    "articolo": "In ufficio il frigorifero è di tutti, e proprio per questo rischia di non essere di nessuno. Le regole per tenerlo in ordine sono quelle del **Decalogo sicurezza nel frigorifero** del Ministero della Salute.\n\n## La temperatura\n\nIl frigorifero va tenuto **intorno ai 4-5 °C sulla mensola centrale**, lontano da fonti di calore, aperto solo quando serve e richiuso subito. Se non ha un display, si mette un normale **termometro** sui ripiani per controllarlo. Il punto più freddo è di solito la mensola più bassa, sopra il cassetto delle verdure (circa 2 °C); il più caldo è lo sportello.\n\n## La pulizia\n\n- L'interno si pulisce **regolarmente**, con prodotti specifici o con **acqua e bicarbonato**, senza lasciare **accumuli di ghiaccio** sulle pareti; per la manutenzione vale il libretto dell'elettrodomestico.\n- Le **guarnizioni** della porta si puliscono spesso e, nei frigoriferi autosbrinanti, la **vaschetta dell'acqua** va svuotata e lavata: lo raccomanda il Ministero della Salute per evitare le muffe.\n\n## Come usarlo\n\n- **Non riempirlo troppo**: l'aria fredda deve circolare intorno ai cibi.\n- I cibi cotti si mettono dentro **solo quando si sono raffreddati**, per evitare condensa e sbalzi di temperatura.\n- Cibi crudi e cotti **separati**, in contenitori puliti e chiusi.\n- I prodotti **scaduti** si tolgono subito.\n\nIn ufficio conviene stabilire chi lo controlla e quando si svuota per la pulizia, per esempio una volta a settimana.\n\n## Ci pensiamo noi\n\nLe [pulizie degli uffici](/servizi/pulizie-uffici/) di Cooprimavera comprendono cucine e aree break, elettrodomestici compresi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo e [preventivo gratuiti](/preventivo/): telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- Ministero della Salute, [Decalogo sicurezza nel frigorifero](https://www.regione.vda.it/allegato.aspx?pk=39580), realizzato con l'Istituto zooprofilattico sperimentale del Piemonte, Liguria e Valle d'Aosta (copia pubblicata dalla Regione Valle d'Aosta).\n- Ministero della Salute, [Umidità e muffe](https://www.ingenio-web.it/files/umidita-e-muffe-opuscolo-ministero-della-salute.pdf), opuscolo, 2015.\n"
+  },
+  {
+   "data": "2027-03-01",
+   "ora": "09:00",
+   "titolo": "Prato: il primo taglio è leggero",
+   "titolo_seo": "Primo taglio del prato in primavera: altezza, muschio e concime | Cooprimavera",
+   "descrizione": "Il primo taglio dell'anno si fa con le lame più alte del solito, quando l'erba riparte. Muschio, bordi e concime: le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-03-01-prato-il-primo-taglio-e-leggero.jpg",
+   "file": "2027-03-01-prato-il-primo-taglio-e-leggero.jpg",
+   "alt": "Foto: primo piano di un tosaerba rosso con le ruote sull'erba verde di un prato. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 72. Titolo: «Prato: il primo taglio è leggero». Quattro punti numerati: 1. Taglia quando l'erba riparte. 2. Lame più alte di mezzo centimetro. 3. Muschio? Via col rastrello. 4. Concime solo se cresce poco. In fondo «Prato grande? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "72",
+    "titolo": "Prato: il primo taglio è leggero",
+    "righe": [
+     "Taglia quando l'erba riparte",
+     "Lame più alte di mezzo centimetro",
+     "Muschio? Via col rastrello",
+     "Concime solo se cresce poco"
+    ],
+    "chiusa": "Prato grande? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-4162009-tosaerba-ruote.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 4162009 di Magda Ehlers (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 72: il prato riparte, e il primo taglio dell'anno va fatto con delicatezza.\n\n1. Aspetta giornate miti e un'erba che ha ripreso a crescere: è quello il momento del primo taglio.\n2. Alza le lame del tosaerba di almeno mezzo centimetro rispetto all'altezza che usi di solito. Il primo passaggio deve essere leggero.\n3. Nei prati umidi e poco drenati può comparire il muschio: si toglie con un rastrello a denti elastici e si mette nel compost. Dove resta la terra nuda si può riseminare.\n4. Non tutti i prati hanno bisogno di concime. Se il tuo cresce stentato, a fine marzo dagli un concime organico per la primavera, nella dose più bassa che basta.\n\nPer rifare i bordi la RHS suggerisce un ferro a mezzaluna e una tavola dritta da usare come guida.\n\nPrati e giardini da seguire per tutta la stagione? Lavoriamo a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «Jobs for March: Lawns».",
+   "ig": "Consigli da professionisti n. 72: il prato riparte, e il primo taglio dell'anno va fatto con delicatezza.\n\n1. Aspetta giornate miti e un'erba che ha ripreso a crescere: è quello il momento del primo taglio.\n2. Alza le lame del tosaerba di almeno mezzo centimetro rispetto all'altezza che usi di solito. Il primo passaggio deve essere leggero.\n3. Nei prati umidi e poco drenati può comparire il muschio: si toglie con un rastrello a denti elastici e si mette nel compost. Dove resta la terra nuda si può riseminare.\n4. Non tutti i prati hanno bisogno di concime. Se il tuo cresce stentato, a fine marzo dagli un concime organico per la primavera, nella dose più bassa che basta.\n\nPer rifare i bordi la RHS suggerisce un ferro a mezzaluna e una tavola dritta da usare come guida.\n\nPrati e giardini da seguire per tutta la stagione? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «Jobs for March: Lawns».\n\n#prato #giardino #primavera #tosaerba #giardinaggio #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "A marzo il prato si risveglia, ma l'erba è ancora tenera. Il primo taglio dell'anno decide come ripartirà: meglio farlo con calma. Ecco le indicazioni della **Royal Horticultural Society** (RHS) per il mese di marzo.\n\n## Quando tagliare\n\nSi taglia quando il tempo è abbastanza mite e l'erba mostra di aver ripreso a crescere. Il primo passaggio è **leggero**: la RHS consiglia di alzare le lame del tosaerba di **almeno mezzo centimetro** rispetto all'altezza di taglio abituale.\n\n## Muschio e zone spoglie\n\nIl muschio compare di solito nei prati **umidi e poco drenati**. Si toglie con un **rastrello a denti elastici** e si può aggiungere al cumulo del compost. Le zone rimaste senza erba si riseminano, ma solo quando fa abbastanza caldo: con il freddo i semi non germinano.\n\n## Il concime\n\nSe il prato cresce poco, a **fine marzo** si può dare un **concime organico primaverile**, usando il minimo necessario per ridurre l'impatto sull'ambiente. Un prato che cresce bene può farne a meno.\n\n## I bordi\n\nI bordi si rifiniscono con un ferro a mezzaluna, seguendo una tavola dritta; per una curva si può tracciare la linea con un tubo da giardino o con la sabbia.\n\n## Ci pensiamo noi\n\nTaglio, concimazione, arieggiatura e rigenerazione del prato fanno parte del nostro servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo gratuito: telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Jobs for March: Lawns](https://www.rhs.org.uk/advice/in-month/march/lawns).\n"
+  },
+  {
+   "data": "2027-03-04",
+   "ora": "09:00",
+   "titolo": "Ortensie: potale a inizio primavera",
+   "titolo_seo": "Potatura delle ortensie: quando farla e dove tagliare | Cooprimavera",
+   "descrizione": "Le ortensie si potano a fine inverno o inizio primavera. Dove tagliare i fiori secchi, quali rami togliere e perché le paniculata vogliono una potatura diversa.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-03-04-ortensie-potale-a-inizio-primavera.jpg",
+   "file": "2027-03-04-ortensie-potale-a-inizio-primavera.jpg",
+   "alt": "Foto: un cespuglio di ortensie in piena fioritura, con grandi infiorescenze blu e viola tra le foglie verdi. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 73. Titolo: «Ortensie: potale a inizio primavera». Quattro punti numerati: 1. A fine inverno o inizio primavera. 2. Taglia sopra le prime gemme. 3. Via 1-2 rami vecchi alla base. 4. Paniculata: potatura più decisa. In fondo «Arbusti da potare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "73",
+    "titolo": "Ortensie: potale a inizio primavera",
+    "righe": [
+     "A fine inverno o inizio primavera",
+     "Taglia sopra le prime gemme",
+     "Via 1-2 rami vecchi alla base",
+     "Paniculata: potatura più decisa"
+    ],
+    "chiusa": "Arbusti da potare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-34220109-ortensie.jpg",
+    "fuoco": "center 40%",
+    "fonte_foto": "Pexels, foto 34220109 di Tino Van Staeyen (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 73: le ortensie si potano adesso, e i fiori secchi hanno fatto il loro lavoro.\n\n1. La potatura delle ortensie si fa a fine inverno o all'inizio della primavera.\n2. Nelle ortensie a palla, i fiori secchi lasciati sulla pianta in inverno hanno protetto dal gelo le gemme sottostanti. Ora si tolgono, tagliando il ramo sopra la prima coppia di gemme sane.\n3. Sulle piante adulte elimina alla base uno o due dei rami più vecchi: spunteranno rami nuovi, che fanno più fiori.\n4. Le ortensie paniculata e arborescens fioriscono sui rami dell'anno: si accorciano i rami dell'anno scorso fino a una coppia di gemme sane, anche in modo deciso.\n\nTagliare tutti i rami alla base rinnova un'ortensia a palla cresciuta male, ma quell'estate non avrà fiori.\n\nArbusti, siepi e giardini da curare? Ci pensiamo noi, con le squadre di Genzano di Roma e Ariccia, a Roma e in tutti i Castelli Romani. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «Hydrangea pruning».",
+   "ig": "Consigli da professionisti n. 73: le ortensie si potano adesso, e i fiori secchi hanno fatto il loro lavoro.\n\n1. La potatura delle ortensie si fa a fine inverno o all'inizio della primavera.\n2. Nelle ortensie a palla, i fiori secchi lasciati sulla pianta in inverno hanno protetto dal gelo le gemme sottostanti. Ora si tolgono, tagliando il ramo sopra la prima coppia di gemme sane.\n3. Sulle piante adulte elimina alla base uno o due dei rami più vecchi: spunteranno rami nuovi, che fanno più fiori.\n4. Le ortensie paniculata e arborescens fioriscono sui rami dell'anno: si accorciano i rami dell'anno scorso fino a una coppia di gemme sane, anche in modo deciso.\n\nTagliare tutti i rami alla base rinnova un'ortensia a palla cresciuta male, ma quell'estate non avrà fiori.\n\nArbusti, siepi e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «Hydrangea pruning».\n\n#ortensie #potatura #giardino #primavera #giardinaggio #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Le ortensie a palla e a fiore piatto (le *Hydrangea macrophylla*) arrivano alla fine dell'inverno con i fiori secchi ancora attaccati. Non è trascuratezza: secondo la **Royal Horticultural Society** (RHS) proteggono dal gelo le gemme tenere che stanno sotto. Ora è il momento di potarle.\n\n## Quando\n\nLa maggior parte della potatura si fa **a fine inverno o all'inizio della primavera**.\n\n## Ortensie a palla\n\n- I **fiori appassiti** si tolgono all'inizio della primavera, tagliando il ramo fino alla **prima coppia di gemme sane** sotto il fiore.\n- Sulle piante adulte si eliminano alla base **uno o due dei rami più vecchi**: così la pianta produce rami nuovi, che daranno più fiori.\n- Una pianta molto cresciuta o mal formata si può tagliare tutta alla base, ma si perdono i fiori di quell'estate.\n\nLe ortensie a fiore piatto (lacecap) si possono sfiorire già dopo la fioritura, tagliando fino alla seconda coppia di foglie sotto l'infiorescenza.\n\n## Paniculata e arborescens\n\nQueste ortensie si potano in modo diverso. In primavera l'unico lavoro indispensabile è togliere il legno morto, ma fioriscono di più se si potano ogni anno: i rami dell'anno precedente si accorciano fino a una coppia di gemme sane. Per fiori più grandi su rami robusti si scende fino alla coppia di gemme più bassa, lasciando la pianta alta circa 25 cm (60 cm se la si vuole più alta).\n\n## Ci pensiamo noi\n\nPotature di arbusti, siepi e alberi fanno parte del nostro servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Hydrangea pruning](https://www.rhs.org.uk/plants/hydrangea/pruning-guide).\n"
+  },
+  {
+   "data": "2027-03-08",
+   "ora": "09:00",
+   "titolo": "Erbacce tra le piastrelle, senza chimica",
+   "titolo_seo": "Erbacce tra le piastrelle e nei vialetti: come toglierle senza diserbanti | Cooprimavera",
+   "descrizione": "Erbacce nelle fughe di vialetti e cortili: coltello per giunti, spazzola, tagli ripetuti e fughe stuccate. I metodi senza diserbanti della RHS.",
+   "pagina_sito": "/servizi/piccole-manutenzioni/",
+   "immagine": "https://www.cooprimavera.com/social/2027-03-08-erbacce-tra-le-piastrelle-senza-chimica.jpg",
+   "file": "2027-03-08-erbacce-tra-le-piastrelle-senza-chimica.jpg",
+   "alt": "Foto: un pavimento di blocchetti di cemento a incastro, con fili d'erba e muschio che crescono nelle fughe. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 74. Titolo: «Erbacce tra le piastrelle, senza chimica». Quattro punti numerati: 1. Coltello per fughe e spazzola. 2. Tagliale spesso: si indeboliscono. 3. Fughe stuccate, meno erbacce. 4. Pirodiserbo? Rischio di incendio. In fondo «Vialetti da sistemare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "74",
+    "titolo": "Erbacce tra le piastrelle, senza chimica",
+    "righe": [
+     "Coltello per fughe e spazzola",
+     "Tagliale spesso: si indeboliscono",
+     "Fughe stuccate, meno erbacce",
+     "Pirodiserbo? Rischio di incendio"
+    ],
+    "chiusa": "Vialetti da sistemare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-36136558-erba-tra-autobloccanti.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 36136558 di Moussa Idrissi (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 74: erbacce nei vialetti e nei cortili, come toglierle senza diserbanti.\n\n1. Nelle fughe strette lavora un coltello da giunti: la lama taglia le radici e la punta a uncino solleva l'erbaccia. Una spazzola a setole metalliche toglie muschio, piantine e detriti.\n2. Le erbacce con la radice a fittone, come il tarassaco, si estraggono con l'apposito cavaradici.\n3. Quelle che non vengono via si indeboliscono tagliando la parte verde ogni volta che ricresce: alla lunga muoiono.\n4. Fughe rovinate? Togli la malta che si sbriciola e riempile di nuovo: con le fughe sane le erbacce crescono meno.\n\nLa RHS sconsiglia il pirodiserbo: rischio di incendio e poco effetto sulle erbacce con le radici profonde.\n\nVialetti, cortili e fughe da sistemare? Lo facciamo noi, con le piccole manutenzioni, a Roma e nei Castelli Romani: le nostre sedi sono a Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/piccole-manutenzioni\n\nFonti: RHS (Royal Horticultural Society), «Weeds on hard surfaces».",
+   "ig": "Consigli da professionisti n. 74: erbacce nei vialetti e nei cortili, come toglierle senza diserbanti.\n\n1. Nelle fughe strette lavora un coltello da giunti: la lama taglia le radici e la punta a uncino solleva l'erbaccia. Una spazzola a setole metalliche toglie muschio, piantine e detriti.\n2. Le erbacce con la radice a fittone, come il tarassaco, si estraggono con l'apposito cavaradici.\n3. Quelle che non vengono via si indeboliscono tagliando la parte verde ogni volta che ricresce: alla lunga muoiono.\n4. Fughe rovinate? Togli la malta che si sbriciola e riempile di nuovo: con le fughe sane le erbacce crescono meno.\n\nLa RHS sconsiglia il pirodiserbo: rischio di incendio e poco effetto sulle erbacce con le radici profonde.\n\nVialetti, cortili e fughe da sistemare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «Weeds on hard surfaces».\n\n#erbacce #vialetti #cortile #giardino #manutenzione #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Con la primavera le erbacce spuntano anche nelle fughe di vialetti, cortili e marciapiedi privati. La **Royal Horticultural Society** (RHS) non sostiene l'uso dei diserbanti e indica metodi alternativi, quasi tutti manuali.\n\n## Gli attrezzi\n\n- **Coltello per giunti**: si fa scorrere la lama lungo le fughe per tagliare le radici e si usa la punta a uncino per estrarre l'erbaccia.\n- **Spazzola per pavimentazioni** con setole metalliche inclinate: toglie muschio, piantine e detriti da fessure e giunti.\n- **Cavaradici**: per le erbacce a fittone come il tarassaco e il romice.\n\n## Tagli ripetuti\n\nDove non si riesce a togliere tutta la radice, eliminare regolarmente la parte verde **indebolisce l'erbaccia fino a farla morire**.\n\n## Fughe sane\n\nLa prevenzione passa dalle fughe: si toglie la malta che si sgretola con scalpello e spazzola e si riempiono le fessure con malta a secco o con un prodotto pronto per la stuccatura, senza camminarci finché non ha fatto presa. Anche una spazzolata regolare porta via semi e detriti prima che germoglino. In alternativa, la RHS suggerisce di piantare nelle fessure piante basse e tappezzanti, come il timo strisciante, che occupano lo spazio.\n\n## Il pirodiserbo\n\nIl bruciatore per erbacce non è consigliato come alternativa: c'è il rischio di incendio, serve combustibile o energia e funziona poco sulle erbacce perenni con radici profonde.\n\n## Ci pensiamo noi\n\nPulizia di vialetti e aree esterne, stuccature e sigillature rientrano nelle nostre [piccole manutenzioni](/servizi/piccole-manutenzioni/) e nel [giardinaggio](/servizi/giardinaggio/), per case, condomini e aziende a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Weeds on hard surfaces](https://www.rhs.org.uk/weeds/weeds-on-hard-surfaces).\n"
+  },
+  {
+   "data": "2027-03-11",
+   "ora": "09:00",
+   "titolo": "Facciate: si dipinge col tempo giusto",
+   "titolo_seo": "Tinteggiare muri esterni: temperatura e umidità giuste | Cooprimavera",
+   "descrizione": "Una pittura per esterni si stende tra 5 e 30 °C, con umidità sotto l'85% e senza sole diretto, vento o condensa. Le avvertenze di una scheda tecnica Boero.",
+   "pagina_sito": "/servizi/piccole-manutenzioni/",
+   "immagine": "https://www.cooprimavera.com/social/2027-03-11-facciate-si-dipinge-col-tempo-giusto.jpg",
+   "file": "2027-03-11-facciate-si-dipinge-col-tempo-giusto.jpg",
+   "alt": "Foto: un uomo con un'asta da tinteggiatura lavora sulla parete esterna bianca di una casa, tra le piante, accanto a una scala di legno macchiata di pittura. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 75. Titolo: «Facciate: si dipinge col tempo giusto». Quattro punti numerati: 1. Fra 5 e 30 °C, aria e muro. 2. Umidità sotto l'85%. 3. No sole pieno, vento o condensa. 4. Intonaco nuovo: 4 settimane. In fondo «Muri e cancellate? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "75",
+    "titolo": "Facciate: si dipinge col tempo giusto",
+    "righe": [
+     "Fra 5 e 30 °C, aria e muro",
+     "Umidità sotto l'85%",
+     "No sole pieno, vento o condensa",
+     "Intonaco nuovo: 4 settimane"
+    ],
+    "chiusa": "Muri e cancellate? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-1917849-tinteggiatura-esterna.jpg",
+    "fuoco": "center 40%",
+    "fonte_foto": "Pexels, foto 1917849 di Craig Adderley (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 75: la primavera è la stagione delle facciate, ma la pittura vuole il tempo giusto.\n\n1. Una pittura per esterni non si stende sotto i 5 °C né sopra i 30 °C: vale per l'aria e anche per il muro.\n2. Con l'umidità oltre l'85% si aspetta: freddo e umidità allungano i tempi di asciugatura.\n3. Evita le ore di sole diretto sulla parete, le giornate di vento e i muri con la condensa.\n4. Su un intonaco o un rasante appena fatto si aspetta che sia asciutto e stagionato: almeno quattro settimane.\n\nSono le avvertenze della scheda tecnica di una pittura al quarzo Boero: ogni prodotto ha la sua, e va letta prima di cominciare.\n\nMuri, recinzioni e cancellate da ritinteggiare? Ci pensiamo noi, a Roma e nei Castelli Romani, partendo dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/piccole-manutenzioni\n\nFonti: scheda tecnica Boerokompatt Plus (cod. 381), Boero.",
+   "ig": "Consigli da professionisti n. 75: la primavera è la stagione delle facciate, ma la pittura vuole il tempo giusto.\n\n1. Una pittura per esterni non si stende sotto i 5 °C né sopra i 30 °C: vale per l'aria e anche per il muro.\n2. Con l'umidità oltre l'85% si aspetta: freddo e umidità allungano i tempi di asciugatura.\n3. Evita le ore di sole diretto sulla parete, le giornate di vento e i muri con la condensa.\n4. Su un intonaco o un rasante appena fatto si aspetta che sia asciutto e stagionato: almeno quattro settimane.\n\nSono le avvertenze della scheda tecnica di una pittura al quarzo Boero: ogni prodotto ha la sua, e va letta prima di cominciare.\n\nMuri, recinzioni e cancellate da ritinteggiare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: scheda tecnica Boerokompatt Plus (cod. 381), Boero.\n\n#tinteggiatura #facciata #casa #condominio #manutenzione #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Le giornate più lunghe invitano a rimettere a nuovo muri esterni, recinzioni e facciate. Ma una pittura per esterni dà il risultato promesso solo se si stende nelle condizioni giuste. Come esempio prendiamo la scheda tecnica di una pittura al quarzo per esterni, la **Boerokompatt Plus** di Boero.\n\n## Temperatura e umidità\n\nPer evitare difetti, la scheda dice di non applicare la pittura:\n\n- con temperature **dell'ambiente e del supporto** sotto i **5 °C** o sopra i **30 °C**;\n- con **umidità relativa oltre l'85%**;\n- in presenza di **condensa**, sotto il **sole diretto** o con il **vento**.\n\nBasse temperature e umidità alta allungano i tempi di asciugatura. I tempi della scheda (secco al tatto in 3-4 ore, seconda mano dopo 8-12 ore) valgono a 20 °C e 65% di umidità.\n\n## Il muro prima della pittura\n\nIl supporto deve essere sano e compatto, senza sali, muffe, alghe o macchie di umidità. Le vecchie pitture che si staccano o sfarinano vanno tolte del tutto. Su un **intonaco o un rasante fresco** si aspetta che sia asciutto e ben stagionato: **almeno quattro settimane**.\n\n## Ogni pittura ha la sua scheda\n\nLimiti e tempi cambiano da un prodotto all'altro: prima di cominciare si legge la scheda tecnica della pittura scelta.\n\n## Ci pensiamo noi\n\nTinteggiature di pareti, scale, ringhiere e recinzioni fanno parte delle nostre [piccole manutenzioni](/servizi/piccole-manutenzioni/), per case, condomini e uffici a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- Boero, [scheda tecnica Boerokompatt Plus, cod. 381](https://www.boero.it/wp-content/uploads/2021/07/scheda-tecnica-boerokompatt-plus-cod-381-pittura-riempitiva-al-quarzo-boero.pdf), «Note ed avvertenze generali».\n"
+  },
+  {
+   "data": "2027-03-15",
+   "ora": "09:00",
+   "titolo": "Zanzara tigre: via l'acqua ferma",
+   "titolo_seo": "Zanzara tigre in primavera: sottovasi, tombini e larvicidi | Cooprimavera",
+   "descrizione": "In primavera si schiudono le uova della zanzara tigre. Che cosa svuotare, che cosa coprire e ogni quanto trattare i tombini: le indicazioni dell'Istituto Superiore di Sanità.",
+   "pagina_sito": "/servizi/disinfestazioni/",
+   "immagine": "https://www.cooprimavera.com/social/2027-03-15-zanzara-tigre-via-l-acqua-ferma.jpg",
+   "file": "2027-03-15-zanzara-tigre-via-l-acqua-ferma.jpg",
+   "alt": "Foto: una vecchia vasca di metallo arrugginita sotto un tubo di scarico, accanto a un muro, con l'erba alta intorno. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 76. Titolo: «Zanzara tigre: via l'acqua ferma». Quattro punti numerati: 1. Svuota sottovasi e annaffiatoi. 2. Bidoni coperti con una zanzariera. 3. Tombini: larvicida ogni 7-10 giorni. 4. Repellenti: leggi l'etichetta. In fondo «Cortili grandi? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "76",
+    "titolo": "Zanzara tigre: via l'acqua ferma",
+    "righe": [
+     "Svuota sottovasi e annaffiatoi",
+     "Bidoni coperti con una zanzariera",
+     "Tombini: larvicida ogni 7-10 giorni",
+     "Repellenti: leggi l'etichetta"
+    ],
+    "chiusa": "Cortili grandi? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-7841104-vasca-acqua-piovana.jpg",
+    "fuoco": "center 48%",
+    "fonte_foto": "Pexels, foto 7841104 di Mathias Reding (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 76: le uova della zanzara tigre si schiudono in primavera: l'acqua ferma è il primo nemico.\n\n1. Svuota sottovasi, annaffiatoi, secchi e copertoni lasciati all'aperto: in pochi centimetri d'acqua crescono le larve.\n2. Quando annaffi orto e giardino, non lasciare riserve d'acqua scoperte. I bidoni che servono si chiudono con una zanzariera.\n3. Tombini e recipienti fissi all'esterno, dove l'acqua piovana si raccoglie, si trattano con un larvicida per uso domestico ogni 7-10 giorni.\n4. Contro le punture si usano repellenti a base di DEET o icaridina, con cautela e seguendo l'etichetta.\n\nLa deposizione delle uova va più o meno da aprile a ottobre: prima si comincia, meno zanzare avremo in estate.\n\nDisinfestazioni di cortili, giardini e condomini? Le facciamo noi, a Roma e nei Castelli Romani, con le sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/disinfestazioni\n\nFonti: Istituto Superiore di Sanità, EpiCentro («Zanzara tigre» e «Zanzara tigre: prevenzione»).",
+   "ig": "Consigli da professionisti n. 76: le uova della zanzara tigre si schiudono in primavera: l'acqua ferma è il primo nemico.\n\n1. Svuota sottovasi, annaffiatoi, secchi e copertoni lasciati all'aperto: in pochi centimetri d'acqua crescono le larve.\n2. Quando annaffi orto e giardino, non lasciare riserve d'acqua scoperte. I bidoni che servono si chiudono con una zanzariera.\n3. Tombini e recipienti fissi all'esterno, dove l'acqua piovana si raccoglie, si trattano con un larvicida per uso domestico ogni 7-10 giorni.\n4. Contro le punture si usano repellenti a base di DEET o icaridina, con cautela e seguendo l'etichetta.\n\nLa deposizione delle uova va più o meno da aprile a ottobre: prima si comincia, meno zanzare avremo in estate.\n\nDisinfestazioni di cortili, giardini e condomini? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Istituto Superiore di Sanità, EpiCentro («Zanzara tigre» e «Zanzara tigre: prevenzione»).\n\n#zanzaratigre #zanzare #giardino #prevenzione #disinfestazione #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Le uova che la zanzara tigre ha deposto alla fine dell'estate passano l'inverno e **si schiudono in primavera**. Secondo l'**Istituto Superiore di Sanità** (ISS), la deposizione delle nuove uova va orientativamente **da aprile a ottobre**, e le femmine le depongono su superfici umide, poco sopra il pelo dell'acqua. Per questo il lavoro più utile si fa adesso, prima del caldo.\n\n## L'acqua che ristagna\n\nL'ISS chiede a ciascuno di:\n\n- non lasciare all'aperto materiali e oggetti che raccolgono l'acqua piovana;\n- **svuotare** sottovasi, annaffiatoi, bidoni e copertoni e tenere libere canalette e grondaie;\n- annaffiare orti e giardini **senza lasciare riserve d'acqua scoperte**;\n- coprire con una **zanzariera** i recipienti per la raccolta dell'acqua, se servono davvero.\n\nNelle vasche e nelle fontane del giardino si possono mettere pesci rossi, che mangiano le larve.\n\n## Tombini e recipienti fissi\n\nTombini e recipienti fissi all'aperto, dove l'acqua piovana si raccoglie, si trattano con **larvicidi per uso domestico ogni 7-10 giorni**. Nelle aree pubbliche i trattamenti spettano a Comuni e ASL.\n\n## Contro le punture\n\nL'ISS indica i repellenti a base di **DEET o icaridina**, in crema o spray, da usare con la massima cautela e seguendo l'etichetta.\n\n## Ci pensiamo noi\n\nPer cortili, giardini, condomini e aziende facciamo [disinfestazioni](/servizi/disinfestazioni/) a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- Istituto Superiore di Sanità, EpiCentro, [Zanzara tigre](https://www.epicentro.iss.it/zanzara/) (aggiornamento dell'11 aprile 2024).\n- Istituto Superiore di Sanità, EpiCentro, [Zanzara tigre: prevenzione](https://www.epicentro.iss.it/zanzara/prevenzione).\n"
+  },
+  {
+   "data": "2027-03-18",
+   "ora": "09:00",
+   "titolo": "Piante in vaso: tempo di rinvaso",
+   "titolo_seo": "Rinvaso delle piante: quando farlo e quanto più grande il vaso | Cooprimavera",
+   "descrizione": "La primavera è il momento migliore per rinvasare. Ogni quanti anni, quanto più grande il vaso e come annaffiare dopo: le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-03-18-piante-in-vaso-tempo-di-rinvaso.jpg",
+   "file": "2027-03-18-piante-in-vaso-tempo-di-rinvaso.jpg",
+   "alt": "Foto: mani con guanti da giardino tengono una pianta appena tolta dal vaso, con il pane di terra pieno di radici, sopra un vaso di terracotta. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 77. Titolo: «Piante in vaso: tempo di rinvaso». Quattro punti numerati: 1. La primavera è il momento giusto. 2. Di solito ogni 3-5 anni. 3. Vaso al massimo 1/3 più grande. 4. Poi acqua fino ai fori. In fondo «Terrazzi e giardini? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "77",
+    "titolo": "Piante in vaso: tempo di rinvaso",
+    "righe": [
+     "La primavera è il momento giusto",
+     "Di solito ogni 3-5 anni",
+     "Vaso al massimo 1/3 più grande",
+     "Poi acqua fino ai fori"
+    ],
+    "chiusa": "Terrazzi e giardini? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-9724434-rinvaso-radici.jpg",
+    "fuoco": "center 45%",
+    "fonte_foto": "Pexels, foto 9724434 di cottonbro studio (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 77: la primavera è la stagione giusta per rinvasare.\n\n1. Si rinvasa in primavera, quando la pianta riparte. In autunno e in inverno meglio di no: la crescita rallenta e il terriccio nuovo resta bagnato a lungo.\n2. Per la maggior parte delle piante basta un rinvaso ogni tre-cinque anni. Per capire se serve, sfila la pianta dal vaso e guarda le radici; un altro segnale sono le radici che escono dai fori.\n3. Il vaso nuovo deve essere al massimo un terzo più grande di quello vecchio.\n4. Alla prima annaffiatura, versa acqua finché non esce dai fori di drenaggio.\n\nSe la pianta resta nello stesso vaso, si possono accorciare le radici fino al 15% e aggiungere terriccio fresco.\n\nTerrazzi, fioriere e giardini da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, da Genzano di Roma e da Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «How to repot a plant».",
+   "ig": "Consigli da professionisti n. 77: la primavera è la stagione giusta per rinvasare.\n\n1. Si rinvasa in primavera, quando la pianta riparte. In autunno e in inverno meglio di no: la crescita rallenta e il terriccio nuovo resta bagnato a lungo.\n2. Per la maggior parte delle piante basta un rinvaso ogni tre-cinque anni. Per capire se serve, sfila la pianta dal vaso e guarda le radici; un altro segnale sono le radici che escono dai fori.\n3. Il vaso nuovo deve essere al massimo un terzo più grande di quello vecchio.\n4. Alla prima annaffiatura, versa acqua finché non esce dai fori di drenaggio.\n\nSe la pianta resta nello stesso vaso, si possono accorciare le radici fino al 15% e aggiungere terriccio fresco.\n\nTerrazzi, fioriere e giardini da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «How to repot a plant».\n\n#rinvaso #piante #terrazzo #primavera #giardinaggio #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Le piante in vaso, sul terrazzo o in casa, prima o poi riempiono il contenitore di radici. Secondo la **Royal Horticultural Society** (RHS), il momento migliore per rinvasarle è adesso.\n\n## Quando\n\n**In primavera**, quando le piante cominciano a crescere: è il periodo migliore per rinvasare e per accorciare le radici. Meglio evitare autunno e inverno, quando la crescita rallenta e il terriccio nuovo resta bagnato a lungo.\n\n## Ogni quanto\n\nPer la maggior parte delle piante va bene **un rinvaso ogni tre-cinque anni**. Il modo migliore per capire se le radici sono troppo fitte è sfilare la pianta dal vaso; anche le radici che escono dai fori di drenaggio sono un segnale.\n\n## Il vaso nuovo\n\nIl vaso nuovo deve essere **al massimo un terzo più grande** di quello attuale. Per i vasi sotto i 25 cm basta salire di 2,5-5 cm in larghezza e profondità. Il lavoro è più semplice con il terriccio asciutto.\n\n## Se resta nello stesso vaso\n\nUna pianta che non deve crescere ancora può tornare nello stesso vaso: ogni qualche anno si accorcia leggermente il pane di radici, **fino al 15%**, e si mette terriccio fresco sul fondo, ai lati e in superficie.\n\n## Dopo il rinvaso\n\nAlla prima annaffiatura si versa acqua **finché non esce dai fori di drenaggio**.\n\n## Ci pensiamo noi\n\nFioriere, terrazzi e giardini di case, condomini e aziende li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [How to repot a plant](https://www.rhs.org.uk/container-gardening/how-to-repot-a-plant).\n"
+  },
+  {
+   "data": "2027-03-22",
+   "ora": "09:00",
+   "titolo": "Zecche: occhio all'erba alta",
+   "titolo_seo": "Zecche in primavera: come proteggersi e come toglierle | Cooprimavera",
+   "descrizione": "In primavera e in estate le zecche sono più attive. Abiti, erba alta, controllo al rientro e rimozione corretta: le indicazioni dell'Istituto Superiore di Sanità.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-03-22-zecche-occhio-all-erba-alta.jpg",
+   "file": "2027-03-22-zecche-occhio-all-erba-alta.jpg",
+   "alt": "Foto: un sentiero d'erba bassa che attraversa un prato con l'erba alta e fiorita, verso una fila di alberi. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 78. Titolo: «Zecche: occhio all'erba alta». Quattro punti numerati: 1. Abiti chiari, pantaloni lunghi. 2. Lontano dall'erba alta. 3. Al rientro, controllo completo. 4. Pinzetta: niente olio né calore. In fondo «Erba alta da tagliare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "78",
+    "titolo": "Zecche: occhio all'erba alta",
+    "righe": [
+     "Abiti chiari, pantaloni lunghi",
+     "Lontano dall'erba alta",
+     "Al rientro, controllo completo",
+     "Pinzetta: niente olio né calore"
+    ],
+    "chiusa": "Erba alta da tagliare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-17815426-sentiero-prato.jpg",
+    "fuoco": "center 60%",
+    "fonte_foto": "Pexels, foto 17815426 di Elina Volkova (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 78: in primavera le zecche tornano attive: come difendersi nel verde.\n\n1. Nei prati e nei boschi vesti abiti chiari, su cui le zecche si vedono meglio, con pantaloni lunghi, calze chiare e, meglio ancora, stivali.\n2. Cammina al centro dei sentieri, senza strusciare contro l'erba dei bordi, e non entrare nelle zone con l'erba alta.\n3. Al rientro controlla bene pelle e vestiti: le zecche si fermano spesso su testa, collo, dietro le ginocchia e sui fianchi. Prima di entrare in casa scuoti e spazzola i vestiti, poi lavali.\n4. Una zecca attaccata si toglie con una pinzetta a punte sottili, vicino alla pelle, tirando piano con un leggero movimento rotatorio. Niente alcol, olio, benzina o fiammiferi.\n\nSe nei giorni dopo compaiono un alone rosso che si allarga, febbre, mal di testa o dolori alle articolazioni, chiama il medico.\n\nPrati, aree verdi e terreni incolti da tagliare? Ci pensiamo noi, a Roma e nei Castelli Romani, con le squadre di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: Istituto Superiore di Sanità, EpiCentro («Zecche»).",
+   "ig": "Consigli da professionisti n. 78: in primavera le zecche tornano attive: come difendersi nel verde.\n\n1. Nei prati e nei boschi vesti abiti chiari, su cui le zecche si vedono meglio, con pantaloni lunghi, calze chiare e, meglio ancora, stivali.\n2. Cammina al centro dei sentieri, senza strusciare contro l'erba dei bordi, e non entrare nelle zone con l'erba alta.\n3. Al rientro controlla bene pelle e vestiti: le zecche si fermano spesso su testa, collo, dietro le ginocchia e sui fianchi. Prima di entrare in casa scuoti e spazzola i vestiti, poi lavali.\n4. Una zecca attaccata si toglie con una pinzetta a punte sottili, vicino alla pelle, tirando piano con un leggero movimento rotatorio. Niente alcol, olio, benzina o fiammiferi.\n\nSe nei giorni dopo compaiono un alone rosso che si allarga, febbre, mal di testa o dolori alle articolazioni, chiama il medico.\n\nPrati, aree verdi e terreni incolti da tagliare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Istituto Superiore di Sanità, EpiCentro («Zecche»).\n\n#zecche #prevenzione #prato #primavera #salute #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "L'attività delle zecche dipende da temperatura e umidità: secondo l'**Istituto Superiore di Sanità** (ISS), è proprio **nei mesi primaverili ed estivi** che capita più spesso il cosiddetto morso di zecca. Ecco le misure indicate da EpiCentro, il portale dell'ISS.\n\n## Come vestirsi\n\nAbiti **chiari**, che rendono più facile vedere le zecche; gambe coperte con **pantaloni lunghi e calze chiare**, meglio ancora con gli stivali; se possibile un cappello.\n\n## Dove camminare\n\nSi evita di strusciare contro l'erba ai margini dei sentieri e di entrare nelle **zone con l'erba alta**. Esistono anche repellenti contro le zecche, a base di DEET o icaridina.\n\n## Al rientro\n\nSi esaminano con attenzione **pelle e indumenti**: le zecche si annidano spesso su testa, collo, dietro le ginocchia e sui fianchi. Prima di entrare in casa conviene scuotere e spazzolare i vestiti, e poi lavarli. I cani si proteggono con prodotti antizecche.\n\n## Come togliere una zecca\n\n- Si afferra con una **pinzetta a punte sottili**, il più vicino possibile alla pelle, e si tira delicatamente con un leggero movimento rotatorio, senza schiacciarla.\n- Non si usano alcol, benzina, acetone, olio o grassi, né oggetti roventi: il dolore può far rigurgitare alla zecca materiale infetto.\n- Si disinfetta la zona con un prodotto che non colora la pelle e ci si lavano le mani, meglio se protette da guanti.\n- Se compaiono un **alone rossastro che si allarga**, febbre, mal di testa, debolezza, dolori articolari o linfonodi ingrossati, si consulta il medico.\n\n## Ci pensiamo noi\n\nSfalcio di prati, aree verdi e terreni incolti fa parte del nostro servizio di [giardinaggio](/servizi/giardinaggio/), per privati, condomini ed enti a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- Istituto Superiore di Sanità, EpiCentro, [Zecche](https://www.epicentro.iss.it/zecche/) (aggiornamento del 4 giugno 2026).\n"
+  },
+  {
+   "data": "2027-03-25",
+   "ora": "09:00",
+   "titolo": "Pasqua: la casa pronta per la festa",
+   "descrizione": "Pasqua 2027 è domenica 28 marzo. Pulizie di fondo per case, uffici e condomini a Roma e nei Castelli Romani, con sopralluogo e preventivo gratuiti.",
+   "pagina_sito": "/servizi/pulizie-professionali/",
+   "immagine": "https://www.cooprimavera.com/social/2027-03-25-pasqua-la-casa-pronta-per-la-festa.jpg",
+   "file": "2027-03-25-pasqua-la-casa-pronta-per-la-festa.jpg",
+   "alt": "Foto: una donna con i guanti passa il mocio sul pavimento chiaro di un soggiorno luminoso e moderno. In alto «Pulizie». Su una fascia scura il titolo «Pasqua: la casa pronta per la festa» e sotto «Pulizie di case, uffici e condomini». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "foto",
+    "tema": "Pulizie",
+    "titolo": "Pasqua: la casa pronta per la festa",
+    "sotto": "Pulizie di case, uffici e condomini",
+    "foto": "social/grafiche/foto/pexels-36729566-pulizie-casa.jpg",
+    "fonte_foto": "Pexels, foto 36729566 di Vitaly Gariev (licenza Pexels)"
+   },
+   "fb": "Domenica 28 marzo è Pasqua: tre giorni per arrivare alla festa con la casa in ordine.\n\nSe tra lavoro e preparativi il tempo non basta, mandiamo noi una squadra per le pulizie di fondo: vetri, pavimenti, bagni e cucina. Lo stesso vale per gli uffici che chiudono per il ponte e per le scale del condominio, prima che arrivino gli ospiti.\n\nLavoriamo a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo e preventivo gratuiti: telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-professionali",
+   "ig": "Pasqua è domenica 28 marzo: pulizie di fondo per case, uffici e scale del condominio. Telefono e WhatsApp 06 63 46 70, link in bio.\n\n#Pasqua #pulizie #casa #condominio #uffici #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani"
+  },
+  {
+   "data": "2027-03-29",
+   "ora": "09:00",
+   "titolo": "Buona Pasquetta",
+   "descrizione": "Gli auguri di Cooprimavera per il Lunedì dell'Angelo 2027.",
+   "pagina_sito": "/",
+   "immagine": "https://www.cooprimavera.com/social/2027-03-29-buona-pasquetta.jpg",
+   "file": "2027-03-29-buona-pasquetta.jpg",
+   "alt": "Foto: una coperta bianca stesa su un prato verde, con sopra un cestino di fiori, un disegno e una scatola di matite colorate; sullo sfondo alberi e cielo nuvoloso. In alto «Auguri». Su una fascia scura il titolo «Buona Pasquetta» e sotto «Buon Lunedì dell'Angelo da Cooprimavera». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "foto",
+    "tema": "Auguri",
+    "titolo": "Buona Pasquetta",
+    "sotto": "Buon Lunedì dell'Angelo da Cooprimavera",
+    "foto": "social/grafiche/foto/pexels-8247247-picnic-prato.jpg",
+    "fonte_foto": "Pexels, foto 8247247 di Olha Yaremenko (licenza Pexels)"
+   },
+   "fb": "Buona Pasquetta da Cooprimavera!\n\nOggi tanti saranno fuori porta, nei prati e nei boschi dei Castelli Romani. A chi parte un augurio di bel tempo e di buona compagnia; a chi lavora anche oggi, un grazie.\n\nUn piccolo favore al verde di tutti: i rifiuti del picnic tornano a casa con noi.",
+   "ig": "Buona Pasquetta da Cooprimavera! Una bella giornata all'aria aperta a tutti, e i rifiuti del picnic tornano a casa con noi.\n\n#Pasquetta #LunedìdellAngelo #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani"
+  },
+  {
+   "data": "2027-04-01",
+   "ora": "09:00",
+   "titolo": "Condizionatore: prima i filtri puliti",
+   "titolo_seo": "Filtri del condizionatore: come e ogni quanto pulirli | Cooprimavera",
+   "descrizione": "Prima del caldo i filtri del condizionatore vanno puliti: corrente staccata, acqua o aspirapolvere, filtri asciutti. Le istruzioni di un manuale d'uso Daikin.",
+   "pagina_sito": "/servizi/pulizie-uffici/",
+   "immagine": "https://www.cooprimavera.com/social/2027-04-01-condizionatore-prima-i-filtri-puliti.jpg",
+   "file": "2027-04-01-condizionatore-prima-i-filtri-puliti.jpg",
+   "alt": "Foto: un condizionatore bianco montato in alto su una parete chiara, con le alette aperte. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 79. Titolo: «Condizionatore: prima i filtri puliti». Quattro punti numerati: 1. Prima stacca la corrente. 2. Filtri lavati o aspirati. 3. Rimontali ben asciutti. 4. Frequenza: segui il manuale. In fondo «Guasti o gas? Tecnico qualificato.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "79",
+    "titolo": "Condizionatore: prima i filtri puliti",
+    "righe": [
+     "Prima stacca la corrente",
+     "Filtri lavati o aspirati",
+     "Rimontali ben asciutti",
+     "Frequenza: segui il manuale"
+    ],
+    "chiusa": "Guasti o gas? Tecnico qualificato.",
+    "foto": "assets/img/consigli/pexels-38788452-condizionatore.jpg",
+    "fuoco": "center 45%",
+    "fonte_foto": "Pexels, foto 38788452 di NEOSiAM 18+ (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 79: prima di accendere il condizionatore, pulisci i filtri dell'aria.\n\n1. Prima di toccare il condizionatore spegnilo e togli l'alimentazione elettrica: lo chiede il costruttore, per il rischio di scossa.\n2. I filtri dell'aria si sfilano e si lavano con acqua o si puliscono con l'aspirapolvere. Se la polvere resiste, acqua tiepida e un detergente neutro.\n3. Lasciali asciugare all'ombra e rimontali solo quando sono del tutto asciutti.\n4. Ogni quanto? Segui il manuale del tuo modello: in quello che abbiamo letto, Daikin consiglia ogni due settimane.\n\nCon i filtri sporchi l'aria non viene pulita, il condizionatore raffresca male e fa cattivi odori.\n\nLe riparazioni e il circuito del refrigerante spettano a un tecnico qualificato, come scrive il costruttore. Per le pulizie di uffici, studi e negozi prima dell'estate ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-uffici\n\nFonti: Daikin, manuale d'uso del climatizzatore split FTXP-P.",
+   "ig": "Consigli da professionisti n. 79: prima di accendere il condizionatore, pulisci i filtri dell'aria.\n\n1. Prima di toccare il condizionatore spegnilo e togli l'alimentazione elettrica: lo chiede il costruttore, per il rischio di scossa.\n2. I filtri dell'aria si sfilano e si lavano con acqua o si puliscono con l'aspirapolvere. Se la polvere resiste, acqua tiepida e un detergente neutro.\n3. Lasciali asciugare all'ombra e rimontali solo quando sono del tutto asciutti.\n4. Ogni quanto? Segui il manuale del tuo modello: in quello che abbiamo letto, Daikin consiglia ogni due settimane.\n\nCon i filtri sporchi l'aria non viene pulita, il condizionatore raffresca male e fa cattivi odori.\n\nRiparazioni e circuito del refrigerante: tecnico qualificato. Per le pulizie di uffici e negozi: telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Daikin, manuale d'uso del climatizzatore split FTXP-P.\n\n#condizionatore #climatizzatore #filtri #ufficio #casa #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Con i primi caldi si riaccende il condizionatore. Prima conviene pulire i filtri dell'aria: è un lavoro semplice, che il manuale d'uso affida all'utente. Come esempio prendiamo il manuale di un climatizzatore split da parete **Daikin** (serie FTXP-P); per il tuo apparecchio vale il suo libretto.\n\n## Perché pulirli\n\nSecondo il manuale, con i filtri sporchi il condizionatore **non può pulire né deodorare l'aria**, **riscalda e raffresca male** e **fa cattivi odori**.\n\n## Come si fa\n\n1. **Spegni** il climatizzatore e **togli tutte le fonti di alimentazione**: il manuale lo indica come pericolo di scossa elettrica.\n2. Apri il pannello frontale e sfila i filtri dell'aria.\n3. **Lavali con acqua o puliscili con l'aspirapolvere**. Se la polvere non viene via, usa un **detergente neutro sciolto in acqua tiepida**.\n4. Lasciali **asciugare all'ombra** e rimontali solo quando sono **completamente asciutti**.\n\n## Ogni quanto\n\nIl manuale Daikin che abbiamo letto consiglia di pulire i filtri dell'aria **ogni due settimane**; altri filtri del modello (deodorizzante e antiparticolato) si lavano ogni sei mesi e si cambiano ogni tre anni. Ogni apparecchio ha i suoi tempi: segui il libretto del tuo.\n\n## Che cosa non fare da soli\n\nIl manuale ricorda che smontaggio, trattamento del refrigerante e riparazioni spettano a personale qualificato. Prima di un lungo periodo di fermo, invece, si può far girare l'apparecchio in sola ventilazione per asciugarne l'interno e poi spegnerlo.\n\n## Ci pensiamo noi\n\nPer le [pulizie degli uffici](/servizi/pulizie-uffici/), di studi e negozi lavoriamo a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo e [preventivo gratuiti](/preventivo/): telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- Daikin, [manuale d'uso del climatizzatore split FTXP-P](https://www.daikin.eu/content/dam/document-library/operation-manuals/ac/split/ftxp-p/FTXP(20-50)P5V1B_Operation%20manual_3PIT717028-15P_Italian.pdf), capitolo 7 («Manutenzione e assistenza»).\n"
+  },
+  {
+   "data": "2027-04-05",
+   "ora": "09:00",
+   "titolo": "Annaffiare: meno spesso, più a fondo",
+   "titolo_seo": "Come annaffiare il giardino: quando e quanta acqua | Cooprimavera",
+   "descrizione": "Annaffiare di mattina presto, meno spesso ma in abbondanza, alla base delle piante. Vasi, acqua piovana e pacciamatura: le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-04-05-annaffiare-meno-spesso-piu-a-fondo.jpg",
+   "file": "2027-04-05-annaffiare-meno-spesso-piu-a-fondo.jpg",
+   "alt": "Foto: un annaffiatoio blu versa acqua sul terreno di un orto, tra le piantine, accanto ai piedi di chi annaffia. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 80. Titolo: «Annaffiare: meno spesso, più a fondo». Quattro punti numerati: 1. Di mattina presto. 2. Meno spesso, ma abbondante. 3. Alla base, non sulle foglie. 4. Vasi: controlla ogni giorno. In fondo «Impianto da sistemare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "80",
+    "titolo": "Annaffiare: meno spesso, più a fondo",
+    "righe": [
+     "Di mattina presto",
+     "Meno spesso, ma abbondante",
+     "Alla base, non sulle foglie",
+     "Vasi: controlla ogni giorno"
+    ],
+    "chiusa": "Impianto da sistemare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-12003355-annaffiatoio-orto.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 12003355 di Tamara Elnova (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 80: si torna ad annaffiare: l'acqua giusta, nel momento giusto.\n\n1. L'ora migliore è la mattina presto, quando evapora meno acqua. Di sera va bene, ma le foglie bagnate di notte aiutano parassiti e malattie. Mai nelle ore più calde.\n2. Meglio annaffiare meno spesso ma in abbondanza, lasciando asciugare la superficie tra una volta e l'altra: così le radici scendono in profondità.\n3. L'acqua va data alla base della pianta, sul terreno, non sulle foglie.\n4. In primavera ed estate i vasi si controllano ogni giorno: si annaffia quando il terriccio è asciutto per 2-3 cm.\n\nPer risparmiare acqua: raccogli quella piovana dai tetti e copri il terreno con almeno 5 cm di pacciamatura.\n\nGiardini e impianti di irrigazione da progettare o sistemare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «Watering plants wisely».",
+   "ig": "Consigli da professionisti n. 80: si torna ad annaffiare: l'acqua giusta, nel momento giusto.\n\n1. L'ora migliore è la mattina presto, quando evapora meno acqua. Di sera va bene, ma le foglie bagnate di notte aiutano parassiti e malattie. Mai nelle ore più calde.\n2. Meglio annaffiare meno spesso ma in abbondanza, lasciando asciugare la superficie tra una volta e l'altra: così le radici scendono in profondità.\n3. L'acqua va data alla base della pianta, sul terreno, non sulle foglie.\n4. In primavera ed estate i vasi si controllano ogni giorno: si annaffia quando il terriccio è asciutto per 2-3 cm.\n\nPer risparmiare acqua: raccogli quella piovana dai tetti e copri il terreno con almeno 5 cm di pacciamatura.\n\nGiardini e impianti di irrigazione da progettare o sistemare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «Watering plants wisely».\n\n#irrigazione #giardino #orto #acqua #giardinaggio #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Con la primavera le piante riprendono a crescere e il giardino torna a chiedere acqua. Annaffiare bene vuol dire anche sprecarne meno. Le indicazioni sono della **Royal Horticultural Society** (RHS).\n\n## Quando\n\nIl momento migliore è **la mattina presto**, quando l'evaporazione è più bassa. La sera va bene, ma le foglie che restano bagnate di notte favoriscono parassiti e malattie fungine. Si evitano le **ore più calde**, quando gran parte dell'acqua evapora prima di arrivare alle radici.\n\n## Quanto\n\nMeglio annaffiare **meno spesso ma in abbondanza**, lasciando asciugare la superficie tra un'annaffiatura e l'altra: le annaffiature profonde favoriscono **radici profonde**. Non serve una routine fissa: il bisogno d'acqua dipende dal tempo, dal terreno e dalla grandezza della pianta.\n\n## Dove\n\nL'acqua va data **alla base della pianta**, non sul fogliame, per ridurre il rischio di malattie. L'annaffiatoio permette di dirigerla sul terreno sopra le radici.\n\n## Vasi e prato\n\n- In primavera ed estate il terriccio dei **vasi** si controlla **ogni giorno**: si annaffia quando è asciutto per 2-3 cm di profondità.\n- Il **prato appena seminato** o posato si annaffia regolarmente, perché lo strato superficiale non si secchi; dopo tre o quattro settimane si passa ad annaffiature meno frequenti e più profonde.\n\n## Risparmiare acqua\n\n- Si raccoglie l'**acqua piovana** dei tetti in cisterne da usare in giardino.\n- Uno strato di **pacciamatura** di almeno 5 cm (compost maturo, corteccia sminuzzata, ghiaia), steso tra tardo autunno e fine inverno, riduce la perdita d'acqua dal terreno.\n\n## Ci pensiamo noi\n\nProgettiamo, realizziamo e manuteniamo impianti di irrigazione, a goccia, a spruzzo o interrati, con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Watering plants wisely](https://www.rhs.org.uk/garden-jobs/watering).\n"
+  },
+  {
+   "data": "2027-04-08",
+   "ora": "09:00",
+   "titolo": "Fotovoltaico: puliscilo senza danni",
+   "titolo_seo": "Pulizia dei pannelli fotovoltaici: orari, acqua e attrezzi giusti | Cooprimavera",
+   "descrizione": "I pannelli fotovoltaici si puliscono con poca luce, con acqua non troppo fredda e senza abrasivi, mai camminandoci sopra. Le indicazioni del manuale di manutenzione LONGi.",
+   "pagina_sito": "/servizi/pulizie-professionali/",
+   "immagine": "https://www.cooprimavera.com/social/2027-04-08-fotovoltaico-puliscilo-senza-danni.jpg",
+   "file": "2027-04-08-fotovoltaico-puliscilo-senza-danni.jpg",
+   "alt": "Foto: due file di pannelli fotovoltaici blu montati su un tetto di tegole, accanto a un lucernario. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 81. Titolo: «Fotovoltaico: puliscilo senza danni». Quattro punti numerati: 1. All'alba o al tramonto. 2. Acqua: max 10 °C di differenza. 3. Niente abrasivi né vapore. 4. Mai camminare sui pannelli. In fondo «Pannelli sul tetto? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "81",
+    "titolo": "Fotovoltaico: puliscilo senza danni",
+    "righe": [
+     "All'alba o al tramonto",
+     "Acqua: max 10 °C di differenza",
+     "Niente abrasivi né vapore",
+     "Mai camminare sui pannelli"
+    ],
+    "chiusa": "Pannelli sul tetto? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-30440512-pannelli-tetto.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 30440512 di Budget Bizar (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 81: prima dell'estate i pannelli fotovoltaici vanno puliti, ma con le regole giuste.\n\n1. Si puliscono di mattina presto, al tramonto o con il cielo coperto, quando la luce è poca: le ombre di chi lavora possono creare punti caldi sulle celle.\n2. L'acqua non deve essere più di 10 °C più fredda o più calda del pannello, e sotto i 5 °C non si lava: il vetro rischia di creparsi.\n3. Niente lame, pagliette, polveri o detergenti abrasivi, niente vapore. Si usano spugne morbide, panni non tessuti, spazzole a setole fini e acqua povera di minerali.\n4. Non si cammina sui pannelli e non si bagnano cavi e connettori. Con vetri rotti o cavi scoperti non si pulisce.\n\nOgni produttore ha il suo manuale: vale quello dei tuoi pannelli, anche per la garanzia.\n\nPannelli su tetti di case, condomini e capannoni? Li puliamo noi, con acqua demineralizzata e spazzole adatte, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-professionali\n\nFonti: LONGi, «PV Module Operation and Maintenance Manual», V2.0.",
+   "ig": "Consigli da professionisti n. 81: prima dell'estate i pannelli fotovoltaici vanno puliti, ma con le regole giuste.\n\n1. Si puliscono di mattina presto, al tramonto o con il cielo coperto, quando la luce è poca: le ombre di chi lavora possono creare punti caldi sulle celle.\n2. L'acqua non deve essere più di 10 °C più fredda o più calda del pannello, e sotto i 5 °C non si lava: il vetro rischia di creparsi.\n3. Niente lame, pagliette, polveri o detergenti abrasivi, niente vapore. Si usano spugne morbide, panni non tessuti, spazzole a setole fini e acqua povera di minerali.\n4. Non si cammina sui pannelli e non si bagnano cavi e connettori. Con vetri rotti o cavi scoperti non si pulisce.\n\nOgni produttore ha il suo manuale: vale quello dei tuoi pannelli, anche per la garanzia.\n\nPannelli su tetti di case, condomini e capannoni? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: LONGi, «PV Module Operation and Maintenance Manual», V2.0.\n\n#fotovoltaico #pannellisolari #energia #pulizie #manutenzione #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Polvere, guano e foglie sui pannelli fotovoltaici tolgono luce alle celle; le ombre parziali, secondo il produttore LONGi, possono causare anche **punti caldi**. Per questo i moduli vanno puliti con regolarità. Ma una pulizia sbagliata può fare più danni dello sporco. Ecco le regole del **manuale di manutenzione LONGi** (versione 2.0).\n\n## Quando\n\nSi pulisce **di mattina presto, al tramonto, di notte o con il cielo coperto**, quando la luce è poca (il manuale indica un irraggiamento fino a 200 W/m²), meglio prima che l'inverter si accenda: così le ombre delle persone non creano punti caldi. Anche con le nuvole i moduli producono tensione: attenzione alla sicurezza. Mai con vento forte, pioggia intensa o neve abbondante.\n\n## L'acqua\n\n- Va bene l'acqua di rete; si sconsiglia quella **ricca di minerali**, che lascia depositi sul vetro e alla lunga riduce la luce che passa.\n- La differenza di temperatura tra **acqua e pannello** non deve superare **10 °C**; sotto i **5 °C** non si lava, perché il vetro rischia di gelare e creparsi.\n- Con l'acqua a pressione, sulla superficie non si superano **0,7 MPa**.\n\n## Attrezzi e prodotti\n\n- Sì a spugne morbide (dal lato morbido), panni non tessuti, scope e spazzole morbide con setole sottili. Guanti, per non lasciare impronte.\n- No a lame, pagliette e altri attrezzi metallici o abrasivi, **polveri e detergenti abrasivi**, solventi, acidi, basi e **vapore**. I detergenti per vetri si usano solo se l'acqua non basta, poi si risciacqua.\n\n## Sicurezza\n\n**Non si cammina sui moduli**, non si bagnano cavi e connettori e non si puliscono pannelli con vetri rotti o cavi scoperti. Il lavoro sul tetto è anche un lavoro in quota, con i suoi rischi.\n\nOgni produttore ha il suo manuale, e una pulizia fatta male può far perdere la garanzia: prima si leggono le istruzioni dei propri pannelli.\n\n## Ci pensiamo noi\n\nPuliamo impianti su tetti di case, condomini e capannoni con acqua demineralizzata e spazzole specifiche: è uno dei servizi di [pulizie professionali](/servizi/pulizie-professionali/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- LONGi, [PV Module Operation and Maintenance Manual, V2.0](https://static.longi.com/LON_Gi_Maintenance_Manual_V2_0_EN_43815b2263.pdf), § 2.2 «Cleaning of PV Modules».\n"
+  },
+  {
+   "data": "2027-04-12",
+   "ora": "09:00",
+   "titolo": "Prato: si riseminano le chiazze",
+   "titolo_seo": "Riseminare il prato in primavera: quando e come | Cooprimavera",
+   "descrizione": "Le chiazze del prato si riseminano da metà aprile a inizio maggio, su terreno preparato. Annaffiature e primo taglio: le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-04-12-prato-si-riseminano-le-chiazze.jpg",
+   "file": "2027-04-12-prato-si-riseminano-le-chiazze.jpg",
+   "alt": "Foto: primo piano di fili d'erba verde brillante illuminati dal sole, su un prato sfocato. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 82. Titolo: «Prato: si riseminano le chiazze». Quattro punti numerati: 1. Da metà aprile a inizio maggio. 2. Terreno livellato e compattato. 3. Seme nuovo: acqua regolare. 4. Primo taglio a 5-8 cm. In fondo «Prato da rifare? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "82",
+    "titolo": "Prato: si riseminano le chiazze",
+    "righe": [
+     "Da metà aprile a inizio maggio",
+     "Terreno livellato e compattato",
+     "Seme nuovo: acqua regolare",
+     "Primo taglio a 5-8 cm"
+    ],
+    "chiusa": "Prato da rifare? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-9799131-erba-prato.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 9799131 di Vladimir Paradny (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 82: le zone spoglie del prato si riseminano adesso.\n\n1. Da metà aprile a inizio maggio si semina un prato nuovo o si riseminano le chiazze. Se il terreno è freddo o molto bagnato, si aspetta.\n2. Prima si prepara il terreno: si vanga, si tolgono le erbacce, si livella e si compatta leggermente.\n3. Il seme appena messo si annaffia con regolarità, perché la superficie non si secchi. Dopo tre o quattro settimane si annaffia meno spesso, ma più a fondo.\n4. Non si cammina sull'erba nuova e non si taglia finché non arriva a 5-8 cm. Il primo taglio si fa con le lame alla massima altezza.\n\nIl concime? La RHS ricorda che la maggior parte dei prati cresce bene anche senza.\n\nPrati da rigenerare o rifare da zero? Ci pensiamo noi, a Roma e nei Castelli Romani: le squadre partono da Genzano di Roma e da Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «Jobs for April: Lawns» e «Watering plants wisely».",
+   "ig": "Consigli da professionisti n. 82: le zone spoglie del prato si riseminano adesso.\n\n1. Da metà aprile a inizio maggio si semina un prato nuovo o si riseminano le chiazze. Se il terreno è freddo o molto bagnato, si aspetta.\n2. Prima si prepara il terreno: si vanga, si tolgono le erbacce, si livella e si compatta leggermente.\n3. Il seme appena messo si annaffia con regolarità, perché la superficie non si secchi. Dopo tre o quattro settimane si annaffia meno spesso, ma più a fondo.\n4. Non si cammina sull'erba nuova e non si taglia finché non arriva a 5-8 cm. Il primo taglio si fa con le lame alla massima altezza.\n\nIl concime? La RHS ricorda che la maggior parte dei prati cresce bene anche senza.\n\nPrati da rigenerare o rifare da zero? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «Jobs for April: Lawns» e «Watering plants wisely».\n\n#prato #semina #giardino #primavera #giardinaggio #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Dopo l'inverno il prato può avere zone diradate o spoglie. Ad aprile il terreno si scalda ed è il momento di riseminarle. Le indicazioni sono della **Royal Horticultural Society** (RHS).\n\n## Quando\n\nUn prato nuovo o le chiazze si seminano **da metà aprile all'inizio di maggio**. Se il terreno è molto bagnato o ancora freddo, si aspetta che il tempo migliori.\n\n## Il terreno\n\nSi **vanga**, si **tolgono le erbacce**, si **livella** e si **compatta leggermente**. Il muschio, che di solito compare nei prati umidi e mal drenati, si toglie prima con un rastrello a denti elastici.\n\n## L'acqua\n\nIl prato appena seminato si annaffia **regolarmente**, perché lo strato superficiale non si secchi. Dopo **tre o quattro settimane** si passa ad annaffiature meno frequenti ma più profonde, controllando sempre l'umidità del terreno.\n\n## Il primo taglio\n\nSull'erba nuova non si cammina e non si taglia finché non è alta **5-8 cm**; poi si fa una spuntatura leggera con le lame **alla massima altezza**.\n\n## Il concime\n\nSecondo la RHS **la maggior parte dei prati cresce bene senza concime**; se serve, meglio un concime organico primaverile.\n\n## Ci pensiamo noi\n\nRigenerazione, semina e cura del prato fanno parte del servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo gratuito: telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [Jobs for April: Lawns](https://www.rhs.org.uk/advice/in-month/april/lawns).\n- RHS, [Watering plants wisely](https://www.rhs.org.uk/garden-jobs/watering).\n"
+  },
+  {
+   "data": "2027-04-15",
+   "ora": "09:00",
+   "titolo": "Narcisi e tulipani: le foglie restano",
+   "titolo_seo": "Narcisi e tulipani dopo la fioritura: cosa fare con fiori e foglie | Cooprimavera",
+   "descrizione": "Dopo la fioritura si tolgono i fiori secchi, ma le foglie restano finché non ingialliscono, circa sei settimane. Le indicazioni della RHS per i bulbi.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-04-15-narcisi-e-tulipani-le-foglie-restano.jpg",
+   "file": "2027-04-15-narcisi-e-tulipani-le-foglie-restano.jpg",
+   "alt": "Foto: un'aiuola fiorita con narcisi bianchi e gialli e tulipani rossi, rosa e gialli. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 83. Titolo: «Narcisi e tulipani: le foglie restano». Quattro punti numerati: 1. Togli i fiori appassiti. 2. Foglie: lasciale ingiallire. 3. Circa 6 settimane, poi tagli. 4. Mai legarle o annodarle. In fondo «Aiuole fiorite? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "83",
+    "titolo": "Narcisi e tulipani: le foglie restano",
+    "righe": [
+     "Togli i fiori appassiti",
+     "Foglie: lasciale ingiallire",
+     "Circa 6 settimane, poi tagli",
+     "Mai legarle o annodarle"
+    ],
+    "chiusa": "Aiuole fiorite? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-28898377-narcisi-tulipani.jpg",
+    "fuoco": "center 40%",
+    "fonte_foto": "Pexels, foto 28898377 di Jef K (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 83: narcisi e tulipani sfioriti: i fiori si tolgono, le foglie no.\n\n1. Taglia i fiori appassiti alla base dello stelo: la pianta non spreca energie per fare i semi e le conserva nel bulbo.\n2. Le foglie restano al loro posto: nutrono il bulbo per la fioritura dell'anno prossimo.\n3. Si tagliano quando sono gialle e secche, di solito circa sei settimane dopo la fine della fioritura.\n4. Non legarle e non annodarle per ordine: l'anno dopo la pianta potrebbe non fiorire.\n\nFino a quando le foglie ingialliscono, un concime ricco di potassio aiuta la fioritura dell'anno dopo.\n\nAiuole, bordure e fioriture di stagione? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «How to grow bulbs» e «How to grow daffodils».",
+   "ig": "Consigli da professionisti n. 83: narcisi e tulipani sfioriti: i fiori si tolgono, le foglie no.\n\n1. Taglia i fiori appassiti alla base dello stelo: la pianta non spreca energie per fare i semi e le conserva nel bulbo.\n2. Le foglie restano al loro posto: nutrono il bulbo per la fioritura dell'anno prossimo.\n3. Si tagliano quando sono gialle e secche, di solito circa sei settimane dopo la fine della fioritura.\n4. Non legarle e non annodarle per ordine: l'anno dopo la pianta potrebbe non fiorire.\n\nFino a quando le foglie ingialliscono, un concime ricco di potassio aiuta la fioritura dell'anno dopo.\n\nAiuole, bordure e fioriture di stagione? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «How to grow bulbs» e «How to grow daffodils».\n\n#narcisi #tulipani #bulbi #giardino #giardinaggio #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Ad aprile narcisi e tulipani finiscono di fiorire. Quello che si fa adesso decide la fioritura del prossimo anno. Le indicazioni sono della **Royal Horticultural Society** (RHS).\n\n## I fiori appassiti\n\nSi tagliano **alla base dello stelo**. Nei bulbi non fanno nascere fiori nuovi, ma evitano che la pianta sprechi energia per produrre semi: l'energia resta nel bulbo.\n\n## Le foglie\n\nLe foglie si lasciano: continuano a **nutrire il bulbo**. Si tagliano quando sono diventate **gialle e secche**, di solito **circa sei settimane dopo la fine della fioritura**. **Non si legano e non si annodano** per tenerle in ordine: può impedire la fioritura dell'anno seguente.\n\n## Il concime\n\nPer aiutare la fioritura successiva si usa un **concime ricco di potassio**, come quello liquido per pomodori, finché le foglie non ingialliscono, rispettando le dosi della confezione.\n\n## Bulbi in vaso e tulipani\n\nI bulbi messi fitti nei vasi di primavera, a fioritura finita, stanno meglio piantati in terra. I tulipani preferiscono restare asciutti d'estate: quando le foglie sono secche si possono togliere dal terreno, lasciar asciugare almeno 24 ore e conservare in sacchetti di carta in un luogo fresco e asciutto, scartando quelli rovinati.\n\n## Ci pensiamo noi\n\nAiuole, bordure e fioriture di stagione di case, condomini e aziende rientrano nel servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [How to grow bulbs](https://www.rhs.org.uk/advice/profile?pid=91).\n- RHS, [How to grow daffodils](https://www.rhs.org.uk/plants/popular/daffodils/growing-guide).\n"
+  },
+  {
+   "data": "2027-04-19",
+   "ora": "09:00",
+   "titolo": "Gerani: tanto sole, poca acqua",
+   "titolo_seo": "Gerani sul balcone: sole, acqua e concime giusti | Cooprimavera",
+   "descrizione": "I gerani vanno fuori quando non gela più, al sole pieno, con annaffiature moderate e i fiori secchi tolti spesso. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-04-19-gerani-tanto-sole-poca-acqua.jpg",
+   "file": "2027-04-19-gerani-tanto-sole-poca-acqua.jpg",
+   "alt": "Foto: due finestre di una casa di legno con sotto una fioriera piena di gerani rossi e fiori blu. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 84. Titolo: «Gerani: tanto sole, poca acqua». Quattro punti numerati: 1. Fuori quando non gela più. 2. Pieno sole: più fiori. 3. Annaffiature moderate. 4. Via spesso i fiori secchi. In fondo «Balconi e fioriere? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "84",
+    "titolo": "Gerani: tanto sole, poca acqua",
+    "righe": [
+     "Fuori quando non gela più",
+     "Pieno sole: più fiori",
+     "Annaffiature moderate",
+     "Via spesso i fiori secchi"
+    ],
+    "chiusa": "Balconi e fioriere? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-10609444-fioriere-finestre.jpg",
+    "fuoco": "center 60%",
+    "fonte_foto": "Pexels, foto 10609444 di Chiaroscuro (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 84: i gerani tornano su balconi e davanzali.\n\n1. I gerani si mettono fuori quando le gelate sono finite, dopo averli abituati all'aperto un po' alla volta.\n2. Quasi tutti fioriscono di più in pieno sole; i gerani di tipo Regal preferiscono la mezz'ombra.\n3. Non sono piante assetate: da primavera a estate si annaffiano con moderazione, in un terriccio che lascia scolare l'acqua.\n4. Togli spesso i fiori appassiti: la pianta ne fa di nuovi.\n\nQuando spuntano i boccioli, un concime ricco di potassio ogni due settimane, come quello per pomodori.\n\nBalconi, terrazzi e fioriere di case e condomini? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «How to grow pelargoniums».",
+   "ig": "Consigli da professionisti n. 84: i gerani tornano su balconi e davanzali.\n\n1. I gerani si mettono fuori quando le gelate sono finite, dopo averli abituati all'aperto un po' alla volta.\n2. Quasi tutti fioriscono di più in pieno sole; i gerani di tipo Regal preferiscono la mezz'ombra.\n3. Non sono piante assetate: da primavera a estate si annaffiano con moderazione, in un terriccio che lascia scolare l'acqua.\n4. Togli spesso i fiori appassiti: la pianta ne fa di nuovi.\n\nQuando spuntano i boccioli, un concime ricco di potassio ogni due settimane, come quello per pomodori.\n\nBalconi, terrazzi e fioriere di case e condomini? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «How to grow pelargoniums».\n\n#gerani #balcone #fiori #terrazzo #giardinaggio #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "I gerani dei nostri balconi sono in realtà **pelargoni**. Passano l'inverno al riparo e in primavera tornano fuori. Le indicazioni per farli fiorire a lungo sono della **Royal Horticultural Society** (RHS).\n\n## Quando portarli fuori\n\nSi aspetta che **le gelate siano finite**, e prima si abituano le piante all'aperto un po' alla volta. Nel Regno Unito la RHS indica la fine di maggio; da noi conta il tempo di ogni anno.\n\n## Dove\n\nQuasi tutti fioriscono meglio in **pieno sole**. Fanno eccezione i gerani di tipo **Regal**, che preferiscono la **mezz'ombra**. Vogliono un terreno che **lascia scolare l'acqua**; nei vasi, un terriccio universale senza torba.\n\n## Acqua e concime\n\nDa primavera a estate si annaffiano **con moderazione**. Quando si formano i fiori si passa a un **concime ricco di potassio**, come quello per pomodori, **ogni due settimane**.\n\n## Fiori secchi\n\nI fiori appassiti si tolgono **regolarmente**: così la pianta continua a fiorire.\n\n## In autunno\n\nPrima che le temperature scendano si riportano al coperto, in un posto luminoso e senza gelo, oppure se ne fanno talee per l'anno dopo.\n\n## Ci pensiamo noi\n\nBalconi, terrazzi e fioriere di case, condomini e uffici li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [How to grow pelargoniums](https://www.rhs.org.uk/plants/pelargonium/growing-guide).\n"
+  },
+  {
+   "data": "2027-04-22",
+   "ora": "09:00",
+   "titolo": "Aree verdi in ordine per l'estate",
+   "descrizione": "Manutenzione delle aree verdi di condomini, aziende ed enti a Roma e nei Castelli Romani: prato, siepi, potature, irrigazione e smaltimento del verde.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-04-22-aree-verdi-in-ordine-per-l-estate.jpg",
+   "file": "2027-04-22-aree-verdi-in-ordine-per-l-estate.jpg",
+   "alt": "Foto: il cortile di un complesso residenziale moderno, con prato, giovani alberi, panchine e un vialetto tra palazzi bianchi con balconi. In alto «Giardinaggio». Su una fascia scura il titolo «Aree verdi in ordine per l'estate» e sotto «Condomini, aziende ed enti». In fondo il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "foto",
+    "tema": "Giardinaggio",
+    "titolo": "Aree verdi in ordine per l'estate",
+    "sotto": "Condomini, aziende ed enti",
+    "foto": "social/grafiche/foto/pexels-31656168-cortile-condominio.jpg",
+    "fonte_foto": "Pexels, foto 31656168 di SHOX ART (licenza Pexels)"
+   },
+   "fb": "Ad aprile l'erba cresce in fretta e siepi e aiuole cambiano forma ogni settimana. Per i giardini dei condomini, le aree verdi delle aziende e quelle degli enti è il momento di fissare il calendario dei lavori fino all'autunno.\n\nPensiamo noi a taglio del prato, potature di siepi e alberi, pulizia di vialetti e aree esterne e controllo dell'irrigazione. Sfalci e potature li portiamo via noi e li conferiamo negli impianti autorizzati. Spesso tutto rientra in un unico contratto con le pulizie delle parti comuni, con un solo referente.\n\nLavoriamo a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo gratuito: telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio",
+   "ig": "Aree verdi di condomini, aziende ed enti: prato, siepi, potature, irrigazione e smaltimento del verde, anche con le pulizie delle parti comuni. Telefono e WhatsApp 06 63 46 70, link in bio.\n\n#giardinaggio #condominio #areeverdi #manutenzione #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani"
+  },
+  {
+   "data": "2027-04-26",
+   "ora": "09:00",
+   "titolo": "Pomodori: si piantano col caldo",
+   "titolo_seo": "Pomodori nell'orto: quando piantarli, tutori e annaffiature | Cooprimavera",
+   "descrizione": "I pomodori si piantano fuori quando le temperature restano sopra i 16 °C, a 45-60 cm di distanza, con un tutore robusto e acqua regolare. Le indicazioni della RHS.",
+   "pagina_sito": "/servizi/giardinaggio/",
+   "immagine": "https://www.cooprimavera.com/social/2027-04-26-pomodori-si-piantano-col-caldo.jpg",
+   "file": "2027-04-26-pomodori-si-piantano-col-caldo.jpg",
+   "alt": "Foto: due mani sistemano la terra scura intorno a una giovane piantina di pomodoro appena messa a dimora. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 85. Titolo: «Pomodori: si piantano col caldo». Quattro punti numerati: 1. Fuori sopra i 16 °C stabili. 2. 45-60 cm fra le piante. 3. Tutore robusto e legature. 4. Acqua regolare, mai a sbalzi. In fondo «Orto e giardino? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "85",
+    "titolo": "Pomodori: si piantano col caldo",
+    "righe": [
+     "Fuori sopra i 16 °C stabili",
+     "45-60 cm fra le piante",
+     "Tutore robusto e legature",
+     "Acqua regolare, mai a sbalzi"
+    ],
+    "chiusa": "Orto e giardino? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-34064734-piantina-pomodoro.jpg",
+    "fuoco": "center 50%",
+    "fonte_foto": "Pexels, foto 34064734 di Marta Nogueira (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 85: i pomodori vanno nell'orto quando il caldo è arrivato davvero.\n\n1. Le piantine si mettono a dimora quando le temperature restano stabilmente sopra i 16 °C, in un punto caldo, soleggiato e riparato. Prima si abituano all'aperto un po' alla volta.\n2. Lascia 45-60 cm tra una pianta e l'altra, secondo quanto diventerà grande la varietà.\n3. Le varietà a fusto unico vogliono un tutore alto e robusto: il fusto si lega via via che cresce, e i getti laterali si tolgono.\n4. Annaffia con regolarità, tenendo il terreno sempre umido: l'acqua a sbalzi fa spaccare i frutti e può causare il marciume apicale.\n\nUn trucco della RHS: interra un vaso vicino alla pianta e annaffia lì dentro, così l'acqua arriva subito alle radici.\n\nGiardini, aiuole e spazi verdi da curare? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/giardinaggio\n\nFonti: RHS (Royal Horticultural Society), «How to grow tomatoes».",
+   "ig": "Consigli da professionisti n. 85: i pomodori vanno nell'orto quando il caldo è arrivato davvero.\n\n1. Le piantine si mettono a dimora quando le temperature restano stabilmente sopra i 16 °C, in un punto caldo, soleggiato e riparato. Prima si abituano all'aperto un po' alla volta.\n2. Lascia 45-60 cm tra una pianta e l'altra, secondo quanto diventerà grande la varietà.\n3. Le varietà a fusto unico vogliono un tutore alto e robusto: il fusto si lega via via che cresce, e i getti laterali si tolgono.\n4. Annaffia con regolarità, tenendo il terreno sempre umido: l'acqua a sbalzi fa spaccare i frutti e può causare il marciume apicale.\n\nUn trucco della RHS: interra un vaso vicino alla pianta e annaffia lì dentro, così l'acqua arriva subito alle radici.\n\nGiardini, aiuole e spazi verdi da curare? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: RHS (Royal Horticultural Society), «How to grow tomatoes».\n\n#pomodori #orto #giardino #primavera #giardinaggio #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "Fine aprile è il momento in cui molti pensano all'orto. I pomodori però non amano il freddo: si mettono fuori solo quando il caldo è stabile. Le indicazioni sono della **Royal Horticultural Society** (RHS).\n\n## Quando e dove\n\nLe piantine si mettono a dimora quando le temperature sono **stabilmente sopra i 16 °C**, dopo averle abituate all'aperto un po' alla volta. Il posto giusto è **caldo, soleggiato e riparato**.\n\n## Distanze e tutori\n\nTra una pianta e l'altra si lasciano **45-60 cm**, secondo le dimensioni che raggiungerà. Le varietà a fusto unico hanno bisogno di un **tutore alto e robusto**, una canna o una corda verticale, e il fusto si lega a intervalli regolari mentre cresce. I **getti laterali**, che spuntano all'attaccatura delle foglie, si pizzicano via a ogni annaffiatura, così la pianta cresce su un solo fusto.\n\n## L'acqua\n\nSi annaffia **con regolarità**, tenendo il terreno uniformemente umido: le annaffiature irregolari possono causare **spaccature dei frutti** e **marciume apicale**. Un vaso da 15 cm interrato accanto alla pianta permette di portare l'acqua direttamente alle radici.\n\n## Il concime\n\nPer le piante in vaso, quando i primi frutti cominciano a ingrossare, si dà ogni 10-14 giorni un **concime liquido ricco di potassio**. In un terreno ben preparato può non servire, ma aiuta il raccolto.\n\n## Ci pensiamo noi\n\nGiardini, aiuole e spazi verdi di case, condomini e aziende li curiamo con il servizio di [giardinaggio](/servizi/giardinaggio/), a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- RHS, [How to grow tomatoes](https://www.rhs.org.uk/vegetables/tomatoes/grow-your-own).\n"
+  },
+  {
+   "data": "2027-04-29",
+   "ora": "09:00",
+   "titolo": "Cappa: filtri antigrasso puliti",
+   "titolo_seo": "Filtri della cappa da cucina: ogni quanto lavarli e cambiarli | Cooprimavera",
+   "descrizione": "I filtri antigrasso della cappa si lavano circa ogni due mesi, quelli al carbone attivo si cambiano. Con i filtri sporchi c'è pericolo di incendio: le istruzioni di un manuale Faber.",
+   "pagina_sito": "/servizi/pulizie-uffici/",
+   "immagine": "https://www.cooprimavera.com/social/2027-04-29-cappa-filtri-antigrasso-puliti.jpg",
+   "file": "2027-04-29-cappa-filtri-antigrasso-puliti.jpg",
+   "alt": "Foto: una cucina bianca e luminosa con una cappa in acciaio inox sopra il piano cottura, accanto a pensili bianchi e a una finestra. Sulla foto «Consigli da professionisti» e, in basso a destra, il numero 86. Titolo: «Cappa: filtri antigrasso puliti». Quattro punti numerati: 1. Antigrasso: lavali ogni 2 mesi. 2. Anche in lavastoviglie. 3. Carbone attivo: si sostituisce. 4. Filtri sporchi: rischio incendio. In fondo «Cucina dell'ufficio? Ci pensiamo noi.» e il logo di Cooprimavera con cooprimavera.com e 06 63 46 70.",
+   "grafica": {
+    "tipo": "consiglio",
+    "tema": "Consigli da professionisti",
+    "numero": "86",
+    "titolo": "Cappa: filtri antigrasso puliti",
+    "righe": [
+     "Antigrasso: lavali ogni 2 mesi",
+     "Anche in lavastoviglie",
+     "Carbone attivo: si sostituisce",
+     "Filtri sporchi: rischio incendio"
+    ],
+    "chiusa": "Cucina dell'ufficio? Ci pensiamo noi.",
+    "foto": "assets/img/consigli/pexels-7168012-cappa-cucina.jpg",
+    "fuoco": "center 30%",
+    "fonte_foto": "Pexels, foto 7168012 di Curtis Adams (licenza Pexels)"
+   },
+   "fb": "Consigli da professionisti n. 86: la cappa della cucina lavora bene solo con i filtri puliti.\n\n1. I filtri antigrasso metallici trattengono il grasso dei fumi di cottura: si lavano almeno ogni due mesi circa di utilizzo, più spesso se si cucina molto.\n2. Si possono lavare in lavastoviglie, senza piegarli, e si rimontano solo quando sono asciutti.\n3. Nelle cappe che riciclano l'aria c'è anche il filtro al carbone attivo: non si lava e non si rigenera, si cambia circa ogni quattro mesi.\n4. Filtri non puliti o non cambiati nei tempi giusti sono un pericolo di incendio. E sotto la cappa niente flambé.\n\nI tempi sono quelli del manuale di una cappa Faber: per la tua vale il suo libretto.\n\nCucine e angoli ristoro dell'ufficio da tenere puliti? Ci pensiamo noi, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Telefono e WhatsApp 06 63 46 70 · cooprimavera.com/servizi/pulizie-uffici\n\nFonti: Faber, istruzioni d'uso della cappa (LI 991.0431.940).",
+   "ig": "Consigli da professionisti n. 86: la cappa della cucina lavora bene solo con i filtri puliti.\n\n1. I filtri antigrasso metallici trattengono il grasso dei fumi di cottura: si lavano almeno ogni due mesi circa di utilizzo, più spesso se si cucina molto.\n2. Si possono lavare in lavastoviglie, senza piegarli, e si rimontano solo quando sono asciutti.\n3. Nelle cappe che riciclano l'aria c'è anche il filtro al carbone attivo: non si lava e non si rigenera, si cambia circa ogni quattro mesi.\n4. Filtri non puliti o non cambiati nei tempi giusti sono un pericolo di incendio. E sotto la cappa niente flambé.\n\nI tempi sono quelli del manuale di una cappa Faber: per la tua vale il suo libretto.\n\nCucine e angoli ristoro dell'ufficio da tenere puliti? Telefono e WhatsApp 06 63 46 70, link in bio.\n\nFonti: Faber, istruzioni d'uso della cappa (LI 991.0431.940).\n\n#cappa #cucina #pulizie #ufficio #sicurezza #Cooprimavera #GenzanodiRoma #Ariccia #CastelliRomani",
+   "articolo": "La cappa trattiene grasso e odori della cottura, ma lo fa solo se i filtri sono in ordine. Come esempio prendiamo le istruzioni d'uso di una cappa **Faber**; per il tuo apparecchio vale il suo libretto.\n\n## I filtri antigrasso\n\nI filtri **metallici antigrasso** ci sono sia nelle cappe aspiranti sia in quelle filtranti: trattengono le particelle di grasso dei fumi e proteggono il motore. Secondo il manuale:\n\n- sono **lavabili in lavastoviglie**;\n- vanno lavati **almeno ogni due mesi circa** di utilizzo, o più spesso se la cappa lavora molto;\n- si lavano **senza piegarli** e si rimontano **asciutti**.\n\nIl produttore Elica, nella sua guida ai filtri grassi, consiglia detergenti non aggressivi e, in lavastoviglie, temperature basse e ciclo breve: il filtro può opacizzarsi, ma continua a filtrare.\n\n## Il filtro al carbone attivo\n\nNelle cappe in **versione filtrante**, che rimandano l'aria nella stanza, c'è anche il filtro antiodore al **carbone attivo**. Secondo il manuale Faber **non è lavabile né rigenerabile** e va **sostituito circa ogni quattro mesi**, più spesso con un uso intenso. Esistono anche filtri al carbone rigenerabili: per quelli vale il libretto.\n\n## Perché è una questione di sicurezza\n\nIl manuale chiede di pulire o sostituire i filtri nei tempi indicati per il **pericolo di incendio**, e di **non cuocere alla fiamma (flambé)** sotto la cappa.\n\n## Ci pensiamo noi\n\nLe [pulizie degli uffici](/servizi/pulizie-uffici/) di Cooprimavera comprendono cucine e aree break, a Roma e nei Castelli Romani, dalle sedi di Genzano di Roma e Ariccia. Sopralluogo e [preventivo gratuiti](/preventivo/): telefono e WhatsApp 06 63 46 70.\n\n### Fonti\n\n- Faber, [istruzioni d'uso della cappa, LI 991.0431.940](https://doc.faberspa.com/docs/pdf/LI_991.0431.940.pdf), «Informazioni sulla sicurezza» e «Uso - Manutenzione».\n- Elica, [How to: filtro grassi](https://www.elica.com/storage/Page/editorjs/1712850824_01-HOW-TO-GREASE-FILTER-IT.pdf).\n"
   }
  ]
 }
