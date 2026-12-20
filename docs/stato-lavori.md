@@ -72,6 +72,13 @@ Nota di consegna: serve a riprendere il lavoro da una sessione nuova.
   Alessandro ha approvato gli otto testi e chiesto due foto nuove: per il n. 65 un vero
   differenziale con il tasto T (Pixabay 1167327), per il n. 71 un frigorifero aperto con
   i ripiani (Pexels 38853682). Sul ramo `ccr-5cc69fca-exdeos`, senza PR.
+- **Marzo e aprile 2027 (preparati il 20/12/2026)**: n. 72-86 più due post di servizio
+  e un augurio, lunedì e giovedì alle 9. Consigli: primo taglio del prato, ortensie,
+  erbacce tra le piastrelle, rinvaso e altri giardinaggi di primavera (RHS), facciate
+  (scheda tecnica Boero), zanzara tigre e zecche (ISS EpiCentro), filtri del
+  condizionatore (manuale Daikin), fotovoltaico (manuale LONGi), filtri della cappa
+  (istruzioni Faber ed Elica). Servizio: pulizie prima di Pasqua (25/3) e aree verdi
+  per l'estate (22/4); 29/3 auguri di Pasquetta. Foto Pexels con licenza verificata.
 - Sostituisce la rubrica «Il consiglio del martedì» (PR #40, chiusa).
 
 ## Cornice di microtesto e testo alternativo (dal 21/10/2026)
