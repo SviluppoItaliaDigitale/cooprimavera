@@ -85,6 +85,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           BASE: ${{ github.event.repository.default_branch }}
           HA_CLAUDE_CREDITI_API_KEY: ${{ secrets.CLAUDE_CREDITI_API_KEY != '' }}
+          HA_CHATGPT_ACCESSO: ${{ secrets.CHATGPT_ACCESSO != '' }}
         run: |
           bash scripts/imposta-identita-git.sh
           python3 scripts/lavoratore-ai.py riserva

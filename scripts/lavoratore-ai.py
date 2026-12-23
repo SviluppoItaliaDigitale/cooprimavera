@@ -1020,6 +1020,51 @@ def applica_lavoro(sha, valori):
     return "", toccati, annullati
 
 
+NON_TRASFERIBILE = "Richiesta non trasferibile"   # chi riceverebbe il lavoro verificherebbe le proprie segnalazioni
+
+
+def crediti_finiti(dest, tentativi):
+    """Serve anche il codice d'uscita dedicato: la sola frase «credit balance…» può comparire in un testo letto dall'AI."""
+    return (dest["motore"] == "agentsdk" and bool(tentativi) and tentativi[-1].get("pagamento") is True
+            and tentativi[-1].get("codice") == CODICE_CREDITI)
+
+
+def passa_a_chatgpt(repo, voce):
+    """Ordine delle riserve (Alessandro, 22/12/2026: «chatgpt ultima risorsa»): Claude, poi Claude automatico, poi, con
+    i crediti API finiti, ChatGPT automatico. Cambia il destinatario della stessa richiesta sul ramo principale e
+    riavvia il workflow (un push con il token di Actions non avvia nulla). Se non riesce, tutto resta com'era."""
+    base = os.environ.get("BASE") or "main"
+    ramo = git("rev-parse", "--abbrev-ref", "HEAD")
+    try:
+        for _ in (1, 2):
+            git("fetch", "-q", remoto(repo), base)
+            git("checkout", "-q", "--detach", "FETCH_HEAD")
+            testo = pathlib.Path(BACHECA).read_text(encoding="utf-8")
+            aperta = next((v for v in voci_richieste(testo) if v["data"] == voce["data"]
+                           and v["titolo"] == voce["titolo"] and not PRESA.search(v["testa"])), None)
+            if (not aperta or destinatario(aperta["a"]) is not DESTINATARI["claude automatico"]
+                    or NON_TRASFERIBILE in aperta["blocco"]):
+                return False
+            nuova = aperta["testa"].replace(f" a {aperta['a']} — ", " a ChatGPT automatico — ", 1)
+            pathlib.Path(BACHECA).write_text(testo.replace(aperta["testa"], nuova, 1), encoding="utf-8")
+            git("add", BACHECA)
+            git("commit", "-q", "-m", "Bacheca: richiesta passata alla riserva successiva")
+            if esegui(["git", "push", "-q", remoto(repo), f"HEAD:refs/heads/{base}"], check=False).returncode == 0:
+                break
+        else:
+            return False
+        try:
+            gh("POST", f"repos/{repo}/actions/workflows/lavoratore-ai.yml/dispatches", {"ref": base})
+        except RuntimeError as e:
+            print(f"::warning::Richiesta passata, ma l'avvio non è riuscito: parte al giro programmato ({e}).")
+        return True
+    except (RuntimeError, OSError, subprocess.CalledProcessError) as e:
+        print(f"::warning::Passaggio alla riserva successiva non riuscito: {e}")
+        return False
+    finally:
+        esegui(["git", "checkout", "-q", "-f", ramo], check=False)
+
+
 def cmd_consegna(a):
     stato = carica_stato()
     if not stato:
@@ -1081,12 +1126,16 @@ def cmd_consegna(a):
         git("commit", "-q", "-m", f"Bacheca: PR #{numero}, esito del lavoro" if numero else "Bacheca: esito del lavoro")
     pubblica_ramo(repo, ramo)
     if da_rifare:
+        passata = crediti_finiti(dest, esito["tentativi"]) and passa_a_chatgpt(repo, stato["voce"])
         tolto = libera_ramo(repo, ramo, numero, (
             f"Tentativo sulla richiesta del {stato['voce']['data']} della bacheca non riuscito: nessun file toccato. "
             "Il ramo si toglie e la richiesta riparte da sola al giro successivo."))
         resoconto(f"Consegna: {frase}. Nessun file toccato: " + (
             "ramo tolto, la richiesta riparte da sola al giro dopo (bacheca aggiornata su main, giro del mattino o avvio "
             "a mano del workflow)." if tolto else "il ramo resta, lo toglie il giro dopo prima di riprovare."))
+        if passata:
+            resoconto("Crediti API finiti: la richiesta è passata a ChatGPT automatico, l'ultima riserva.")
+            return 0
         print(f"::error::Lavoro non riuscito ({motivo}) senza file toccati: la richiesta riparte al giro dopo.")
         return 1
     if numero:   # testo pubblico: senza nomi di strumenti né di modelli
@@ -1257,16 +1306,19 @@ def riserva_gia_scritta(repo, testo, titolo):
     """Vero se la richiesta di oggi c'è già: nella bacheca del ramo principale o come ramo di lavoro."""
     if any(v["titolo"] == titolo for v in voci_richieste(testo)):
         return True
-    return bool(gia_al_lavoro(repo, prefisso_ramo(DESTINATARI["claude automatico"], {"titolo": titolo})))
+    return any(gia_al_lavoro(repo, prefisso_ramo(DESTINATARI[d], {"titolo": titolo}))
+               for d in ("claude automatico", "chatgpt automatico"))
 
 
 def cmd_riserva(a):
     """Scrive sul ramo principale, al massimo una volta al giorno, la richiesta delle routine di oggi per Claude
-    automatico. Senza la chiave dei crediti non fa nulla; senza --ferme decide da sé con il segnale della rassegna.
+    automatico (senza la chiave dei crediti, per ChatGPT automatico). Senza chiavi non fa nulla; senza --ferme decide da sé con il segnale della rassegna.
     Un push fatto con il token di GitHub Actions non fa partire altri workflow: chi chiama avvia poi «trova» (nello
     stesso giro programmato) o il workflow delle richieste (la riserva automatica, con workflow_dispatch)."""
     repo = os.environ["GITHUB_REPOSITORY"]
     dest = DESTINATARI["claude automatico"]
+    if not chiave_presente(dest):   # senza crediti API resta l'ultima riserva
+        dest = DESTINATARI["chatgpt automatico"]
     if not chiave_presente(dest):
         uscita(richiesta="niente")
         resoconto(f"Riserva: manca {dest['segreto']}, nessuna richiesta per {dest['nome']}.")
