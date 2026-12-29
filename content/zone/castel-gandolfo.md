@@ -1,6 +1,6 @@
 ---
 title: "Castel Gandolfo"
-titolo_seo: "Impresa di pulizie a Castel Gandolfo: ville e ristoranti | Cooprimavera"
+titolo_seo: "Impresa di pulizie a Castel Gandolfo | Cooprimavera"
 description: "Pulizie, giardinaggio, disinfestazioni e portierato a Castel Gandolfo e sul lago Albano: ville, ristoranti e condomìni. Cooprimavera."
 sottotitolo: "Ville, residenze, ristoranti e condomìni sul lago Albano, a dieci minuti dalla nostra sede."
 distanza: "a circa dieci minuti da Castel Gandolfo"

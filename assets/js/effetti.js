@@ -32,7 +32,7 @@
     if (!box) return;
     if (!html.classList.contains("ef-loader-on")) { box.remove(); return; }
     var num = box.querySelector(".ef-loader-perc span");
-    var inizio = performance.now(), durata = 1400, chiuso = false;
+    var inizio = performance.now(), durata = 450, chiuso = false;
     function chiudi() {
       if (chiuso) return; chiuso = true;
       if (num) num.textContent = "100";
@@ -50,7 +50,7 @@
     })(inizio);
     box.addEventListener("click", chiudi);
     document.addEventListener("keydown", chiudi, { once: true });
-    setTimeout(chiudi, 2500); /* rete di sicurezza: mai bloccati */
+    setTimeout(chiudi, 1100); /* rete di sicurezza: mai bloccati */
   }
 
   /* ================= 3. PARALLASSE ================= */

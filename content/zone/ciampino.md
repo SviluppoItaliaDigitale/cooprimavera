@@ -1,6 +1,6 @@
 ---
 title: "Ciampino"
-titolo_seo: "Impresa di pulizie a Ciampino: uffici, aziende, condomini | Cooprimavera"
+titolo_seo: "Impresa di pulizie a Ciampino | Cooprimavera"
 description: "Pulizie, sanificazioni, disinfestazioni, giardinaggio e portierato a Ciampino: uffici, aziende di logistica, condomìni e scuole. Cooprimavera, Castelli Romani."
 sottotitolo: "Aziende, logistica, uffici e condomìni alle porte di Roma, con interventi programmati anche in orario serale e notturno."
 distanza: "a circa venti minuti da Ciampino"

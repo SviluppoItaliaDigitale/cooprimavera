@@ -3,7 +3,7 @@ title: "Moquette per eventi"
 description: "Moquette su misura per eventi, spettacoli, sfilate e matrimoni a Roma e Castelli Romani: liscia, velluto, glitter e da esterno. Taglio e posa inclusi."
 immagine: "img/moquette-velluto.jpg"
 weight: 67
-titolo_seo: "Moquette per eventi su misura a Roma e Castelli Romani | Cooprimavera"
+titolo_seo: "Moquette su misura per eventi a Roma | Cooprimavera"
 alt_immagine: "Moquette in velluto posata per un evento"
 tipo_servizio: "Moquette per eventi"
 faq:

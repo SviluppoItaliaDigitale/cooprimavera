@@ -1,7 +1,7 @@
 ---
 title: "Amministratori di condominio"
-titolo_seo: "Servizi per amministratori di condominio a Roma e Castelli Romani | Cooprimavera"
-description: "Pulizie delle parti comuni, giardino, disinfestazioni e portierato in un solo contratto: piano scritto, calendario degli interventi, canone fisso e un referente diretto."
+titolo_seo: "Servizi per amministratori di condominio | Cooprimavera"
+description: "Per il condominio riuniamo pulizie, cura del verde, disinfestazione e portierato in un unico contratto con un calendario degli interventi."
 sottotitolo: "Scale, giardino, disinfestazioni e portineria in un solo contratto, con un referente che risponde all'amministratore."
 immagine: "img/posizione-pulizie.jpg"
 alt_immagine: "Pulizia delle parti comuni di un condominio nei Castelli Romani"

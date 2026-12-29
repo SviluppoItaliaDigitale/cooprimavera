@@ -1,6 +1,6 @@
 ---
 title: "Lanuvio"
-titolo_seo: "Impresa di pulizie a Lanuvio: cantine, condomini, verde | Cooprimavera"
+titolo_seo: "Impresa di pulizie a Lanuvio | Cooprimavera"
 description: "Pulizie e sanificazioni HACCP per cantine e aziende agricole, condomìni, giardinaggio e disinfestazioni a Lanuvio e Campoleone. Cooprimavera, Castelli Romani."
 sottotitolo: "Il paese del vino dei Colli Lanuvini, tra il centro storico e le località di campagna verso Aprilia."
 distanza: "a circa un quarto d'ora da Lanuvio"

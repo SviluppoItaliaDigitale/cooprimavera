@@ -1,6 +1,6 @@
 ---
 title: "Marino"
-titolo_seo: "Impresa di pulizie a Marino: uffici, condomini, verde | Cooprimavera"
+titolo_seo: "Impresa di pulizie a Marino | Cooprimavera"
 description: "Pulizie, sanificazioni, disinfestazioni, giardinaggio e portierato a Marino, Santa Maria delle Mole, Frattocchie e Cava dei Selci. Cooprimavera, Castelli."
 sottotitolo: "Dal centro storico alle frazioni lungo l'Appia: condomìni, aziende, scuole e attività commerciali."
 distanza: "a circa un quarto d'ora da Marino e dalle sue frazioni"

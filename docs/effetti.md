@@ -25,7 +25,7 @@ Se gli effetti si spengono, le pagine tornano esattamente come prima.
 | Nome | Che cosa fa | Dove agisce |
 |---|---|---|
 | `3d` | Il logo originale in 3D: il fiore (l'immagine vera del logo) prende spessore e ruota seguendo il mouse o il dito, l'ape gli vola davanti e ondeggia; con lo scroll l'ape vola via e il fiore gira e si allontana. Fiore e ape sono ritagliati dallo stesso file del logo (`assets/img/logo3d-fiore.png`, `assets/img/logo3d-ape.png`): ricomposti danno l'originale | elemento `[data-ef-3d]` (in home, nell'eroe al posto del logo che galleggia; sul telefono sotto i testi, intero) |
-| `loader` | Schermata d'ingresso chiara con il logo (l'ape nera va sempre su fondo chiaro) e la percentuale; solo alla prima pagina della visita, si salta con un tocco, mai più di 2,5 s | pagina che lo accende |
+| `loader` | Logo e percentuale alla prima visita, solo da 992 px con puntatore preciso, passaggio del mouse e movimento consentito. Dura 0,45 s e si può saltare con un clic o un tasto. | pagina che lo accende |
 | `parallasse` | Livelli che scorrono a velocità diverse | elementi `[data-ef-parallasse="0.1"]` (numero = intensità, negativo = verso opposto) |
 | `suoni` | Suoni leggeri sintetizzati (nessun file): tic al passaggio sui pulsanti, «pop» di bolla al clic, soffio a ogni nuova sezione e al cambio di pagina. **Spenti finché il visitatore non li accende** con il pulsante in basso a sinistra; la scelta resta per le visite successive. Solo con il mouse | tutto il sito |
 | `transizioni` | Dissolvenza morbida fra una pagina e l'altra (View Transitions; i browser che non le hanno cambiano pagina come sempre) | tutto il sito |

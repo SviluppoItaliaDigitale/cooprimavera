@@ -1,6 +1,6 @@
 ---
 title: "Grottaferrata"
-titolo_seo: "Impresa di pulizie a Grottaferrata: condomini, uffici, giardini | Cooprimavera"
+titolo_seo: "Impresa di pulizie a Grottaferrata | Cooprimavera"
 description: "Pulizie di condomìni e uffici, giardinaggio, sanificazioni e disinfestazioni a Grottaferrata, Squarciarelli e Valle Marciana. Cooprimavera, Castelli Romani."
 sottotitolo: "Il paese dell'abbazia di San Nilo, tra la via Anagnina e i colli tuscolani: quartieri residenziali, uffici e attività commerciali."
 distanza: "a circa venti minuti da Grottaferrata"

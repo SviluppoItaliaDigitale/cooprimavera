@@ -1,6 +1,6 @@
 ---
 title: "Per chi lavoriamo"
-titolo_seo: "Per chi lavoriamo: condomini, aziende, enti e scuole | Cooprimavera"
+titolo_seo: "Servizi per condomìni, aziende, enti e scuole | Cooprimavera"
 description: "Amministratori di condominio, aziende e uffici, enti pubblici e scuole: che cosa ci chiedono e come lavoriamo per loro a Roma e nei Castelli Romani."
 sottotitolo: "Gli stessi servizi, chiesti in tre modi diversi."
 testo_finale: "Lavoriamo anche per [palestre e centri sportivi](/servizi/pulizie-professionali/#pulizia-palestre), [aziende alimentari](/servizi/pulizie-professionali/#pulizia-aziende-alimentari), [strutture sanitarie e convitti](/servizi/pulizie-professionali/#strutture-sanitarie-convitti-caserme-e-beni-storici), [agenzie immobiliari e aste giudiziarie](/servizi/valorizzazione-immobili/), per chi organizza [eventi](/servizi/allestimenti-eventi/) e per i privati. L'elenco completo è nella pagina dei [servizi](/servizi/)."

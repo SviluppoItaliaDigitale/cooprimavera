@@ -1,6 +1,6 @@
 ---
 title: "Sanificazioni"
-description: "Sanificazione professionale a Roma e Castelli Romani con disinfettanti certificati: uffici, palestre, scuole, cucine, studi medici. Prodotti professionali, anche Ecolabel."
+description: "Sanificazione professionale di uffici, palestre, scuole, cucine e studi medici a Roma e nei Castelli Romani con disinfettanti certificati."
 immagine: "img/sanificazioni.jpg"
 weight: 40
 titolo_seo: "Sanificazione ambienti a Roma e Castelli Romani | Cooprimavera"

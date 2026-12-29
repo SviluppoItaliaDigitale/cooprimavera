@@ -3,7 +3,7 @@ title: "Giardinaggio"
 description: "Giardinaggio a Roma e Castelli Romani: progettazione e manutenzione giardini, potature anche ad alto fusto, prato, siepi e irrigazione. Sopralluogo gratuito."
 immagine: "img/giardino-curato.jpg"
 weight: 20
-titolo_seo: "Giardinaggio e manutenzione del verde a Roma e Castelli Romani | Cooprimavera"
+titolo_seo: "Giardinaggio a Roma e nei Castelli Romani | Cooprimavera"
 alt_immagine: "Giardiniere Cooprimavera: manutenzione di un giardino con siepi curate nei Castelli Romani"
 tipo_servizio: "Giardinaggio e manutenzione del verde"
 offerte: ["Progettazione e realizzazione giardini", "Manutenzione ordinaria del verde", "Manutenzione straordinaria", "Potatura alberi ad alto fusto", "Potatura siepi", "Cura del prato", "Impianti di irrigazione"]

@@ -1,6 +1,6 @@
 ---
 title: "Allestimenti per eventi"
-description: "Allestimenti per eventi a Roma e Castelli Romani: palco modulare, sedie, moquette, service audio, luci e video, accoglienza in sala. Per feste, teatri, palazzetti."
+description: "Per gli eventi a Roma e nei Castelli Romani forniamo palco, sedie, moquette, impianti audio e video, luci e accoglienza in sala."
 immagine: "img/allestimenti-eventi.jpg"
 weight: 60
 titolo_seo: "Allestimenti per eventi a Roma e Castelli Romani | Cooprimavera"

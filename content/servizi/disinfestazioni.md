@@ -3,7 +3,7 @@ title: "Disinfestazioni"
 description: "Disinfestazioni e derattizzazione a Roma e Castelli Romani: blatte, cimici dei letti, zanzare, vespe, topi e ratti. Sopralluogo gratuito e prodotti certificati."
 immagine: "img/disinfestazioni.jpg"
 weight: 50
-titolo_seo: "Disinfestazioni e derattizzazione a Roma e Castelli Romani | Cooprimavera"
+titolo_seo: "Disinfestazione e derattizzazione a Roma | Cooprimavera"
 alt_immagine: "Operatore della disinfestazione durante un trattamento professionale"
 tipo_servizio: "Disinfestazione e derattizzazione"
 offerte: ["Disinfestazione insetti striscianti", "Disinfestazione insetti volanti e zanzare", "Derattizzazione", "Allontanamento volatili", "Pest control programmato"]

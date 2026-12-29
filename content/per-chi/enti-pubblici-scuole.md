@@ -1,6 +1,6 @@
 ---
 title: "Enti pubblici e scuole"
-titolo_seo: "Servizi per comuni, enti pubblici e scuole a Roma e Castelli Romani | Cooprimavera"
+titolo_seo: "Servizi per Comuni, enti pubblici e scuole | Cooprimavera"
 description: "Per comuni, enti e scuole: iscritti al MePA, gare e convenzioni, verde pubblico con idoneità legge 154/2016, decoro urbano, pulizie e sanificazioni."
 sottotitolo: "Pulizie, verde pubblico e decoro urbano, con gara, affidamento o convenzione."
 immagine: "img/decoro-urbano.jpg"

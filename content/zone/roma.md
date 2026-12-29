@@ -1,6 +1,6 @@
 ---
 title: "Roma"
-titolo_seo: "Impresa di pulizie a Roma: uffici, condomini, sanificazioni | Cooprimavera"
+titolo_seo: "Impresa di pulizie a Roma | Cooprimavera"
 description: "Impresa di pulizie e multiservizi a Roma: pulizie uffici e condomini, sanificazioni, disinfestazioni, giardinaggio, portierato ed eventi. Preventivo gratuito."
 sottotitolo: "Contratti continuativi e interventi straordinari per aziende, condomìni ed enti della Capitale, in particolare nei quadranti sud ed est."
 distanza: "a mezz'ora dai quadranti sud ed est della città"

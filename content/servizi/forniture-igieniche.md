@@ -3,7 +3,7 @@ title: "Forniture igieniche per i bagni"
 description: "Fornitura di carta mani, carta igienica e sapone in formati professionali per dispenser: rifornimento continuo dei bagni di uffici, aziende ed enti."
 immagine: "img/dispenser-bagno.jpg"
 weight: 68
-titolo_seo: "Forniture igieniche per bagni: carta e sapone per dispenser | Cooprimavera"
+titolo_seo: "Carta e sapone per i servizi igienici | Cooprimavera"
 alt_immagine: "Dispenser professionale di sapone e carta in un bagno aziendale"
 tipo_servizio: "Forniture igieniche"
 faq:
