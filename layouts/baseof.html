@@ -9,7 +9,7 @@
   {{- if in $ef "loader" }}
   <div id="ef-loader" aria-hidden="true">
     <div class="ef-loader-cuore">
-      {{ with resources.Get "img/fiore.png" }}{{ with .Resize "208x webp q85" }}<img src="{{ .RelPermalink }}" width="104" height="104" alt="">{{ end }}{{ end }}
+      {{ with resources.Get "img/fiore.png" }}{{ with .Resize "208x webp q85" }}<img src="{{ .RelPermalink }}" width="104" height="104" loading="lazy" alt="">{{ end }}{{ end }}
       <p class="ef-loader-perc"><span>0</span><small>%</small></p>
       <p class="ef-loader-frase">Stiamo arieggiando le stanze…</p>
       <p class="ef-loader-salta">Tocca per entrare</p>

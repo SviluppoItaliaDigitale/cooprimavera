@@ -1,6 +1,6 @@
 ---
 title: "Ariccia"
-titolo_seo: "Impresa di pulizie ad Ariccia: uffici, condomini, giardini | Cooprimavera"
+titolo_seo: "Impresa di pulizie ad Ariccia | Cooprimavera"
 description: "Cooprimavera, impresa di pulizie e multiservizi con sede ad Ariccia: pulizie uffici e condomini, sanificazioni, disinfestazioni, giardinaggio ed eventi."
 sottotitolo: "La nostra casa: ufficio e magazzino in via Giuseppe Lugli, squadre pronte a intervenire in giornata."
 distanza: "a pochi minuti da qualsiasi punto del comune"

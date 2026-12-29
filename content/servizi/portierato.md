@@ -4,7 +4,7 @@ description: "Portierato e reception a Roma e Castelli Romani: controllo accessi
 immagine: "img/portierato.jpg"
 ritaglio_ancora: "Top"
 weight: 30
-titolo_seo: "Servizi di portierato e reception a Roma e Castelli Romani | Cooprimavera"
+titolo_seo: "Portierato e reception a Roma e ai Castelli | Cooprimavera"
 alt_immagine: "Addetto al portierato e alla reception in un condominio"
 tipo_servizio: "Portierato e reception"
 offerte: ["Portierato e reception", "Controllo accessi", "Videosorveglianza e monitoraggio", "Gestione centralino", "Piccole manutenzioni", "Gestione chiavi e badge", "Servizio diurno e notturno", "Rondismo e controllo perimetrale"]

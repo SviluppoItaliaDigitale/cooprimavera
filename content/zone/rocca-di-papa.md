@@ -1,6 +1,6 @@
 ---
 title: "Rocca di Papa"
-titolo_seo: "Impresa di pulizie a Rocca di Papa: condomini, uffici, verde | Cooprimavera"
+titolo_seo: "Impresa di pulizie a Rocca di Papa | Cooprimavera"
 description: "Pulizie, giardinaggio, disinfestazioni e sanificazioni a Rocca di Papa, Campi d'Annibale e Pratoni del Vivaro. Cooprimavera, cooperativa dei Castelli."
 sottotitolo: "Il paese sotto Monte Cavo, con le frazioni dei Campi d'Annibale e dei Pratoni del Vivaro: case, condomìni e giardini in pendenza."
 distanza: "a circa un quarto d'ora da Rocca di Papa"

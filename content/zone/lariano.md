@@ -1,6 +1,6 @@
 ---
 title: "Lariano"
-titolo_seo: "Impresa di pulizie a Lariano: forni, condomini, giardini | Cooprimavera"
+titolo_seo: "Impresa di pulizie a Lariano | Cooprimavera"
 description: "Pulizie HACCP per forni e attività alimentari, pulizie di condomìni e uffici, giardinaggio e disinfestazioni a Lariano e Colle Cagioli. Cooprimavera."
 sottotitolo: "Il paese ai piedi dell'Artemisio, tra i castagneti e i forni a legna del pane di Lariano."
 distanza: "a circa mezz'ora da Lariano"

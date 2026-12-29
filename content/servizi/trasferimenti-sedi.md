@@ -1,7 +1,7 @@
 ---
 title: "Trasferimenti, consegne e rifornimenti per le aziende"
-titolo_seo: "Trasferimenti fra sedi, consegna di cancelleria e consumabili a Roma e Castelli Romani | Cooprimavera"
-description: "Spostiamo archivi, mobili e attrezzature fra le filiali della stessa azienda, consegniamo cancelleria e carta A4 e teniamo riforniti i consumabili, a Roma e nei Castelli Romani."
+titolo_seo: "Trasferimenti tra sedi e forniture per uffici | Cooprimavera"
+description: "Spostiamo mobili, archivi e attrezzature tra sedi aziendali. Riforniamo gli uffici di carta e cancelleria a Roma e nei Castelli Romani."
 weight: 37
 immagine: "img/trasferimenti-sedi.jpg"
 alt_immagine: "Scatoloni con l'etichetta «fragile» impilati nel vano di carico di un furgone, con la bolla di carico appoggiata sopra"

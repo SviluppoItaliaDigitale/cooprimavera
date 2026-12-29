@@ -90,9 +90,10 @@ Redirect 301 /assunzioni.html https://www.cooprimavera.com/lavora-con-noi/
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
   Header always set Strict-Transport-Security "max-age=31536000"
-  # Limiti che non toccano gli script della pagina: il sito non si incornicia
-  # altrove, i moduli inviano solo al sito, niente <base> né plugin.
-  Header always set Content-Security-Policy "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'"
+  # Le impronte riguardano il codice generato con hugo --minify.
+  # Prima di pubblicare eseguire python3 scripts/verifica-csp.py public
+  # e seguire docs/politica-sicurezza.md se cambia uno script.
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self' 'sha256-/ERK8NJfWUaR3pSXov+eGQJMFFGd6qPX1P8vVYgvLeQ=' 'sha256-KepsBGfsvRx6o1msRbW7YZ5TokuXVjWrCIdsML+bmnU=' 'sha256-LuPYQs8d2ryRsCw8s2BdXsYUhwyvMDrXvjYvhoKW7lY=' 'sha256-gU8td4nJ3ovYneN6R87f7wf/RWwyU/rRgkbEibxMawU=' 'sha256-pN8c783syyqwCd5gG4G324L2MCkr/N/WriTUXQ51cEY='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
 </IfModule>
 
 # Compressione testo (entrambi i tipi MIME per il JavaScript)

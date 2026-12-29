@@ -1,6 +1,6 @@
 ---
 title: "Velletri"
-titolo_seo: "Impresa di pulizie a Velletri: uffici, condomini, sanificazioni | Cooprimavera"
+titolo_seo: "Impresa di pulizie a Velletri | Cooprimavera"
 description: "Pulizie, sanificazioni, disinfestazioni, giardinaggio e portierato a Velletri e Lariano. Cooprimavera, impresa multiservizi dei Castelli Romani."
 sottotitolo: "Il comune più grande dei Castelli Romani: uffici, enti, strutture sanitarie, condomìni e aziende agricole."
 distanza: "a circa venti minuti da Velletri"

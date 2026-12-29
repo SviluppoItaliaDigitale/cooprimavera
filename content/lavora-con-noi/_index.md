@@ -1,8 +1,8 @@
 ---
 title: "Lavora con noi"
-titolo_seo: "Lavora con noi: offerte di lavoro pulizie e giardinaggio | Cooprimavera"
+titolo_seo: "Lavoro nelle pulizie e nel giardinaggio | Cooprimavera"
 date: 2026-07-13
-description: "Offerte di lavoro Cooprimavera ad Ariccia: addetti alle pulizie e giardinieri per gli appalti di Roma e Castelli Romani. Contratto con passaggio a."
+description: "Cerchiamo addetti alle pulizie e giardinieri per i servizi a Roma e nei Castelli Romani. Consulta le offerte di lavoro e invia la tua candidatura."
 layout: "lavora"
 posizioni:
   - titolo: "Addetta/o alle pulizie"

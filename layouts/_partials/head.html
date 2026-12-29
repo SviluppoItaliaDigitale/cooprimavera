@@ -6,7 +6,7 @@
 {{- $suffisso := site.Params.titolo_suffisso | default site.Title }}
 {{- $titolo := .Title }}
 {{- if .IsHome }}
-  {{- $titolo = "Impresa di pulizie e multiservizi a Roma e Castelli Romani | Cooprimavera" }}
+  {{- $titolo = "Pulizie e servizi a Roma e nei Castelli Romani | Cooprimavera" }}
 {{- else if .Params.titolo_seo }}
   {{- $titolo = .Params.titolo_seo }}
 {{- else }}
@@ -48,12 +48,12 @@
 {{- end }}
 {{- if in $ef "loader" }}
 <script>
-  /* Loader solo alla prima pagina della visita e mai con «riduci movimento» */
+  /* Schermata iniziale solo su schermi ampi con puntatore preciso. */
   (function () {
-    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (!window.matchMedia || !window.matchMedia("(min-width: 992px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)").matches) return;
     try { if (sessionStorage.getItem("ef-visto")) return; sessionStorage.setItem("ef-visto", "1"); } catch (e) { return; }
     document.documentElement.classList.add("ef-loader-on");
-    setTimeout(function () { document.documentElement.classList.remove("ef-loader-on"); }, 3000); /* rete di sicurezza */
+    setTimeout(function () { document.documentElement.classList.remove("ef-loader-on"); }, 1200); /* rete di sicurezza */
   })();
 </script>
 {{- end }}

@@ -1,6 +1,6 @@
 ---
 title: "Monte Porzio Catone"
-titolo_seo: "Impresa di pulizie a Monte Porzio Catone: cantine, ville | Cooprimavera"
+titolo_seo: "Impresa di pulizie a Monte Porzio Catone | Cooprimavera"
 description: "Pulizie, sanificazioni HACCP per cantine, giardinaggio, disinfestazioni e allestimenti per eventi a Monte Porzio Catone. Cooprimavera, Castelli Romani."
 sottotitolo: "Tra vigne del Frascati DOCG, ville tuscolane e l'Osservatorio astronomico: cantine, case con giardino e sale per eventi."
 distanza: "a poco più di mezz'ora da Monte Porzio Catone"

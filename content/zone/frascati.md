@@ -1,6 +1,6 @@
 ---
 title: "Frascati"
-titolo_seo: "Impresa di pulizie a Frascati: uffici, condomini, sanificazioni | Cooprimavera"
+titolo_seo: "Impresa di pulizie a Frascati | Cooprimavera"
 description: "Pulizie, sanificazioni, disinfestazioni, giardinaggio e portierato a Frascati, Grottaferrata e Monte Porzio. Cooprimavera, impresa multiservizi dei Castelli."
 sottotitolo: "Uffici, centri di ricerca, ristoranti, condomìni e ville storiche dei Colli Tuscolani."
 distanza: "a circa venticinque minuti da Frascati"

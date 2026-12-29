@@ -1,7 +1,7 @@
 ---
 title: "Piccole manutenzioni"
 titolo_seo: "Piccole manutenzioni a Roma e Castelli Romani | Cooprimavera"
-description: "Piccoli lavori di manutenzione a Roma e Castelli Romani: ripristino di intonaci, tinteggiature, piastrelle, recinzioni e vialetti. Per condomini, uffici, case in vendita e privati."
+description: "Piccole manutenzioni a Roma e nei Castelli Romani. Ripariamo intonaci, piastrelle, recinzioni e vialetti e ci occupiamo delle tinteggiature."
 weight: 35
 immagine: "img/piccole-manutenzioni.jpg"
 alt_immagine: "Operaio con casco e mascherina rasa una parete con la spatola"

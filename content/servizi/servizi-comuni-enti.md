@@ -1,7 +1,7 @@
 ---
 title: "Servizi per comuni ed enti"
-titolo_seo: "Decoro urbano e servizi per comuni ai Castelli Romani | Cooprimavera"
-description: "Per comuni ed enti a Roma e Castelli Romani: spazzamento e diserbo di strade e piazze, cura di parchi e spartitraffico, fontane e bagni pubblici, mercati e fiere."
+titolo_seo: "Decoro urbano e servizi per i Comuni | Cooprimavera"
+description: "Curiamo strade, piazze, parchi, spartitraffico, fontane e bagni pubblici per i Comuni e gli enti di Roma e dei Castelli Romani."
 immagine: "img/decoro-urbano.jpg"
 alt_immagine: "Operatore pulisce dalle foglie un marciapiede in città con il soffiatore"
 weight: 36
