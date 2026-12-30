@@ -184,6 +184,11 @@ async function soloCornice(b, file, uscita) {
           return (await window.annoCornice((await window.corniceCooprimavera(t.toDataURL('image/png'), { anno: a })).dati, [2026, 2027, 2028])).punti; }, [fondo, a]);
         if ([2026, 2027, 2028][punti.indexOf(Math.max(...punti))] !== a) throw new Error(`il controllo dell'anno non riconosce il ${a} su ${fondo}: ${punti}`);
       }
+      // poi su due grafiche note: se non tornano, questa macchina disegna i caratteri in un altro modo e il confronto non vale
+      for (const [f, a] of [['2026-12-24-buon-natale.jpg', 2026], ['2027-12-31-grazie-e-buon-2028.jpg', 2027]]) {
+        const { punti } = await pg.evaluate(s => window.annoCornice(s, [2026, 2027]), 'data:image/jpeg;base64,' + fs.readFileSync(path.join(R, 'static/social', f)).toString('base64'));
+        if ([2026, 2027][+(punti[1] > punti[0])] !== a) throw new Error('questa macchina disegna i caratteri in un altro modo: l\'anno si legge dal segno del file (scripts/controlla-cornice.py)');
+      }
       const chi = JSON.parse(fs.readFileSync(path.join(R, 'social/calendario.json'), 'utf8')).post
         .filter(p => arg.length > 1 ? arg.slice(1).some(x => x === p.data || path.basename(x) === p.file) : p.data >= '2026-10-22'), male = [];
       for (const p of chi) {

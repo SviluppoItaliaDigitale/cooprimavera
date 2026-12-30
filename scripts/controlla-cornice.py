@@ -6,6 +6,8 @@ ci rubano la grafica»). Per ogni post di social/calendario.json dal 22/10/2026 
   - il segno che social/grafiche/cornice.js scrive nel file (commento JPEG prima dei dati dell'immagine) nella
     grafica (static/social/<file>), nella miniatura (static/social/mini/<file>) e, se il post ha un video, nella
     copertina del video (static/social/video/<nome>.jpg);
+  - l'anno scritto nella cornice (dal 30/12/2026), uguale a quello della data del post: sta nel segno del file, oppure,
+    per le grafiche più vecchie, in social/grafiche/anno-letto-dai-pixel.json;
   - il campo "alt" (testo alternativo dell'immagine): presente, non più di 1000 caratteri (limite di Instagram),
     che non comincia con «Immagine» (il lettore di schermo lo dice già) e che non nomina strumenti.
 
@@ -62,6 +64,19 @@ def ha_segno(dati: bytes, s: bytes) -> bool:
     return False
 
 
+def anno_segno(dati: bytes, s: bytes) -> int | None:
+    """L'anno accanto al segno («… - anno 2027»), o None nelle grafiche fatte prima che ci fosse."""
+    m = re.search(re.escape(s) + rb" - anno (\d{4})", dati[:4096])
+    return int(m.group(1)) if m else None
+
+
+def problemi_anno(letto: int | None, prima: int | None, atteso: int) -> str | None:
+    if letto is None and prima is None:
+        return "non dice l'anno della cornice"
+    a = letto if letto is not None else prima
+    return None if a == atteso else f"ha l'anno {a} nella cornice, il post esce nel {atteso}"
+
+
 def problemi_alt(alt) -> list[str]:
     if not isinstance(alt, str) or not alt.strip():
         return ["manca il testo alternativo (campo \"alt\")"]
@@ -78,6 +93,7 @@ def problemi_alt(alt) -> list[str]:
 def controlla(solo_segno: bool) -> int:
     s = segno()
     post = json.loads((RADICE / "social/calendario.json").read_text(encoding="utf-8"))["post"]
+    vecchie = json.loads((RADICE / "social/grafiche/anno-letto-dai-pixel.json").read_text(encoding="utf-8"))["verificate"]
     errori, file_visti, post_visti = [], 0, 0
     for p in post:
         if p["data"] < DAL:
@@ -97,6 +113,11 @@ def controlla(solo_segno: bool) -> int:
                 errori.append(f"{p['data']}: manca {f.relative_to(RADICE)}")
             elif not ha_segno(f.read_bytes(), s):
                 errori.append(f"{p['data']}: {f.relative_to(RADICE)} non ha la cornice (rifalla con {come})")
+        for f, come in da_vedere[:2]:
+            if f.exists():
+                x = problemi_anno(anno_segno(f.read_bytes(), s), vecchie.get(p["file"]), int(p["data"][:4]))
+                if x:
+                    errori.append(f"{p['data']}: {f.relative_to(RADICE)} {x} (rifalla con {come})")
         if not solo_segno:
             errori += [f"{p['data']}: {x}" for x in problemi_alt(p.get("alt"))]
     cosa = "segno della cornice" if solo_segno else "segno della cornice e testo alternativo"
@@ -137,6 +158,10 @@ def prova() -> int:
         ("parola che contiene «ai»", "Mani che raccolgono foglie ai bordi del prato", 0),
     ]
     falliti += [f"alt: {n}" for n, t, attesi in alt if len(problemi_alt(t)) != attesi]
+    x = b"\xff\xd8" + app0 + com(s + b" - anno 2027") + sos
+    falliti += [n for n, ok in [("anno nel segno", ha_segno(x, s) and anno_segno(x, s) == 2027), ("segno senza anno", anno_segno(casi[0][1], s) is None),
+                                ("anno giusto", problemi_anno(2027, None, 2027) is None), ("anno sbagliato", bool(problemi_anno(2026, 2027, 2027))),
+                                ("anno letto prima", problemi_anno(None, 2026, 2026) is None), ("anno ignoto", bool(problemi_anno(None, None, 2027)))] if not ok]
     if falliti:
         print("Prova del controllo cornice: casi sbagliati:", "; ".join(falliti))
         return 1

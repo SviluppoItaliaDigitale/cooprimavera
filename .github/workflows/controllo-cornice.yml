@@ -26,26 +26,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-        with:
-          fetch-depth: 0
 
       - name: Anno delle grafiche, casi limite
         run: python3 scripts/anno_grafica.py --prova
-
-      # L'anno della cornice si legge dai pixel (30/12/2026: «Accertati che l'anno 2026 cambi in 2027»): sulle grafiche
-      # toccate dalla pull request, su tutte quando si lancia a mano o cambia il motore.
-      - name: Anno scritto nella cornice
-        env:
-          BASE: ${{ github.event.pull_request.base.sha }}
-        run: |
-          file=""
-          if [ -n "$BASE" ] && git diff --quiet "$BASE"...HEAD -- social/grafiche; then
-            file=$(git diff --name-only --diff-filter=AM "$BASE"...HEAD -- 'static/social/*.jpg' | grep -vE 'social/(mini|video)/' || true)
-            if [ -z "$file" ]; then echo "Nessuna grafica toccata."; exit 0; fi
-          fi
-          npm install --no-save --no-package-lock playwright@1.63.0
-          npx playwright install --with-deps chromium
-          node social/grafiche/genera.js --controlla-anno $file
 
       - name: Cornice e testo alternativo dei post
         run: python3 scripts/controlla-cornice.py

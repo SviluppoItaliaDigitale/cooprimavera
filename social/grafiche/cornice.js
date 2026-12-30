@@ -94,11 +94,11 @@
   };
 
   // Commento con MARCATORE subito dopo l'intestazione JFIF (prima dei dati dell'immagine).
-  const conSegno = (datiURL) => {
+  const conSegno = (datiURL, anno) => {
     const [testa, b64] = datiURL.split(','), bin = atob(b64), b = new Uint8Array(bin.length);
     for (let i = 0; i < bin.length; i++) b[i] = bin.charCodeAt(i);
     if (b[0] !== 0xFF || b[1] !== 0xD8) throw new Error('la cornice scrive il segno solo nei JPEG');
-    const testo = new TextEncoder().encode(MARCATORE);
+    const testo = new TextEncoder().encode(MARCATORE + (anno ? ` - anno ${anno}` : ''));
     const pos = (b[2] === 0xFF && b[3] === 0xE0) ? 4 + ((b[4] << 8) | b[5]) : 2;
     const seg = new Uint8Array(4 + testo.length);
     seg.set([0xFF, 0xFE, (testo.length + 2) >> 8, (testo.length + 2) & 255]); seg.set(testo, 4);
@@ -121,18 +121,19 @@
     const tela = document.createElement('canvas'); tela.width = W; tela.height = H;
     const ctx = tela.getContext('2d'); ctx.drawImage(im, 0, 0);
     const esito = { larghezza: W, altezza: H, cornice: incidiCornice(ctx, W, H, o) };
-    esito.dati = conSegno(tela.toDataURL('image/jpeg', o.qualita ?? 0.86));
+    esito.dati = conSegno(tela.toDataURL('image/jpeg', o.qualita ?? 0.86), o.anno || annoRoma());
     if (o.mini) {
       const m = document.createElement('canvas'); [m.width, m.height] = o.mini;
       const c = m.getContext('2d'); c.imageSmoothingEnabled = true; c.imageSmoothingQuality = 'high';
       c.drawImage(tela, 0, 0, m.width, m.height);
-      esito.mini = conSegno(m.toDataURL('image/jpeg', o.qualitaMini ?? 0.82));
+      esito.mini = conSegno(m.toDataURL('image/jpeg', o.qualitaMini ?? 0.82), o.anno || annoRoma());
     }
     return esito;
   };
 
   // annoCornice(sorgente, anni): quale di questi anni è scritto davvero nella cornice. Confronta i pixel dei quattro
-  // bordi con la maschera di ogni anno, solo dove le maschere sono diverse; restituisce i punteggi, più alto = più simile.
+  // bordi con la maschera di ogni anno, solo dove le maschere sono diverse; restituisce i punteggi, più alto = più simile. Vale solo dove
+  // i caratteri si disegnano come qui: chi lo usa prova prima su grafiche note (genera.js --controlla-anno).
   window.annoCornice = async (sorgente, anni) => {
     const im = await immagine(sorgente), W = im.naturalWidth, H = im.naturalHeight; await caratterePronto(corpoPer(W));
     const t = document.createElement('canvas'); t.width = W; t.height = H; const c = t.getContext('2d'); c.drawImage(im, 0, 0);

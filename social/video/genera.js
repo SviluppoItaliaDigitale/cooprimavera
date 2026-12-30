@@ -190,7 +190,7 @@ ${c.scene.map((s, i) => scena(s, i, c).replace('class="sc', `data-d="${s.durataV
   const bordi = await pg.evaluate(() => window.bordiOccupati());
   if (bordi.length) throw new Error(`${nome}: nella copertina la cornice toccherebbe ${bordi.map(x => `${x.nome} (${x.lati.join(', ')})`).join('; ')}`);
   const cop = await pg.screenshot({ type: 'jpeg', quality: 88 });
-  const segnata = await pg.evaluate(s => window.segnoCornice(s), 'data:image/jpeg;base64,' + cop.toString('base64'));
+  const segnata = await pg.evaluate(([s, a]) => window.segnoCornice(s, a), ['data:image/jpeg;base64,' + cop.toString('base64'), annoVideo(nome)]);
   fs.writeFileSync(path.join(out, nome + '.jpg'), Buffer.from(segnata.slice(segnata.indexOf(',') + 1), 'base64'));
   await pg.close();
   // Audio: musica sotto, che si abbassa quando parla la voce; senza nessuno dei due, traccia muta.
