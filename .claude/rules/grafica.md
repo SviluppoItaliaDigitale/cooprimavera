@@ -27,6 +27,7 @@ Sfondo crema/avorio con terracotta, gradienti viola-indaco-blu, dark mode al neo
 
 ## Nome dell'ente e cornice di microtesto (dal 21/10/2026)
 Ogni grafica, slide o documento grafico porta il nome dell'ente ben leggibile e ai bordi una cornice di microtesto (nome, sito o in mancanza account social, anno), invisibile da lontano e leggibile ingrandendo. La firma non si toglie, la cornice non si copre; le grafiche già pubblicate restano come sono.
+- **Anno (30/12/2026, Alessandro: «Accertati che l'anno 2026 cambi in 2027»):** quello della data di pubblicazione, ora di Roma, non del giorno in cui si prepara la grafica; senza data, oggi a Roma. Lo dà `scripts/anno_grafica.py`, identico in ogni repository con grafiche; mai scritto a mano in un generatore, mai cambiato in fonti, archivi e file già usciti.
 - **Misericordia di Ariccia:** modelli nazionali e `rendi.py` nel repository del sito; grafica fatta altrove: `rendi.py --cornice`.
 - **Protezione Civile di Genzano:** `scripts/microtesto_cornice.py` (`sito-pc-genzano`) su copertine e immagini social, firma = fascia del Gruppo; grafica fatta altrove (dal 22/10/2026): `python3 scripts/microtesto_cornice.py GRAFICA.png` → `GRAFICA-cornice.png`, con la firma già presente.
 - **Cooprimavera:** logo sulla fascia chiara in basso; cornice dai generatori `social/grafiche/genera.js` e `social/video/genera.js` (motore `social/grafiche/cornice.js`), controllata da `scripts/controlla-cornice.py`; grafica fatta altrove: `node social/grafiche/genera.js --cornice FILE.jpg`.

@@ -1,7 +1,8 @@
 // Genera le grafiche dei post social (1080x1350, JPEG) da social/calendario.json.
 // Uso, dalla radice del repository: node social/grafiche/genera.js [AAAA-MM-GG ...] [--anteprima CARTELLA]
 //   senza date: solo i post non ancora pubblicati (data e ora del calendario, ora italiana); quelli già usciti non si toccano.
-//   node social/grafiche/genera.js --cornice FILE.jpg [...] [--anno AAAA]: aggiunge la cornice a un JPEG già fatto
+//   node social/grafiche/genera.js --cornice FILE.jpg [...] [--data-uscita AAAA-MM-GG]: aggiunge la cornice a un JPEG
+//   già fatto; l'anno è quello dell'uscita (opzione, o data nel nome del file, o oggi a Roma: scripts/anno_grafica.py)
 //   (per esempio una copertina o una grafica preparata in altro modo); si ferma se ai bordi c'è un disegno o una scritta.
 // Scrive in static/social/<file> e la miniatura 432x540 per gli elenchi del sito in static/social/mini/<file>. Regole: logo sempre sulla fascia chiara in basso,
 // mai su fondo scuro; foto vostre o gratuite (Pexels/Pixabay); caratteri Barlow (OFL) locali.
@@ -144,7 +145,8 @@ const daUscire = p => `${p.data} ${p.ora || '09:00'}` > adessoRoma();
 const dati = s => Buffer.from(s.slice(s.indexOf(',') + 1), 'base64');
 
 // Cornice su JPEG già fatti, in place. Salta i file che hanno già il segno (mai due cornici sulla stessa grafica).
-async function soloCornice(b, file, anno) {
+const annoDi = (data) => execFileSync('python3', [path.join(R, 'scripts/anno_grafica.py'), ...(data ? [data] : [])], { encoding: 'utf8' }).trim();
+async function soloCornice(b, file, uscita) {
   const pg = await b.newPage(), tmp = path.join(require('os').tmpdir(), 'cornice-social.html');
   fs.writeFileSync(tmp, `<!doctype html><meta charset="utf-8"><style>${FONT}</style><body><script>${CORNICE}</script>`);
   await pg.goto('file://' + tmp);
@@ -154,8 +156,9 @@ async function soloCornice(b, file, anno) {
     const src = 'data:image/jpeg;base64,' + buf.toString('base64');
     const bordi = await pg.evaluate(s => window.zonaLibera(s), src);
     if (bordi.length) throw new Error(`${f}: ai bordi ci sono scritte, disegni o foto, la cornice li coprirebbe (${bordi.join('; ')})`);
+    const anno = annoDi(uscita || (path.basename(f).match(/20\d{2}-\d{2}-\d{2}/) || [])[0]);
     const r = await pg.evaluate(([s, a]) => window.corniceCooprimavera(s, { anno: a, qualita: 0.88 }), [src, anno]);
-    fs.writeFileSync(f, dati(r.dati)); console.log('cornice:', f);
+    fs.writeFileSync(f, dati(r.dati)); console.log('cornice:', f, anno);
   }
   await pg.close();
 }
@@ -167,9 +170,34 @@ async function soloCornice(b, file, anno) {
   if (ia >= 0) arg = arg.filter((x, k) => k !== ia && k !== ia + 1);
   try {
     if (arg[0] === '--cornice') {
-      const i = arg.indexOf('--anno'), anno = i > 0 ? arg[i + 1] : String(new Date().getFullYear());
-      await soloCornice(b, arg.slice(1).filter((x, k) => x !== '--anno' && k !== i), anno);
+      const i = arg.indexOf('--data-uscita'), uscita1 = i > 0 ? arg[i + 1] : null;
+      await soloCornice(b, arg.slice(1).filter((x, k) => i < 0 || (k + 1 !== i && k !== i)), uscita1);
       return;
+    }
+    // --controlla-anno [DATA|FILE ...]: legge dai pixel l'anno della cornice delle grafiche e lo confronta con la data di uscita
+    if (arg[0] === '--controlla-anno') {
+      const pg = await b.newPage(), tmp = path.join(require('os').tmpdir(), 'anno-social.html');
+      fs.writeFileSync(tmp, `<!doctype html><meta charset="utf-8"><style>${FONT}</style><body><script>${CORNICE}</script>`); await pg.goto('file://' + tmp);
+      // prima il controllo prova sé stesso: una grafica di prova per ogni anno, su fondo chiaro e su fondo scuro
+      for (const fondo of ['#f4f1e6', '#26331a']) for (const a of [2026, 2027, 2028]) {
+        const punti = await pg.evaluate(async ([col, a]) => { const t = document.createElement('canvas'); t.width = 1080; t.height = 1350; const c = t.getContext('2d'); c.fillStyle = col; c.fillRect(0, 0, 1080, 1350);
+          return (await window.annoCornice((await window.corniceCooprimavera(t.toDataURL('image/png'), { anno: a })).dati, [2026, 2027, 2028])).punti; }, [fondo, a]);
+        if ([2026, 2027, 2028][punti.indexOf(Math.max(...punti))] !== a) throw new Error(`il controllo dell'anno non riconosce il ${a} su ${fondo}: ${punti}`);
+      }
+      // poi su due grafiche note: se non tornano, questa macchina disegna i caratteri in un altro modo e il confronto non vale
+      for (const [f, a] of [['2026-12-24-buon-natale.jpg', 2026], ['2027-12-31-grazie-e-buon-2028.jpg', 2027]]) {
+        const { punti } = await pg.evaluate(s => window.annoCornice(s, [2026, 2027]), 'data:image/jpeg;base64,' + fs.readFileSync(path.join(R, 'static/social', f)).toString('base64'));
+        if ([2026, 2027][+(punti[1] > punti[0])] !== a) throw new Error('questa macchina disegna i caratteri in un altro modo: l\'anno si legge dal segno del file (scripts/controlla-cornice.py)');
+      }
+      const chi = JSON.parse(fs.readFileSync(path.join(R, 'social/calendario.json'), 'utf8')).post
+        .filter(p => arg.length > 1 ? arg.slice(1).some(x => x === p.data || path.basename(x) === p.file) : p.data >= '2026-10-22'), male = [];
+      for (const p of chi) {
+        const giusto = +annoDi(p.data), anni = [giusto - 1, giusto, giusto + 1];
+        const { punti } = await pg.evaluate(([s, a]) => window.annoCornice(s, a), ['data:image/jpeg;base64,' + fs.readFileSync(path.join(R, 'static/social', p.file)).toString('base64'), anni]);
+        const letto = anni[punti.indexOf(Math.max(...punti))]; if (letto !== giusto) male.push(`${p.data} ${p.file}: nella cornice c'è ${letto}, deve esserci ${giusto} (${punti})`);
+      }
+      console.log(`Anno della cornice: ${chi.length} grafiche lette, ${male.length} sbagliate`); male.forEach(x => console.log('  -', x));
+      if (male.length) process.exitCode = 1; return;
     }
     const tutti = JSON.parse(fs.readFileSync(path.join(R, 'social/calendario.json'), 'utf8')).post;
     const cal = arg.length ? tutti.filter(p => arg.includes(p.data)) : tutti.filter(daUscire);
@@ -184,7 +212,7 @@ async function soloCornice(b, file, anno) {
       if (bordi.length) throw new Error(`${p.file}: la cornice toccherebbe ${bordi.map(x => `${x.nome} (${x.lati.join(', ')})`).join('; ')}`);
       const png = await pg.screenshot({ type: 'png' });
       const r = await pg.evaluate(([s, a]) => window.corniceCooprimavera(s, { anno: a, qualita: 0.86, mini: [432, 540], qualitaMini: 0.82 }),
-        ['data:image/png;base64,' + png.toString('base64'), p.data.slice(0, 4)]);
+        ['data:image/png;base64,' + png.toString('base64'), annoDi(p.data)]);
       fs.writeFileSync(path.join(uscita, p.file), dati(r.dati));
       fs.writeFileSync(path.join(uscita, 'mini', p.file), dati(r.mini)); console.log('ok', p.file);
     }
