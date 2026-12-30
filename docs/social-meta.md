@@ -208,6 +208,11 @@ nella lettura). Con `"voci": [...]` le scene alternano più voci. In basso, fasc
 06 63 46 70, email e sito (il cellulare non è più attivo dal 06/11/2026).
 Numeri di telefono e anni nella voce vanno scritti in lettere.
 
+I file di un video già uscito sono archivio: `genera.js` non li sovrascrive senza
+`--rifai`. Lo stesso video non va in post di due anni diversi (nella cornice c'è un
+anno solo): per l'anno nuovo si fa un file con un altro nome, e
+`scripts/controlla-cornice.py` diventa rosso finché non è così (dal 30/12/2026).
+
 **Fonti e licenze**
 - Musica: Kevin MacLeod (incompetech.com), licenza CC BY 4.0: «Sneaky Snitch»
   (topi), «Life of Riley» (allestimenti), «Carefree» (fotovoltaico). La licenza

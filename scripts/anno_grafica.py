@@ -19,10 +19,12 @@ def anno(data=None, adesso=None):
     if isinstance(data, dt.datetime): return (data if data.tzinfo is None else data.astimezone(ROMA)).year
     if isinstance(data, dt.date): return data.year
     s = str(data).strip().strip('"\'')
-    m = re.fullmatch(r'(\d{1,2})/(\d{1,2})/(\d{4})(?:[ T].*)?', s)
-    if m: return dt.date(int(m[3]), int(m[2]), int(m[1])).year
-    if re.fullmatch(r'\d{4}-\d{2}-\d{2}', s): return dt.date.fromisoformat(s).year
-    return anno(dt.datetime.fromisoformat(re.sub(r'\s+([+-]\d)', r'\1', s).replace('Z', '+00:00')))  # senza fuso = ora italiana
+    m = re.fullmatch(r'(\d{1,2})/(\d{1,2})/(\d{4})(.*)', s)   # data italiana: il resto segue le stesse regole della forma ISO
+    if m: s = f'{m[3]}-{int(m[2]):02d}-{int(m[1]):02d}{m[4]}'
+    m = re.fullmatch(r'(\d{4}-\d{2}-\d{2})(?:[ T](\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?)\s*(Z|[+-]\d{2}:?\d{2})?)?', s)
+    if not m: raise ValueError(f'data non valida: «{data}»')
+    if not m[2]: return dt.date.fromisoformat(m[1]).year
+    return anno(dt.datetime.fromisoformat(f"{m[1]}T{m[2]}{(m[3] or '').replace('Z', '+00:00')}"))   # senza fuso = ora italiana
 
 def prova():
     u = dt.timezone.utc
@@ -33,8 +35,10 @@ def prova():
         (anno('2026-12-31T23:30:00Z'), 2027, 'ora UTC, a Roma è già 2027'), (anno('2027-01-03 19:30', dt.datetime(2026, 12, 30, tzinfo=u)), 2027, 'uscita futura preparata oggi'),
         (anno('2026-12-30', dt.datetime(2027, 2, 1, tzinfo=u)), 2026, 'pubblicazione passata rifatta dopo'), (anno('03/01/2027'), 2027, 'data italiana'), (anno(dt.date(2027, 1, 1)), 2027, 'data'),
         (anno(adesso=dt.datetime(2027, 12, 31, 22, 59, tzinfo=u)), 2027, '31/12/2027 23:59'), (anno(adesso=dt.datetime(2027, 12, 31, 23, 0, tzinfo=u)), 2028, '01/01/2028 00:00'),
-        (anno('2028-01-01'), 2028, 'uscita 2028')]
-    for brutta in ('domani', '2027-13-01', '31/02/2027'):
+        (anno('2028-01-01'), 2028, 'uscita 2028'),
+        (anno('31/12/2026 23:30+00:00'), 2027, 'data italiana con ora UTC'), (anno('31/12/2026 23:30'), 2026, 'data italiana con ora di Roma'),
+        (anno('2026-12-31 23:30:00 +0000'), 2027, 'fuso staccato'), (anno('2026-12-31T23:59:59.999+01:00'), 2026, 'un millesimo prima')]
+    for brutta in ('domani', '2027-13-01', '31/02/2027', '01/01/2027 garbage', '2027-01-01 garbage', '2027-01-01T25:00', '31/12/2026 23:30+99:00', '2027'):
         try: anno(brutta); casi.append((0, 1, f'«{brutta}» doveva essere un errore'))
         except ValueError: casi.append((1, 1, f'«{brutta}» rifiutata'))
     male = [c for c in casi if c[0] != c[1]]
