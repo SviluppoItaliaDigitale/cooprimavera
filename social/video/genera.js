@@ -1,5 +1,6 @@
 // Genera i video verticali (Reel 1080x1920, MP4) dei servizi da social/video/<nome>.json.
-// Uso, dalla radice del repository: node social/video/genera.js [nome ...]  (senza nomi: tutti)
+// Uso, dalla radice del repository: node social/video/genera.js [nome ...] [--rifai]  (senza nomi: tutti)
+// I file di un video già uscito non si sovrascrivono (archivio): solo con --rifai. Stesso video in due anni: serve un nome nuovo.
 // Scrive static/social/video/<nome>.mp4 e <nome>.jpg (copertina). Servono ffmpeg e, per la voce,
 // social/video/voce.py (Kokoro): VOCE_PY = python con kokoro-onnx, VOCE_MODELLI = cartella dei modelli.
 // Scene: parole, foto (archivio), disegno (SVG di social/disegni/ che si traccia da solo), clip (video gratuito), fine.
@@ -15,6 +16,7 @@ const fs = require('fs'), path = require('path'), os = require('os'), { execFile
 let chromium; try { ({ chromium } = require('playwright')); } catch { ({ chromium } = require('/opt/node-tools/node_modules/playwright')); }
 const R = path.resolve(__dirname, '../..'), F = p => 'file://' + path.join(R, p), FPS = 30, DISS = 0.35;
 const CORNICE = fs.readFileSync(path.join(R, 'social/grafiche/cornice.js'), 'utf8');
+const { dataDelVideo, daNonSovrascrivere } = require('./anno-video');
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const FONT = [['Barlow', 600, 'Barlow-600'], ['Barlow Condensed', 600, 'BarlowCondensed-600'], ['Barlow Condensed', 800, 'BarlowCondensed-800']]
   .map(([f, w, n]) => `@font-face{font-family:'${f}';font-weight:${w};src:url('${F('social/grafiche/font/' + n + '.woff2')}')}`).join('');
@@ -155,14 +157,19 @@ function audio(c, tmp, T, out) {
   return out;
 }
 
-// Anno della cornice: data del primo post del calendario che usa il video, o DATA_USCITA=AAAA-MM-GG, o oggi a Roma (scripts/anno_grafica.py)
+// Anno della cornice e protezione dei video già usciti: social/video/anno-video.js, con scripts/anno_grafica.py.
+const calendario = () => JSON.parse(fs.readFileSync(path.join(R, 'social/calendario.json'), 'utf8')).post;
 function annoVideo(nome) {
-  const post = JSON.parse(fs.readFileSync(path.join(R, 'social/calendario.json'), 'utf8')).post.filter((p) => (p.video || '').endsWith(`/${nome}.mp4`)).map((p) => p.data).sort();
-  const d = process.env.DATA_USCITA || post[0];
+  const d = dataDelVideo(calendario(), nome, process.env.DATA_USCITA);
   return sh('python3', [path.join(R, 'scripts/anno_grafica.py'), ...(d ? [d] : [])]).trim();
 }
 
-async function genera(br, nome) {
+async function genera(br, nome, rifai) {
+  const esiste = ['mp4', 'jpg'].some(e => fs.existsSync(path.join(R, 'static/social/video', `${nome}.${e}`)));
+  const adesso = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Rome', dateStyle: 'short', timeStyle: 'short' }).format(new Date());
+  if (daNonSovrascrivere(calendario(), nome, adesso, esiste, rifai))
+    throw new Error(`${nome}: il video è di un post già uscito e non si sovrascrive. Per l'uscita nuova usa un nome nuovo, o aggiungi --rifai se vuoi davvero rifarlo.`);
+  const anno = annoVideo(nome);   // si ferma qui, prima del lavoro lungo, se l'anno non è univoco
   const c = JSON.parse(fs.readFileSync(path.join(__dirname, nome + '.json'), 'utf8'));
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'video-'));
   prepara(c, tmp);
@@ -179,7 +186,7 @@ ${c.scene.map((s, i) => scena(s, i, c).replace('class="sc', `data-d="${s.durataV
     const r = await window.stratoCornice(png, { anno }), im = new Image();
     im.className = 'strato-cornice'; im.alt = ''; im.setAttribute('data-microtesto', ''); im.src = r.dati;
     await im.decode(); document.body.append(im);
-  }, ['data:image/png;base64,' + fondo.toString('base64'), annoVideo(nome)]);
+  }, ['data:image/png;base64,' + fondo.toString('base64'), anno]);
   const T = await pg.evaluate(() => window.T), n = Math.round(T * FPS), out = path.join(R, 'static/social/video');
   fs.mkdirSync(out, { recursive: true });
   for (let k = 0; k < n; k++) {
@@ -190,7 +197,7 @@ ${c.scene.map((s, i) => scena(s, i, c).replace('class="sc', `data-d="${s.durataV
   const bordi = await pg.evaluate(() => window.bordiOccupati());
   if (bordi.length) throw new Error(`${nome}: nella copertina la cornice toccherebbe ${bordi.map(x => `${x.nome} (${x.lati.join(', ')})`).join('; ')}`);
   const cop = await pg.screenshot({ type: 'jpeg', quality: 88 });
-  const segnata = await pg.evaluate(([s, a]) => window.segnoCornice(s, a), ['data:image/jpeg;base64,' + cop.toString('base64'), annoVideo(nome)]);
+  const segnata = await pg.evaluate(([s, a]) => window.segnoCornice(s, a), ['data:image/jpeg;base64,' + cop.toString('base64'), anno]);
   fs.writeFileSync(path.join(out, nome + '.jpg'), Buffer.from(segnata.slice(segnata.indexOf(',') + 1), 'base64'));
   await pg.close();
   // Audio: musica sotto, che si abbassa quando parla la voce; senza nessuno dei due, traccia muta.
@@ -203,8 +210,15 @@ ${c.scene.map((s, i) => scena(s, i, c).replace('class="sc', `data-d="${s.durataV
 }
 
 (async () => {
-  const nomi = process.argv.slice(2).length ? process.argv.slice(2)
+  const rifai = process.argv.includes('--rifai'), chiesti = process.argv.slice(2).filter(x => x !== '--rifai');
+  const nomi = chiesti.length ? chiesti
     : fs.readdirSync(__dirname).filter(f => f.endsWith('.json')).map(f => f.slice(0, -5));
   const br = await chromium.launch();
-  try { for (const n of nomi) await genera(br, n); } finally { await br.close(); }
+  try {
+    for (const n of nomi) {
+      try { await genera(br, n, rifai); }
+      // senza nomi («tutti») i video già usciti si saltano e si va avanti; chiesti per nome, l'errore ferma tutto
+      catch (e) { if (chiesti.length || !/già uscito/.test(e.message)) throw e; console.log('salto', e.message); }
+    }
+  } finally { await br.close(); }
 })();

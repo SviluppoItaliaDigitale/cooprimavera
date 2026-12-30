@@ -57,7 +57,7 @@ h1{font-family:'Barlow Condensed',Arial Narrow,sans-serif;font-weight:800;line-h
 .g .cart{position:absolute;top:70px;left:56px}
 .g h1{position:absolute;left:60px;right:60px;top:700px;color:#fff;font-size:200px}
 .g p{position:absolute;left:62px;top:1010px;color:var(--chiaro);font-size:46px;font-weight:600}
-/* consiglio del martedì: numero grande in contorno, passi numerati, chiusa */
+/* consiglio del martedì: numero grande in contorno, passi numerati, chiusa. Le ricorrenze usano lo stesso modello senza numero. */
 .c{background:var(--fondo)}
 .c .cart{position:absolute;top:70px;left:64px}
 .c .num{position:absolute;right:56px;top:36px;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:250px;line-height:1;color:transparent;-webkit-text-stroke:4px var(--verde)}
@@ -123,7 +123,7 @@ function pagina(p) {
   const stampa = g.anno_stampa ?? g.anno;
   if (g.tipo === 'foto') corpo = `<div class="tela f"><div class="ph" style="background-image:url('${F(g.foto)}')"></div>${cart}<div class="pann"><h1>${esc(g.titolo)}</h1><p>${esc(g.sotto)}</p></div>${piede}</div>`;
   else if (g.tipo === 'anno') corpo = `<div class="tela a"><div class="stampa"><div style="background-image:url('${F(g.foto)}')"></div>${stampa ? `<em>${esc(stampa)}</em>` : ''}</div>${cart}<div class="anno" style="font-size:${g.anno.length <= 4 ? 230 : 168}px">${g.anno}</div><h1>${esc(g.titolo)}</h1><p>${esc(g.sotto)}</p>${piede}</div>`;
-  else if (g.tipo === 'consiglio') corpo = `<div class="tela c${g.foto ? ' cf' : ''}">${g.foto ? `<div class="ph" style="background-image:url('${F(g.foto)}');background-position:${g.fuoco || 'center'}"></div>` : ''}<div class="cartello cart"><b>${esc(g.tema)}</b></div><div class="num">${esc(g.numero)}</div><h1>${esc(g.titolo)}</h1><ol>${g.righe.map(r => `<li>${esc(r)}</li>`).join('')}</ol><div class="chiusa">${esc(g.chiusa || 'Non hai tempo? Ci pensiamo noi.')}</div>${piede}</div>`;
+  else if (g.tipo === 'consiglio') corpo = `<div class="tela c${g.foto ? ' cf' : ''}">${g.foto ? `<div class="ph" style="background-image:url('${F(g.foto)}');background-position:${g.fuoco || 'center'}"></div>` : ''}<div class="cartello cart"><b>${esc(g.tema)}</b></div>${g.numero ? `<div class="num">${esc(g.numero)}</div>` : ''}<h1>${esc(g.titolo)}</h1><ol>${g.righe.map(r => `<li>${esc(r)}</li>`).join('')}</ol><div class="chiusa">${esc(g.chiusa || 'Non hai tempo? Ci pensiamo noi.')}</div>${piede}</div>`;
   else corpo = `<div class="tela t">${cart}<h1>${esc(g.titolo)}</h1><ul>${g.righe.map(r => `<li>${esc(r)}</li>`).join('')}</ul><div class="url">cooprimavera.com${p.pagina_sito}</div>${piede}</div>`;
   // Consiglio con foto e titolo su una riga sola: la foto si allunga e il titolo scende fino ai passi,
   // così non resta un vuoto fra titolo e lista (stessa distanza dei titoli su due righe).

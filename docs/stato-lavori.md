@@ -2,6 +2,12 @@
 
 Nota di consegna: serve a riprendere il lavoro da una sessione nuova.
 
+## Ricorrenze 2027 (30/12/2026)
+- Sei uscite nuove nel calendario (16/2, 28/4, 20/5, 3/7, 20/9, 21/11); «Afidi» spostato al 21/5 e
+  «Cambio sede» al 21/9. Le date fuori da lunedì e giovedì escono con la routine delle 9:05, che avvia
+  il deploy nei giorni con un post; se salta, la pagina compare al primo deploy successivo.
+- Da ricontrollare: il 3/7 a giugno 2027 (tema e data sulla pagina dell'International Cooperative Alliance).
+
 ## Fatto
 - **Sito** (tutto su `main`, online): registro dei lavori `/lavori/`, pagina
   `/chi-siamo/vent-anni/`, Chi siamo riscritto, servizi nuovi (piccole

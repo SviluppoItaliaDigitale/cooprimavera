@@ -23,6 +23,7 @@ from __future__ import annotations
 
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 from urllib.parse import urlparse
@@ -90,11 +91,21 @@ def problemi_alt(alt) -> list[str]:
     return p
 
 
+def video_in_due_anni(post: list[dict]) -> list[str]:
+    """Lo stesso file video in post di anni diversi: nella cornice c'è un anno solo, serve un file distinto."""
+    anni: dict[str, set[str]] = {}
+    for p in post:
+        if p.get("video"):
+            anni.setdefault(Path(urlparse(p["video"]).path).name, set()).add(p["data"][:4])
+    return [f"il video {n} è in post di anni diversi ({', '.join(sorted(a))}): per l'anno nuovo serve un file con un altro nome"
+            for n, a in sorted(anni.items()) if len(a) > 1]
+
+
 def controlla(solo_segno: bool) -> int:
     s = segno()
     post = json.loads((RADICE / "social/calendario.json").read_text(encoding="utf-8"))["post"]
     vecchie = json.loads((RADICE / "social/grafiche/anno-letto-dai-pixel.json").read_text(encoding="utf-8"))["verificate"]
-    errori, file_visti, post_visti = [], 0, 0
+    errori, file_visti, post_visti = video_in_due_anni(post), 0, 0
     for p in post:
         if p["data"] < DAL:
             continue
@@ -162,10 +173,25 @@ def prova() -> int:
     falliti += [n for n, ok in [("anno nel segno", ha_segno(x, s) and anno_segno(x, s) == 2027), ("segno senza anno", anno_segno(casi[0][1], s) is None),
                                 ("anno giusto", problemi_anno(2027, None, 2027) is None), ("anno sbagliato", bool(problemi_anno(2026, 2027, 2027))),
                                 ("anno letto prima", problemi_anno(None, 2026, 2026) is None), ("anno ignoto", bool(problemi_anno(None, None, 2027)))] if not ok]
+    v = lambda data: {"data": data, "video": "https://www.cooprimavera.com/social/video/x.mp4"}  # noqa: E731
+    falliti += [n for n, post, attesi in [("video, stesso anno", [v("2027-01-04"), v("2027-06-07")], 0),
+                                          ("video, anni diversi", [v("2026-10-05"), v("2027-10-05")], 1),
+                                          ("video, nessun post", [], 0), ("post senza video", [{"data": "2027-01-04"}], 0)]
+                if len(video_in_due_anni(post)) != attesi]
+    # la stessa scelta fatta da social/video/genera.js (social/video/anno-video.js)
+    js = """const {dataDelVideo: d, daNonSovrascrivere: n} = require('./social/video/anno-video');
+const v = data => ({data, video: '/social/video/x.mp4'}), due = [v('2026-10-05'), v('2027-10-05')], a = require('assert');
+a.strictEqual(d([v('2027-06-07'), v('2027-01-04')], 'x'), '2027-01-04'); a.strictEqual(d([], 'x'), undefined);
+a.throws(() => d(due, 'x'), /DATA_USCITA/); a.strictEqual(d(due, 'x', '2027-10-05'), '2027-10-05');
+a.ok(n(due, 'x', '2026-12-01 09:00', true, false)); a.ok(!n(due, 'x', '2026-12-01 09:00', true, true));
+a.ok(!n(due, 'x', '2026-12-01 09:00', false, false)); a.ok(!n([v('2027-01-04')], 'x', '2026-12-01 09:00', true, false));"""
+    r = subprocess.run(["node", "-e", js], cwd=RADICE, capture_output=True, text=True)
+    if r.returncode:
+        falliti.append("anno-video.js: " + r.stderr.strip()[-400:])
     if falliti:
         print("Prova del controllo cornice: casi sbagliati:", "; ".join(falliti))
         return 1
-    print(f"Prova del controllo cornice: {len(casi)} casi del segno e {len(alt)} del testo alternativo, tutti giusti.")
+    print(f"Prova del controllo cornice: {len(casi)} casi del segno e {len(alt)} del testo alternativo, tutti giusti; video in due anni compreso.")
     return 0
 
 
