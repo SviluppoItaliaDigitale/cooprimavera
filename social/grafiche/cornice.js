@@ -20,6 +20,9 @@
   const MARCATORE = 'Cooprimavera Soc. Coop. - cornice di microtesto - www.cooprimavera.com';
   const CARATTERE = 'Barlow';
   const testoBase = (anno) => `COOPRIMAVERA SOCIETÀ COOPERATIVA · www.cooprimavera.com · grafica di Cooprimavera Società Cooperativa · © ${anno} · `;
+  // Anno (30/12/2026, regola in scripts/anno_grafica.py): quello della data di pubblicazione, passato da chi genera la
+  // grafica; senza una data, l'anno di oggi a Roma (non quello del fuso della macchina).
+  const annoRoma = () => new Intl.DateTimeFormat('en', { year: 'numeric', timeZone: 'Europe/Rome' }).format(new Date());
   const luminanza = (r, g, b) => 0.299 * r + 0.587 * g + 0.114 * b;
   // Toni verso cui si sposta la cornice: bianco sui fondi scuri, l'inchiostro delle grafiche (#232a1c) su quelli chiari.
   const CHIARO = [255, 255, 255], SCURO = [35, 42, 28];
@@ -53,7 +56,7 @@
   const maschera = (W, H, o) => {
     const corpo = o.corpo || corpoPer(W);
     const s = corpo + 4;                      // spessore della striscia: i primi corpo+4 pixel di ogni bordo
-    const testo = o.testo || testoBase(o.anno || new Date().getFullYear());
+    const testo = o.testo || testoBase(o.anno || annoRoma());
     const m = document.createElement('canvas'); m.width = W; m.height = H;
     const c = m.getContext('2d');
     c.fillStyle = '#FFFFFF'; c.font = `600 ${corpo}px ${CARATTERE}`; c.textBaseline = 'middle';
@@ -126,6 +129,23 @@
       esito.mini = conSegno(m.toDataURL('image/jpeg', o.qualitaMini ?? 0.82));
     }
     return esito;
+  };
+
+  // annoCornice(sorgente, anni): quale di questi anni è scritto davvero nella cornice. Confronta i pixel dei quattro
+  // bordi con la maschera di ogni anno, solo dove le maschere sono diverse; restituisce i punteggi, più alto = più simile.
+  window.annoCornice = async (sorgente, anni) => {
+    const im = await immagine(sorgente), W = im.naturalWidth, H = im.naturalHeight; await caratterePronto(corpoPer(W));
+    const t = document.createElement('canvas'); t.width = W; t.height = H; const c = t.getContext('2d'); c.drawImage(im, 0, 0);
+    const d = c.getImageData(0, 0, W, H).data, L = new Float32Array(W * H), s = corpoPer(W) + 4;
+    for (let i = 0; i < L.length; i++) L[i] = luminanza(d[4 * i], d[4 * i + 1], d[4 * i + 2]);
+    const M = anni.map((anno) => maschera(W, H, { anno }).a), punti = anni.map(() => 0), peso = anni.map(() => 1e-6); let n = 0;
+    for (let y = 1; y < H - 1; y++) for (let x = 1; x < W - 1; x++) {
+      if (y >= s && y < H - s && x >= s && x < W - s) { x = W - s - 1; continue; }
+      const i = y * W + x, a = M.map((m) => m[4 * i + 3] / 255); if (Math.max(...a) - Math.min(...a) < .3) continue;
+      const vicini = (L[i - 1] + L[i + 1] + L[i - W] + L[i + W]) / 4, scarto = L[i] - vicini, verso = vicini < 140 ? 1 : -1; n++;
+      a.forEach((v, k) => { const m = M[k], va = (m[4 * (i - 1) + 3] + m[4 * (i + 1) + 3] + m[4 * (i - W) + 3] + m[4 * (i + W) + 3]) / 1020; punti[k] += scarto * verso * (v - va); peso[k] += (v - va) ** 2; });
+    }
+    return { punti: punti.map((p, k) => +(p / Math.sqrt(peso[k])).toFixed(2)), n };
   };
 
   // Per i video: la cornice come livello trasparente (PNG), calcolato sul fondo fisso del video (`sorgente`, il

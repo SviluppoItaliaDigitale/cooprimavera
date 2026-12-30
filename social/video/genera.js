@@ -155,6 +155,13 @@ function audio(c, tmp, T, out) {
   return out;
 }
 
+// Anno della cornice: data del primo post del calendario che usa il video, o DATA_USCITA=AAAA-MM-GG, o oggi a Roma (scripts/anno_grafica.py)
+function annoVideo(nome) {
+  const post = JSON.parse(fs.readFileSync(path.join(R, 'social/calendario.json'), 'utf8')).post.filter((p) => (p.video || '').endsWith(`/${nome}.mp4`)).map((p) => p.data).sort();
+  const d = process.env.DATA_USCITA || post[0];
+  return sh('python3', [path.join(R, 'scripts/anno_grafica.py'), ...(d ? [d] : [])]).trim();
+}
+
 async function genera(br, nome) {
   const c = JSON.parse(fs.readFileSync(path.join(__dirname, nome + '.json'), 'utf8'));
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'video-'));
@@ -172,7 +179,7 @@ ${c.scene.map((s, i) => scena(s, i, c).replace('class="sc', `data-d="${s.durataV
     const r = await window.stratoCornice(png, { anno }), im = new Image();
     im.className = 'strato-cornice'; im.alt = ''; im.setAttribute('data-microtesto', ''); im.src = r.dati;
     await im.decode(); document.body.append(im);
-  }, ['data:image/png;base64,' + fondo.toString('base64'), String(new Date().getFullYear())]);
+  }, ['data:image/png;base64,' + fondo.toString('base64'), annoVideo(nome)]);
   const T = await pg.evaluate(() => window.T), n = Math.round(T * FPS), out = path.join(R, 'static/social/video');
   fs.mkdirSync(out, { recursive: true });
   for (let k = 0; k < n; k++) {

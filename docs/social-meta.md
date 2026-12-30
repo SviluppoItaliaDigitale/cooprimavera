@@ -124,7 +124,7 @@ e `genera.js` si ferma se una scritta, il logo o una foto entrano nella fascia
 della cornice. Nei video la cornice è uno strato sotto le scene: si legge anche
 dopo la compressione, non tocca la fascia del logo e si vede attraverso le foto
 solo durante le dissolvenze (0,35 s). Per una grafica fatta in altro modo:
-`node social/grafiche/genera.js --cornice FILE.jpg` (si ferma se ai bordi c'è un
+`node social/grafiche/genera.js --cornice FILE.jpg [--data-uscita AAAA-MM-GG]` (si ferma se ai bordi c'è un
 disegno o una scritta). Le grafiche dei post già usciti restano come sono.
 
 Ogni post del calendario ha il campo **`alt`**, il testo alternativo della
